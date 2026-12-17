@@ -1,0 +1,28 @@
+model: "mlx-community/Qwen3.5-4B-MLX-4bit"
+train: true
+fine_tune_type: lora
+optimizer: adamw
+data: "/Users/ahmediqbal/Documents/icma/data/tagger/qwen_sft/fold0"
+seed: 20261213
+num_layers: 16
+batch_size: 1
+grad_accumulation_steps: 2
+iters: 2532
+val_batches: 40
+learning_rate: 8.0e-5
+lr_schedule:
+  name: cosine_decay
+  warmup: 100
+  warmup_init: 1.0e-6
+  arguments: [8.0e-5, 1266, 5.0e-6]
+steps_per_report: 50
+steps_per_eval: 316
+save_every: 633
+max_seq_length: 1280
+mask_prompt: true
+grad_checkpoint: true
+adapter_path: "/Users/ahmediqbal/Documents/icma/data/tagger/v2/runs/qwen35-4b-fold0/adapters"
+lora_parameters:
+  rank: 8
+  dropout: 0.05
+  scale: 16.0
