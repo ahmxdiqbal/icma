@@ -70,6 +70,35 @@ def _parser() -> argparse.ArgumentParser:
     wording.add_argument("--db", type=Path, required=True, help="path to hadith-kg.db")
     wording.add_argument("gold", type=Path, nargs="+", help="gold files (eval/gold/chain-wording)")
     wording.add_argument("--show", action="store_true", help="print every disagreement")
+    seg_sample = sub.add_parser("segment-sample", help="draw entries to label word by word")
+    seg_sample.add_argument("--db", type=Path, required=True, help="path to hadith-kg.db")
+    seg_sample.add_argument("--gold-dir", type=Path, required=True, help="gold sets to keep out")
+    seg_sample.add_argument("--size", type=int, default=2000)
+    seg_sample.add_argument("--seed", type=int, required=True)
+    seg_sample.add_argument("--out", type=Path, required=True, help="sample JSON to write")
+    packets = sub.add_parser("segment-packets", help="write labelling packets for sampled batches")
+    packets.add_argument("--db", type=Path, required=True, help="path to hadith-kg.db")
+    packets.add_argument("--sample", type=Path, required=True, help="sample JSON")
+    packets.add_argument("--out-dir", type=Path, required=True)
+    packets.add_argument("--batches", help="comma-separated batch names; default all")
+    seg_check = sub.add_parser("segment-check", help="validate word-label files and print them")
+    seg_check.add_argument("--db", type=Path, required=True, help="path to hadith-kg.db")
+    seg_check.add_argument("labels", type=Path, nargs="+", help="label files (labels/segments)")
+    seg_check.add_argument("--sample", type=Path, help="sample JSON, to check each batch is whole")
+    seg_check.add_argument("--quiet", action="store_true", help="print only problems")
+    tagger_data = sub.add_parser("tagger-data", help="write the word tagger's data files")
+    tagger_data.add_argument("--db", type=Path, required=True, help="path to hadith-kg.db")
+    tagger_data.add_argument("--labels", type=Path, nargs="+", required=True, help="label files")
+    tagger_data.add_argument("--test-batches", required=True, help="comma-separated batch names")
+    tagger_data.add_argument(
+        "--gold", type=Path, nargs="*", default=[], help="gold files to hold out"
+    )
+    tagger_data.add_argument("--out-dir", type=Path, required=True)
+    tagger_data.add_argument("--no-silver", action="store_true", help="keep silver.jsonl as is")
+    tagger_score = sub.add_parser("tagger-score", help="score word-tagger predictions")
+    tagger_score.add_argument("--db", type=Path, required=True, help="path to hadith-kg.db")
+    tagger_score.add_argument("--test", type=Path, required=True, help="test.jsonl")
+    tagger_score.add_argument("predictions", type=Path, nargs="*", help="prediction files")
     return parser
 
 
@@ -242,6 +271,74 @@ def score_wording(args: argparse.Namespace) -> None:
     print(f"total: {correct}/{chains} chains, {entries_correct}/{entries} entries fully right")
 
 
+def segment_sample(args: argparse.Namespace) -> None:
+    from icma.segment_sample import candidates, draw, held_out, sample_json
+
+    ids, groups = held_out(sorted(args.gold_dir.glob("*.json")), args.db)
+    taken = draw(candidates(args.db), args.size, args.seed, ids, groups)
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    payload = sample_json(taken, args.seed, len(groups))
+    args.out.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    multi = sum(1 for c in taken if c.chains > 1)
+    print(
+        f"{len(taken)} entries ({multi} with several chains), {len(groups)} meaning groups kept out"
+    )
+
+
+def _batches(sample: Path) -> dict[str, list[int]]:
+    entries = json.loads(sample.read_text(encoding="utf-8"))["entries"]
+    batches: dict[str, list[int]] = {}
+    for entry in entries:
+        batches.setdefault(entry["batch"], []).append(entry["hadith_id"])
+    return batches
+
+
+def segment_packets(args: argparse.Namespace) -> None:
+    from icma.segments import render
+
+    batches = _batches(args.sample)
+    wanted = args.batches.split(",") if args.batches else list(batches)
+    reader = HadithKgReader(args.db)
+    args.out_dir.mkdir(parents=True, exist_ok=True)
+    for name in wanted:
+        tradition = reader.load_entries(batches[name])
+        names = {n.id: n.display_name_ar for n in tradition.narrators}
+        titles = {b.id: b.title_ar for b in tradition.books}
+        by_id = {h.id: h for h in tradition.hadiths}
+        blocks = [
+            render(
+                h, [c for c in tradition.chains if c.hadith_id == h.id], names, titles[h.book_id]
+            )
+            for h in (by_id[i] for i in batches[name])
+        ]
+        (args.out_dir / f"{name}.txt").write_text("\n\n".join(blocks) + "\n", encoding="utf-8")
+        print(f"{name}: {len(blocks)} entries")
+
+
+def segment_check(args: argparse.Namespace) -> None:
+    from icma.segment_check import check_file
+
+    batches = _batches(args.sample) if args.sample else {}
+    reader = HadithKgReader(args.db)
+    problems = sum(check_file(path, reader, batches, quiet=args.quiet) for path in args.labels)
+    raise SystemExit(1 if problems else 0)
+
+
+def tagger_data(args: argparse.Namespace) -> None:
+    from icma.tagger_export import export
+
+    test_batches = set(args.test_batches.split(","))
+    counts = export(args.db, args.labels, test_batches, args.gold, args.out_dir, not args.no_silver)
+    for name, count in counts.items():
+        print(f"{name}: {count}")
+
+
+def tagger_score(args: argparse.Namespace) -> None:
+    from icma.tagger_score import report
+
+    print(report(args.db, args.test, args.predictions))
+
+
 def main() -> None:
     args = _parser().parse_args()
     if args.command == "export":
@@ -260,6 +357,16 @@ def main() -> None:
         compare_models(args)
     elif args.command == "score-wording":
         score_wording(args)
+    elif args.command == "segment-sample":
+        segment_sample(args)
+    elif args.command == "segment-packets":
+        segment_packets(args)
+    elif args.command == "segment-check":
+        segment_check(args)
+    elif args.command == "tagger-data":
+        tagger_data(args)
+    elif args.command == "tagger-score":
+        tagger_score(args)
 
 
 if __name__ == "__main__":

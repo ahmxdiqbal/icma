@@ -107,7 +107,7 @@ class HadithKgReader:
 
     def _tradition(self, chain_rows: list[Row]) -> Tradition:
         chains = self._load_chains(chain_rows)
-        hadiths = self._load_hadiths(sorted({c.hadith_id for c in chains}))
+        hadiths = self.load_hadiths(sorted({c.hadith_id for c in chains}))
         narrator_ids = {
             link.narrator_id
             for chain in chains
@@ -142,7 +142,8 @@ class HadithKgReader:
             for r in chain_rows
         ]
 
-    def _load_hadiths(self, ids: list[int]) -> list[Hadith]:
+    def load_hadiths(self, ids: list[int]) -> list[Hadith]:
+        """Load entries with their narrator mentions, without chains."""
         mentions: dict[int, list[Mention]] = defaultdict(list)
         for hadith_id, rawi_id, start, end in self._rows(
             f"""SELECT hadith_id, rawi_id, start, end FROM hadith_rawis
