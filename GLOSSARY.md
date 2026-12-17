@@ -50,6 +50,15 @@ The person who compiled a collection. Every chain in a collection starts from it
 names a teacher, who names a teacher, back to the Prophet.
 - Don't say: author, compiler, CR.
 
+### Meaning group
+hadith-kg's label for all the hadiths in its collections that teach the same thing, whichever
+Companion they go back to. One meaning group can hold several different hadiths, each with its own
+versions.
+- Don't say: cluster, family.
+- Example: group 730, on the punishment of an unmarried man who commits zinā, holds ʿUbāda's
+  "خذوا عني" together with short reports from Zayd b. Khālid and Abū Hurayra that give the same
+  ruling.
+
 ### Earlier and later
 In a chain, earlier means closer to the Prophet and later means closer to the collector.
 - Don't say: above, below, upper, lower, up, down. They mean opposite things in different places
@@ -145,6 +154,21 @@ A chain that skips a common link or partial common link and reaches a narrator e
 by a different route. Juynboll treats dives as invented. Motzki argues that some are real chains
 that later collectors found outside the main teaching circles.
 - Don't say: bypass.
+
+## Word labels
+
+The tags the word tagger puts on every word of an entry (`docs/segment-labels.md`): chain, link,
+matn, formula and comment.
+
+### Link
+The few words between the last narrator of a chain and the matn that tie him to the Prophet's
+words, such as قال: قال رسول الله ﷺ. It has nothing to do with a common link.
+
+### Formula
+A collector's short note on how one chain's wording relates to another's, such as بهذا الإسناد
+مثله ("with this chain, the same words").
+- Example: in Muslim's ʿUbāda entry, the second chain ends with بهذا الإسناد مثله instead of
+  repeating the matn.
 
 ## Conflicts
 

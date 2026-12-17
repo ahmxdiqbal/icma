@@ -28,6 +28,9 @@ Introduced in conversation but not confirmed. Re-teach from the ground up before
 - ICMA, as an overview (2026-10-18)
 - bundle, version, key figure, convergence point, single strand, spider, seeming common link,
   direct quotation, dive (2026-10-18, in explanations that used too much jargon)
+- version, re-taught with the ʿUbāda versions in hadith-kg (2026-11-08)
+- meaning group (2026-11-08)
+- link and formula, the word labels (2026-11-08)
 
 ## Corrected
 
