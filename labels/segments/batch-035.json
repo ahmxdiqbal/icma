@@ -1,0 +1,115 @@
+{
+  "batch": "batch-035",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 142802,
+      "segments": [[0, "chain"], [25, "link"], [27, "matn"], [54, "comment"]],
+      "note": "قال في جمعة من الجمع (27-31): this closing قال has no colon after it and carries the occasion, so by analogy with the rule for قال لمعاوية the matn starts at قال (27) and the link is only أن النبي (25-26)."
+    },
+    {
+      "hadith_id": 309285,
+      "segments": [[0, "chain"], [72, "link"], [76, "matn"], [89, "comment"]]
+    },
+    {
+      "hadith_id": 679153,
+      "segments": [[0, "chain"], [11, "link"], [15, "matn"]]
+    },
+    {
+      "hadith_id": 89318,
+      "segments": [[0, "chain"], [26, "link"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 7688,
+      "segments": [[0, "chain"], [15, "formula"], [17, "chain"], [33, "link"], [34, "matn"]]
+    },
+    {
+      "hadith_id": 495205,
+      "segments": [[0, "chain"], [47, "link"], [48, "matn"]],
+      "note": "Rule A (2026-11-09): Shurayḥ's question to ʿĀʾisha, her sending him to ʿAlī, and his question to ʿAlī (25-46) are chain; فقال (47) is link and the matn starts at أمرنا (48)."
+    },
+    {
+      "hadith_id": 237611,
+      "segments": [[0, "chain"], [9, "link"], [11, "matn"]]
+    },
+    {
+      "hadith_id": 85143,
+      "segments": [[0, "chain"], [35, "matn"], [48, "chain"], [79, "formula"]]
+    },
+    {
+      "hadith_id": 564382,
+      "segments": [[0, "chain"], [33, "link"], [34, "matn"]],
+      "note": "The unnamed woman and Dhakwan are both named inside Ata b. al-Sa'ib's story (أتيت أبا جعفر ... فأتيتها فقالت), so by the story rule the matn starts at أتيت (34), and the inner chain فقالت حدثني مولى لرسول الله ... أن النبي قال (48-60) stays matn."
+    },
+    {
+      "hadith_id": 671404,
+      "segments": [[0, "chain"], [14, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 308760,
+      "segments": [[0, "chain"], [89, "link"], [90, "matn"]],
+      "note": "عاليا (1) is the collector's remark that this chain is short. It is kept as chain, like قراءة عليهما وأنا أسمع, but it could be read as comment."
+    },
+    {
+      "hadith_id": 693121,
+      "segments": [[0, "chain"], [26, "link"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 416459,
+      "segments": [[0, "link"], [5, "matn"], [92, "formula"]],
+      "note": "The entry text has no chain: it opens with Abu Hurayra's words إني سمعت رسول الله يقول (0-4), labelled link. In the full hadith these words sit inside Abu Hurayra's own speech, which would make them matn."
+    },
+    {
+      "hadith_id": 198888,
+      "segments": [[0, "chain"], [12, "matn"]]
+    },
+    {
+      "hadith_id": 621765,
+      "segments": [[0, "chain"], [82, "link"], [86, "matn"]],
+      "note": "The link is يقول قال رسول الله (82-85) and the matn starts at the addressee لعمار (86), by analogy with the rule for قال لمعاوية. وأحسبني قد سمعته من بعض المشيخة (58-63), Ya'qub b. Shayba's own words, and رجل قد سماه (75-77) are remarks on the chain itself and are kept as chain."
+    },
+    {
+      "hadith_id": 269154,
+      "segments": [[0, "chain"], [39, "link"], [43, "matn"], [54, "comment"]]
+    },
+    {
+      "hadith_id": 309027,
+      "segments": [[0, "chain"], [115, "link"], [116, "matn"], [133, "formula"], [136, "matn"]]
+    },
+    {
+      "hadith_id": 308220,
+      "segments": [[0, "chain"], [28, "link"], [30, "matn"], [57, "comment"], [58, "chain"], [60, "comment"], [64, "chain"], [78, "formula"], [79, "comment"]],
+      "note": "In the collector's comment, ابن ماجه (58-59) and his chain عن علي بن محمد ... عن محمد بن عون (64-77) are chain because the entry does not otherwise give that chain, although its earlier part (Ya'la b. Ubayd, Muhammad b. Awn) repeats the entry's own chain. في الحج من سننه (60-63) and فوقع بدلا (79-80) are comment, and به (78) is formula."
+    },
+    {
+      "hadith_id": 7786,
+      "segments": [[0, "chain"], [15, "link"], [16, "matn"]],
+      "note": "Ata, Ibn Abi Mulayka and A'isha all come inside Ibn Jurayj's story (قلت لعطاء ...), so by the story rule the matn starts at قلت (16) and فأخبرني ابن أبي مليكة عن عائشة قالت (31-37) stays matn. The rule as written covers only the last narrator; here the story is Ibn Jurayj's and all three narrators after him are named inside it. The alternative is chain at 31 and link at 37, which leaves the frame story (16-30) as a matn piece ahead of the rest of the chain."
+    },
+    {
+      "hadith_id": 324146,
+      "segments": [[0, "chain"], [26, "link"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 32382,
+      "segments": [[0, "chain"], [16, "link"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 706737,
+      "segments": [[0, "chain"], [41, "link"], [45, "matn"], [91, "chain"], [96, "formula"]]
+    },
+    {
+      "hadith_id": 708676,
+      "segments": [[0, "chain"], [54, "link"], [58, "matn"]]
+    },
+    {
+      "hadith_id": 685037,
+      "segments": [[0, "chain"], [16, "link"], [20, "matn"]]
+    },
+    {
+      "hadith_id": 415569,
+      "segments": [[0, "chain"], [9, "link"], [16, "matn"], [54, "comment"]],
+      "note": "Ruling 3 (2026-11-08): قال عبد الرزاق يقول استشالها استرجعها (54-59), Abd al-Razzaq's gloss on a word of the matn after the hadith ends, is comment."
+    }
+  ]
+}

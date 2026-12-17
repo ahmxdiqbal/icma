@@ -1,0 +1,117 @@
+{
+  "batch": "batch-013",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 669302,
+      "segments": [[0, "chain"], [32, "link"], [43, "matn"], [72, "comment"], [82, "chain"], [102, "formula"]],
+      "note": "The man in سمعت رجلا (30-31) is the last narrator, ذو الزوائد, whom the dataset lists. He is named only at the end, in فقيل: من هذا؟ قالوا: ذو الزوائد صاحب رسول الله (72-80), which I kept in the matn as a remark the narrator passes on with the hadith. In the closing comment رواه (81) is comment, the cited chain عبد الرحمن بن شيبة ... عن أبيهما (82-101) is chain, and نحو معناه (102-103) is formula. Rule C (2026-11-09): the setting في حجة الوداع (40-42) joins the link, which runs from يقول (32); the matn starts at أمر (43). Correction: فقيل: من هذا؟ قالوا: ذو الزوائد صاحب رسول الله (72-80) is a narrator's note after the hadith on who said it, so it is comment (rule of 2026-11-08), not matn."
+    },
+    {
+      "hadith_id": 147385,
+      "segments": [[0, "chain"], [25, "link"], [29, "matn"]]
+    },
+    {
+      "hadith_id": 328575,
+      "segments": [[0, "chain"], [15, "link"], [17, "matn"]],
+      "note": "قال يوم بدر: the قال carries a time phrase before the colon. Following the rule for a closing قال with an addressee (قال لمعاوية), I kept it in the matn, so the link is only أن النبي (15-16)."
+    },
+    {
+      "hadith_id": 104032,
+      "segments": [[0, "chain"], [23, "matn"]],
+      "note": "وذكر كلمة معناها (35-37) is a narrator saying that the words after it give the sense of the woman's word, not the word itself. It is passed on with the hadith, so it stays matn, but أبي زوجني رجلا ... is a paraphrase."
+    },
+    {
+      "hadith_id": 394675,
+      "segments": [[0, "chain"], [21, "link"], [25, "matn"]]
+    },
+    {
+      "hadith_id": 360687,
+      "segments": [[0, "chain"], [53, "link"], [62, "matn"]]
+    },
+    {
+      "hadith_id": 425441,
+      "segments": [[0, "chain"], [40, "link"], [44, "matn"]]
+    },
+    {
+      "hadith_id": 507694,
+      "segments": [[0, "chain"], [34, "link"], [39, "matn"], [50, "comment"]],
+      "note": "Rules A and C (2026-11-09): قال كنت مع ابن عمر (29-33) is chain; فقال سمعت رسول الله يقول (34-38) is link and the matn starts at من (39)."
+    },
+    {
+      "hadith_id": 697548,
+      "segments": [[0, "chain"], [29, "link"], [31, "matn"]],
+      "note": "كان يقول في سجوده: the verb carries a place phrase before the colon, so, as with a closing قال with an addressee, I kept كان يقول in the matn and labelled only أن النبي (29-30) link. The doc's link example أن نبي الله ﷺ كان يقول has the speech right after يقول."
+    },
+    {
+      "hadith_id": 683015,
+      "segments": [[0, "chain"], [16, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 48702,
+      "segments": [[0, "chain"], [18, "link"], [19, "matn"], [41, "formula"], [43, "matn"], [79, "chain"], [89, "link"], [91, "formula"], [96, "matn"]],
+      "note": "قال حجاج (41-42) gives the wording of one of the two joined teachers (محمد بن جعفر and حجاج), so it is formula, and أو من أنفسهم (43-45) is Hajjaj's alone. The shared matn resumes at فقال (46); both stretches are matn, so they form one segment."
+    },
+    {
+      "hadith_id": 318572,
+      "segments": [[0, "matn"]],
+      "note": "The text has none of the chains the dataset lists; it starts inside the hadith. The opening قال is the questioner's (قال: نبئني يا رسول الله), so every word is matn."
+    },
+    {
+      "hadith_id": 323855,
+      "segments": [[0, "chain"], [50, "link"], [53, "matn"]]
+    },
+    {
+      "hadith_id": 557055,
+      "segments": [[0, "chain"], [56, "link"], [57, "matn"]]
+    },
+    {
+      "hadith_id": 203341,
+      "segments": [[0, "chain"], [10, "link"], [12, "matn"]]
+    },
+    {
+      "hadith_id": 672119,
+      "segments": [[0, "chain"], [12, "link"], [13, "matn"]]
+    },
+    {
+      "hadith_id": 149547,
+      "segments": [[0, "chain"], [14, "link"], [15, "matn"], [35, "comment"]],
+      "note": "قال لنا أبو جعفر: سمعت المزني يقول: قال محمد بن إدريس الشافعي رحمه الله (35-48) brings al-Shafiʿi's remark down through the book's transmitters, al-Tahawi and al-Muzani. It introduces the collector's comment the way قال أبو داود does, so I labelled it comment, not chain. The remark itself (49-70), that Sufyan usually left out سأصوم يوما مكانه and accepted it a year before he died, is about this chain's wording but compares it with no other chain, so it is comment rather than formula."
+    },
+    {
+      "hadith_id": 691599,
+      "segments": [[0, "chain"], [25, "link"], [26, "matn"], [72, "formula"], [74, "chain"], [96, "link"], [97, "matn"], [113, "formula"]]
+    },
+    {
+      "hadith_id": 32826,
+      "segments": [[0, "chain"], [19, "link"], [20, "matn"]]
+    },
+    {
+      "hadith_id": 367784,
+      "segments": [[0, "chain"], [61, "link"], [65, "matn"]],
+      "note": "دخلنا على سفيان الثوري نعوده بمكة ... فقال سعيد: نعم (20-46) is a story about how Muhammad b. Yazid heard the hadith from Saʿid b. Hassan, told inside the chain. I labelled it chain: the chain continues after it to Umm Habiba, and the hadith itself starts at كلام (65). The rule for a last narrator named inside a story does not apply, since Saʿid is not the last narrator."
+    },
+    {
+      "hadith_id": 54929,
+      "segments": [[0, "chain"], [12, "link"], [16, "matn"], [25, "chain"], [39, "link"], [43, "formula"]]
+    },
+    {
+      "hadith_id": 692971,
+      "segments": [[0, "chain"], [30, "link"], [32, "chain"], [51, "link"], [54, "matn"]],
+      "note": "عن النبي ﷺ (30-31) ends the first chain just before وحدثنا, with no matn of its own; the two chains share the matn at the end. I labelled it link because it ties that chain to the Prophet."
+    },
+    {
+      "hadith_id": 175302,
+      "segments": [[0, "chain"], [25, "link"], [30, "matn"]]
+    },
+    {
+      "hadith_id": 397031,
+      "segments": [[0, "chain"], [58, "link"], [59, "matn"], [165, "comment"]]
+    },
+    {
+      "hadith_id": 408798,
+      "segments": [[0, "chain"], [24, "matn"], [46, "chain"], [65, "formula"]],
+      "note": "فوجدنا يزيد بن سنان قد حدثنا (0-5) is al-Tahawi's way of saying that Yazid told him. I labelled فوجدنا chain, as the doc does for the كما in كما قد حدثنا, rather than a one-word comment. The matn is Ibn ʿUmar's own reading of the verse, with no link to the Prophet, so it starts at في (24)."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "batch": "batch-065",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 486444,
+      "segments": [[0, "chain"], [29, "link"], [33, "matn"], [117, "formula"], [120, "matn"], [134, "formula"]],
+      "note": "قال (119) after زاد هارون is labelled formula together with زاد هارون (117-118): it is the collector's word introducing Harun's added words, not part of them. The added words لما كلم الله موسى ... غير الكلام (120-133) are matn, and والباقي نحوه (134-135) is formula."
+    },
+    {
+      "hadith_id": 107916,
+      "segments": [[0, "chain"], [31, "link"], [32, "matn"], [102, "formula"]]
+    },
+    {
+      "hadith_id": 348335,
+      "segments": [[0, "chain"], [23, "link"], [27, "matn"], [71, "chain"], [85, "link"], [88, "matn"], [94, "formula"]]
+    },
+    {
+      "hadith_id": 327614,
+      "segments": [[0, "chain"], [34, "link"], [35, "matn"]],
+      "note": "رأيت النبي عليه السلام (35-38) is kept in the matn as al-Bara's account of what he saw, by the rule that a story mentioning the Prophet stays; unlike سمعت رسول الله يقول it does not introduce the Prophet's speech. Only the lone قال (34) is link."
+    },
+    {
+      "hadith_id": 320050,
+      "segments": [[0, "chain"], [63, "link"], [64, "matn"], [95, "comment"], [96, "chain"], [97, "comment"], [101, "chain"], [112, "formula"], [115, "comment"]],
+      "note": "Rule A (2026-11-09): Zayd Abū ʿAyyāsh's question to Saʿd, أنه سأل سعد بن أبي وقاص عن البيضاء بالسلت (54-62), is chain; قال (63) is link, and the matn starts at بينهما (64). In the closing comment (95-116), الدارقطني (96) and the chain he is cited with, عن الحسن بن أحمد بن علي المادراني عن عمر بن محمد العطار (101-111), are chain; في الرواة عن مالك (97-100) is read as the title of al-Daraqutni's book, so comment. فأخبرنا فيه مثله (112-114) is unclear and may be corrupt; labelled formula because مثله says the cited chain gives the same wording, though it may instead be a remark that the two chains meet at al-'Attar (comment). قاله الصوري (115-116) is comment."
+    },
+    {
+      "hadith_id": 492151,
+      "segments": [[0, "chain"], [36, "link"], [37, "matn"], [91, "comment"]],
+      "note": "Ayyub's account of how he got the hadith, هذا الحديث ثم قال لي هل لك في صاحب هذا الحديث الذي حدثني ... فلقيته فقال حدثني قريب لي يقال له أنس بن مالك (10-35), is about the transmission, not the hadith, so it is labelled chain; the matn starts at أتيت (37) after Anas's lone قال (36). The text implies an unnamed man between Abu Qilaba and Anas (the صاحب هذا الحديث whom Ayyub met), whom the dataset chain does not list. The narrator's remark قال وكان بعد ذلك يتلهف ... حين دعاني (76-90) stays matn. Everything from قال أبو عبيد (91) is the collector's comment."
+    },
+    {
+      "hadith_id": 569665,
+      "segments": [[0, "chain"], [49, "link"], [50, "matn"]]
+    },
+    {
+      "hadith_id": 585603,
+      "segments": [[0, "chain"], [35, "link"], [37, "matn"], [64, "comment"], [72, "chain"], [121, "link"], [123, "formula"], [128, "comment"]],
+      "note": "ولجون حديث آخر مشكوك فيه ومختلف في إسناده (64-71) is Ibn 'Asakir's comment introducing a second hadith, whose chain follows (72-120). معنى حديث سلام بن مسكين (123-127) is formula pointing at a hadith not given in this entry. The entry ends with a cut-off note, انتهى يعني الذي (128-130), labelled comment."
+    },
+    {
+      "hadith_id": 696893,
+      "segments": [[0, "chain"], [32, "link"], [36, "matn"], [48, "comment"], [56, "chain"], [85, "link"], [87, "formula"], [88, "chain"], [116, "link"], [118, "formula"], [119, "comment"], [120, "chain"]],
+      "note": "أبو سلمة يقال هو المغيرة بن مسلم الخراساني (48-55) is the collector's note on a narrator, so comment. In ورواه عبد الرزاق عن سفيان عن أيوب عن أبي العالية, ورواه (119) is comment and the cited names (120-128) chain. The entry is cut off inside the collector's next chain, حدثناه الصائغ قال حدثنا قبيصة (129-133), labelled chain, so the chain segment runs 120-133."
+    },
+    {
+      "hadith_id": 696621,
+      "segments": [[0, "chain"], [24, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 27252,
+      "segments": [[0, "chain"], [26, "link"], [29, "matn"]]
+    },
+    {
+      "hadith_id": 713701,
+      "segments": [[0, "chain"], [28, "link"], [30, "chain"], [57, "link"], [61, "matn"]],
+      "note": "عن النبي (28-29) closes the first chain just before ح, with no matn after it; labelled link because it ties Abu Hurayra to the Prophet, the same way عن النبي before نحوه or مثله is labelled link in other entries of this batch."
+    },
+    {
+      "hadith_id": 347691,
+      "segments": [[0, "chain"], [35, "link"], [39, "matn"]]
+    },
+    {
+      "hadith_id": 506546,
+      "segments": [[0, "chain"], [27, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 158735,
+      "segments": [[0, "chain"], [18, "link"], [22, "matn"]]
+    },
+    {
+      "hadith_id": 686968,
+      "segments": [[0, "chain"], [23, "link"], [26, "matn"], [51, "chain"], [61, "formula"], [62, "comment"]],
+      "note": "ولم يقل عن أبي هريرة (62-66) is the collector's note that Jarir's chain stops at Abu Salih. عن أبي هريرة is quoted as the missing step, not cited as a chain, so the whole phrase is comment."
+    },
+    {
+      "hadith_id": 8783,
+      "segments": [[0, "chain"], [23, "matn"], [72, "chain"], [83, "formula"]]
+    },
+    {
+      "hadith_id": 136869,
+      "segments": [[0, "chain"], [28, "link"], [29, "matn"], [54, "comment"]],
+      "note": "يقول (28) in سمع جابر بن عبد الله رضي الله عنه يقول is labelled link, as Jabir's lone speech verb before his story, the same role as a lone قال. أخرجاه في الصحيح من حديث سفيان (54-59) is a source note without a cited chain, so all comment."
+    },
+    {
+      "hadith_id": 330250,
+      "segments": [[0, "chain"], [15, "matn"]]
+    },
+    {
+      "hadith_id": 348062,
+      "segments": [[0, "chain"], [24, "link"], [25, "matn"], [100, "chain"], [133, "link"], [135, "formula"], [136, "chain"], [165, "formula"], [166, "chain"], [169, "link"], [171, "formula"], [172, "chain"], [201, "link"], [203, "formula"], [204, "chain"], [245, "matn"], [252, "formula"], [254, "chain"], [286, "formula"], [287, "link"], [289, "formula"], [290, "chain"], [325, "formula"], [326, "link"], [328, "formula"], [329, "chain"], [352, "link"], [354, "formula"], [355, "matn"]],
+      "note": "Three chains give the start of a narrator's story before the collector cuts it short: انطلقت أنا و يحيى بن يعمر (159-164), حججت أنا ويحيى بن يعمر فمررنا بعبد الله بن عمر (276-285), and حججت أنا وحميد بن عبد الرحمن قال فلقينا ابن عمر كفة عن كفة فقال حدثني عمر (309-324). In each, فذكر is formula, a following عن ابن عمر (166-168) is chain, عن النبي is link, and نحوه or مثله is formula. In the last chain, وتؤمن بالقدر كله (355-357) follows نحوه with only a colon and no غير أن or وزاد; read as the words the collector quotes for this chain, so matn. Rule A (2026-11-09): the three stories tell only how the narrators met Ibn ʿUmar, so they are chain together with the قال before each (158, 275, 308); ʿUmar's own scene أنهم بينما هم جلوس عند رسول الله (245-251) stays matn."
+    },
+    {
+      "hadith_id": 709249,
+      "segments": [[0, "chain"], [79, "link"], [83, "matn"], [113, "formula"]]
+    },
+    {
+      "hadith_id": 73102,
+      "segments": [[0, "chain"], [37, "link"], [38, "matn"]]
+    },
+    {
+      "hadith_id": 37,
+      "segments": [[0, "chain"], [20, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 421251,
+      "segments": [[0, "chain"], [42, "link"], [46, "matn"]]
+    },
+    {
+      "hadith_id": 532873,
+      "segments": [[0, "chain"], [15, "link"], [17, "matn"]]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "batch": "batch-046",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 559766,
+      "segments": [[0, "chain"], [32, "link"], [36, "matn"], [45, "formula"]]
+    },
+    {
+      "hadith_id": 662087,
+      "segments": [[0, "chain"], [94, "link"], [95, "matn"], [131, "formula"], [133, "matn"]],
+      "note": "زاد ابن قايماز وأبو المنجا بن اللتي (19-25) adds a teacher to the chain, not words to the matn, so it stays chain. قلت أجل (104-105) is Salmān's answer inside the story (Abū Dāwūd's text has قال), so it stays matn although قلت often opens a comment. وفي رواية (131-132) names no chain; labelled formula, with the other version's words بروث أو رمة (133-135) as matn."
+    },
+    {
+      "hadith_id": 341329,
+      "segments": [[0, "chain"], [41, "link"], [42, "matn"]]
+    },
+    {
+      "hadith_id": 643853,
+      "segments": [[0, "chain"], [59, "link"], [60, "matn"]]
+    },
+    {
+      "hadith_id": 711440,
+      "segments": [[0, "chain"], [17, "link"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 302509,
+      "segments": [[0, "chain"], [35, "link"], [37, "chain"], [60, "link"], [64, "chain"], [86, "link"], [91, "matn"], [102, "formula"], [111, "link"], [114, "matn"]],
+      "note": "عن النبي (35-36) and أن رسول الله قال (60-63) end chains that are followed by another chain rather than a matn; labelled link. يقول (86) after أبا هريرة starts the link سمعت رسول الله يقول, as the narrator's قال does in قال قال رسول الله. After the formula ليس في حديث الأوزاعي غير هذا فأما الباقون فقالوا (102-110), قال رسول الله (111-113) is link and the other chains' longer wording is matn."
+    },
+    {
+      "hadith_id": 75411,
+      "segments": [[0, "chain"], [37, "link"], [41, "matn"], [55, "comment"]],
+      "note": "لمكة (41), the place the Prophet addresses after قال رسول الله, is kept in the matn; the link ends at الله (40)."
+    },
+    {
+      "hadith_id": 357896,
+      "segments": [[0, "chain"], [31, "link"], [35, "matn"], [65, "comment"]],
+      "note": "كان النبي يحدث (32-34) only frames the Prophet's words, like أن نبي الله كان يقول, so it is link with قال (31). تفرد عمر بن الخطاب بهذه الفضيلة لم يشركه فيها أحد (65-74) has no marker but reads as the collector's own remark, so it is comment."
+    },
+    {
+      "hadith_id": 416887,
+      "segments": [[0, "chain"], [28, "link"], [30, "matn"]]
+    },
+    {
+      "hadith_id": 223043,
+      "segments": [[0, "chain"], [7, "link"], [8, "matn"]],
+      "note": "يقول (7) after سمع الحسن is labelled link, like a narrator's lone قال before his story. The closing الآية (30) cuts short the Qur'an verse inside the matn, so it stays matn; the editor's سورة الأحزاب آية 52 (26-29) takes the matn label."
+    },
+    {
+      "hadith_id": 5141,
+      "segments": [[0, "chain"], [12, "matn"], [24, "comment"], [25, "chain"], [30, "formula"], [31, "matn"]],
+      "note": "وقال (30) introduces the words the collector gives for the cited chain قتيبة حدثنا العنقزي عن حنظلة (25-29), so it is formula and تضرب الصورة (31-32) is matn; تابعه (24) is comment."
+    },
+    {
+      "hadith_id": 688134,
+      "segments": [[0, "chain"], [21, "link"], [24, "matn"], [35, "chain"], [52, "link"], [54, "formula"]],
+      "note": "عن النبي (52-53) ends the second chain before the formula نحوه rather than before a matn; labelled link."
+    },
+    {
+      "hadith_id": 348921,
+      "segments": [[0, "chain"], [26, "link"], [30, "matn"]]
+    },
+    {
+      "hadith_id": 274777,
+      "segments": [[0, "chain"], [29, "link"], [33, "matn"], [37, "comment"]]
+    },
+    {
+      "hadith_id": 11768,
+      "segments": [[0, "chain"], [31, "link"], [35, "formula"], [39, "link"], [42, "matn"]],
+      "note": "وفي حديث ابن حاتم (35-38) gives Ibn Ḥātim's link عن النبي قال (39-41) in place of Naṣr's قال قال رسول الله (31-34); both are labelled link, with the formula between them."
+    },
+    {
+      "hadith_id": 113525,
+      "segments": [[0, "chain"], [29, "link"], [33, "matn"]],
+      "note": "حدثه (29), Anas's verb of passing the hadith on, is labelled link together with أن رسول الله (30-32), as the narrator's قال is in قال قال رسول الله."
+    },
+    {
+      "hadith_id": 144471,
+      "segments": [[0, "chain"], [70, "link"], [71, "matn"], [85, "chain"], [128, "formula"], [131, "comment"]],
+      "note": "The two chains ʿAmr b. ʿAlī adds after the matn, through Muʿādh (85-108) and through Yazīd b. Hārūn (109-127), are labelled chain although the dataset does not list them. وقال في رواية يزيد حبان بالنصب وفي رواية معاذ بالخفض (131-140) is about how a narrator's name is voweled in two chains, not about the matn's wording, so it is comment rather than formula."
+    },
+    {
+      "hadith_id": 102170,
+      "segments": [[0, "chain"], [28, "link"], [32, "matn"]]
+    },
+    {
+      "hadith_id": 27110,
+      "segments": [[0, "chain"], [19, "link"], [20, "matn"]],
+      "note": "سمعت عبد الله بن عمر بن الخطاب في مجلسه في المسجد (20-29) opens Abū Ghuṭayf's story of what Ibn ʿUmar did, so the matn starts at سمعت and قال (19) is link."
+    },
+    {
+      "hadith_id": 84533,
+      "segments": [[0, "chain"], [58, "link"], [59, "matn"]],
+      "note": "قال وقالت عائشة (85-87) brings in ʿĀʾisha's remark as part of what the chain passes on; kept matn, with no chain label."
+    },
+    {
+      "hadith_id": 678877,
+      "segments": [[0, "chain"], [13, "link"], [14, "matn"]]
+    },
+    {
+      "hadith_id": 421527,
+      "segments": [[0, "chain"], [33, "link"], [34, "matn"]]
+    },
+    {
+      "hadith_id": 507910,
+      "segments": [[0, "chain"], [54, "link"], [57, "matn"], [76, "comment"]],
+      "note": "In the comment, شعبة عن أبي الرجال (89-92) is the heading of a section on a narrator and names the entry's own chain, so it stays comment."
+    },
+    {
+      "hadith_id": 367220,
+      "segments": [[0, "chain"], [44, "link"], [46, "matn"], [56, "comment"], [65, "chain"], [94, "formula"], [96, "comment"], [98, "chain"], [105, "comment"]],
+      "note": "موقوفا (95) after بنحوه is kept in the formula because it says how this chain's version differs: it stops at Abū Hurayra. شاذان عن الثوري عن يحيى بن سعيد (98-104) is a chain the entry does not otherwise give, so it is chain inside the comment."
+    },
+    {
+      "hadith_id": 539459,
+      "segments": [[0, "chain"], [12, "matn"]]
+    }
+  ]
+}

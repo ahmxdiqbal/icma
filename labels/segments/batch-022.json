@@ -1,0 +1,119 @@
+{
+  "batch": "batch-022",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 346980,
+      "segments": [[0, "chain"], [44, "link"], [45, "matn"], [53, "chain"], [54, "comment"], [59, "chain"], [102, "formula"], [103, "comment"], [104, "chain"], [109, "formula"], [110, "comment"], [113, "chain"], [132, "formula"], [133, "comment"]],
+      "note": "Words 54-58 (اعلي من هذا بثلاثه رجال) are the collector saying the second chain is three narrators shorter; labelled comment inside the chain, like the closing فوقع بدلا عاليا. The chains after رواه النسائي (104-108, and وعن عبد الملك ... عن مالك at 113-131) are not otherwise in the entry, so they are chain, and the به after each is formula."
+    },
+    {
+      "hadith_id": 318313,
+      "segments": [[0, "chain"], [60, "link"], [61, "matn"], [79, "chain"], [85, "matn"], [99, "chain"], [106, "matn"], [111, "chain"]],
+      "note": "Words 68-122 are a dialogue in which a man presses Sufyan b. ʿUyayna (يا ابا محمد) on whether he heard this from ʿAmr, and Sufyan names the chain he really had it through. Al-Ramadi passes the dialogue on, so it is matn. The chains Sufyan names are chain: ابن جريج عن عمرو بن دينار (79-84), and from قال at 99 and at 111, following the rule for a narrator who speaks again to add a chain."
+    },
+    {
+      "hadith_id": 578437,
+      "segments": [[0, "chain"], [57, "link"], [58, "matn"], [64, "formula"], [68, "matn"], [76, "comment"], [77, "chain"]],
+      "note": "وقال ابن المقرئ نا زهير (41-45) gives Ibn al-Muqriʾ's form of the next narrator's name (Zuhayr for Abu Khaythama); labelled chain, since it is about the chain and not about the wording."
+    },
+    {
+      "hadith_id": 343582,
+      "segments": [[0, "chain"], [47, "link"], [48, "matn"], [82, "comment"]]
+    },
+    {
+      "hadith_id": 308595,
+      "segments": [[0, "chain"], [15, "link"], [16, "matn"], [41, "comment"], [42, "chain"], [43, "comment"], [47, "chain"], [54, "comment"]],
+      "note": "وبه (0) stands for the chain given before this entry ('by the same chain'); labelled chain, not formula, because it opens the chain rather than comparing wordings. في الفضائل من صحيحه (43-46) says where Muslim has it and is comment, between the cited chain's مسلم and عن محمد بن المثني."
+    },
+    {
+      "hadith_id": 27206,
+      "segments": [[0, "chain"], [22, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 407725,
+      "segments": [[0, "chain"], [38, "link"], [40, "matn"], [60, "formula"], [63, "matn"]],
+      "note": "Rule A (2026-11-09): al-Shaʿbī's remark on a narrator and his account of sitting with Ibn ʿUmar (18-37) are chain; أنه قال (38-39) is link, and the matn starts at كان (40)."
+    },
+    {
+      "hadith_id": 336938,
+      "segments": [[0, "chain"], [27, "link"], [31, "matn"]]
+    },
+    {
+      "hadith_id": 548128,
+      "segments": [[0, "chain"], [24, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 78303,
+      "segments": [[0, "chain"], [60, "link"], [70, "matn"], [105, "comment"]],
+      "note": "لي in قال لي رسول الله (62) is kept in the link: it names the narrator himself as the one addressed, and the matn starts at يا علي, which already shows the addressee. Compare لابي ذر in 189448."
+    },
+    {
+      "hadith_id": 91239,
+      "segments": [[0, "chain"], [56, "link"], [57, "matn"], [84, "formula"], [88, "comment"], [89, "chain"]]
+    },
+    {
+      "hadith_id": 652633,
+      "segments": [[0, "chain"], [54, "matn"]],
+      "note": "The entry opens mid-sentence in al-Rafiʿi's account (من ابي طلحه ... الخطب ما رواه عن ... بسماعه منه بقزوين سنه سبع وثمانين ومائتين); all of it is labelled chain, as transmission words with the place and year of hearing. قال قال انس (51-53) is chain: Anas is named after قال, so there is no separate link."
+    },
+    {
+      "hadith_id": 682804,
+      "segments": [[0, "chain"], [33, "link"], [37, "matn"], [61, "chain"], [72, "formula"]]
+    },
+    {
+      "hadith_id": 16692,
+      "segments": [[0, "chain"], [18, "link"], [21, "matn"], [114, "comment"], [121, "chain"], [128, "formula"], [131, "matn"], [132, "comment"], [136, "chain"], [153, "formula"], [156, "link"], [157, "matn"], [173, "comment"], [177, "chain"], [185, "comment"], [199, "chain"], [200, "comment"]],
+      "note": "قال احمد قال عنبسه يعني عن يونس (121-127) is Ahmad b. Salih adding ʿAnbasa's chain, so chain; في هذا الحديث is formula and لذكري matn. In the second chain, في هذا الخبر is formula and the lone قال (156) link; فقال رسول الله stays in the matn because the ف continues a story. In Abu Dawud's comment, الاوزاعي (199) is a chain the entry does not give, so chain, while وابان العطار عن معمر (200-203) repeats the entry's own chain, so comment. Ruling 3 (2026-11-08): قال يونس وكان ابن شهاب يقرؤها كذلك (114-120) and Ahmad's gloss قال احمد الكري النعاس (132-135) are comment."
+    },
+    {
+      "hadith_id": 321714,
+      "segments": [[0, "chain"], [83, "link"], [84, "matn"], [99, "comment"], [160, "chain"], [186, "comment"], [187, "chain"], [196, "comment"], [198, "chain"], [220, "formula"], [226, "comment"]],
+      "note": "وبعضهم يزيد علي بعض في الحديث (220-225) is labelled formula, as the collector's words on how the cited chains' wordings differ; comment would also be defensible. الامام (160) is chain as Muslim's title in the cited chain; في الشمائل (196-197) is comment."
+    },
+    {
+      "hadith_id": 660172,
+      "segments": [[0, "chain"], [69, "link"], [74, "matn"], [79, "comment"], [96, "chain"], [105, "comment"], [119, "chain"], [130, "comment"], [138, "chain"], [147, "comment"], [148, "chain"], [156, "comment"]],
+      "note": "Following the open convention, cited chains that repeat the entry's own chains stay comment: سعد بن محمد ... عن هديه (81-91) and والفضل بن موسي ... عن جعفر بن سليمان عن هشام (105-116). Chains the entry does not give are chain: النضر بن شميل يرويه عن هشام بن حسان نفسه (96-104), ابو الربيع ... عن هديه بن عبد الوهاب (119-129), يحيي بن محمد بن اعين عن النضر عن هشام (138-146) and عبد الله بن احمد بن حنبل عن هديه (148-155). حديث النضر بن شميل and حديث الفضل بن موسي stay comment. يلبي (73) is in the link, where يقول usually stands."
+    },
+    {
+      "hadith_id": 68337,
+      "segments": [[0, "chain"], [38, "link"], [39, "matn"]]
+    },
+    {
+      "hadith_id": 490366,
+      "segments": [[0, "chain"], [42, "link"], [46, "matn"]]
+    },
+    {
+      "hadith_id": 207583,
+      "segments": [[0, "chain"], [38, "link"], [39, "matn"], [67, "chain"], [88, "comment"], [89, "formula"], [92, "comment"], [95, "chain"], [105, "comment"]],
+      "note": "قلت (88) marks al-Haythami's own words, so comment; فذكر نحوه باختصار is formula. In al-Bazzar's comment, بعضهم عن حماد عن بديل عن عطاء بن ابي رباح (95-104) is labelled chain: the names repeat the entry's chain, but this chain stops at ʿAta' with no Companion and runs through unnamed students of Hammad, so the entry does not otherwise give it."
+    },
+    {
+      "hadith_id": 300144,
+      "segments": [[0, "chain"], [14, "matn"]]
+    },
+    {
+      "hadith_id": 315958,
+      "segments": [[0, "chain"], [32, "link"], [36, "matn"]]
+    },
+    {
+      "hadith_id": 657333,
+      "segments": [[0, "chain"], [41, "matn"]]
+    },
+    {
+      "hadith_id": 189448,
+      "segments": [[0, "chain"], [18, "link"], [22, "matn"], [93, "chain"], [120, "link"], [122, "formula"], [123, "chain"], [148, "formula"], [151, "matn"]],
+      "note": "لابي ذر (22-23), the person the Prophet addresses, starts the matn rather than ending the link (قال قال رسول الله, 18-21), so the matn keeps who was addressed; unlike لي in 78303 it names a person in the story, not the narrator. The editor's page mark @ 9: 63 @ (93-94) falls between the matn and the next chain; it is attached to the chain so the matn stays clean. رواه (0) and ورواه (95) open al-Busiri's chains, so chain. عن النبي (120-121) before فذكره is link."
+    },
+    {
+      "hadith_id": 139237,
+      "segments": [[0, "chain"], [56, "link"], [57, "matn"], [286, "formula"], [295, "matn"], [305, "formula"], [308, "matn"], [322, "formula"], [324, "comment"], [330, "chain"]],
+      "note": "In Ibn ʿAbdan's wording, قال (295) is read as ʿAli speaking to Shurayh (يا شريح), so matn rather than formula; وقال في اخره (305-307) is formula and the قال after it (308) is the narrator's, inside the matn."
+    },
+    {
+      "hadith_id": 115755,
+      "segments": [[0, "chain"], [27, "link"], [29, "matn"]]
+    }
+  ]
+}

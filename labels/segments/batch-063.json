@@ -1,0 +1,115 @@
+{
+  "batch": "batch-063",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 342539,
+      "segments": [[0, "chain"], [104, "formula"], [109, "chain"], [136, "link"], [140, "matn"], [157, "formula"], [161, "matn"], [169, "formula"], [173, "matn"]],
+      "note": "Words 157-160 (ومن غير هذا الطريق, 'from another chain') and 169-172 (ومن روايتنا عن الترمذي) are Qāḍī ʿIyāḍ's own words introducing the wording of chains he does not give, the way وفي رواية فلان does, so both are formula and the words each one quotes (161-168, 173-178) are matn. الترمذي is kept inside the formula, as فلان is in وفي رواية فلان; labelling عن الترمذي as chain would also be defensible."
+    },
+    {
+      "hadith_id": 320001,
+      "segments": [[0, "chain"], [47, "link"], [51, "matn"]]
+    },
+    {
+      "hadith_id": 489266,
+      "segments": [[0, "chain"], [35, "link"], [36, "matn"]]
+    },
+    {
+      "hadith_id": 157908,
+      "segments": [[0, "chain"], [23, "link"], [28, "matn"]],
+      "note": "After the last narrator أبي سعيد الخدري, أنه سمعه (21-22) describes Abū al-Waddāk hearing him, so it stays chain; يقول (23) is Abū Saʿīd's own verb of saying before قال: قال رسول الله ﷺ, so the link starts there, as a narrator's lone قال would. Ending the chain after يقول would also be defensible."
+    },
+    {
+      "hadith_id": 362414,
+      "segments": [[0, "chain"], [74, "link"], [75, "matn"]]
+    },
+    {
+      "hadith_id": 469127,
+      "segments": [[0, "chain"], [28, "link"], [32, "matn"]],
+      "note": "Word 0 وأن ties the chain to al-Ṭabarī's preceding argument ('and [because] ʿAbd Allāh b. Abī Ziyād told me'); labelled chain as a joining word, like كما قد in كما قد حدثنا."
+    },
+    {
+      "hadith_id": 416428,
+      "segments": [[0, "chain"], [60, "link"], [64, "matn"]],
+      "note": "سألت الزهري عن رجل صلى فنسي القراءة فقال الزهري (43-51) is al-Awzāʿī asking al-Zuhrī about a man who forgot to recite, which led al-Zuhrī to tell the hadith. It is labelled chain because the chain goes on through al-Zuhrī to ʿUbāda and the matn starts only after ʿUbāda. If such a question should count as part of the matn, these words would be matn. The dataset's chain has عبد الله بن حفص القرشي where the entry has al-Zuhrī."
+    },
+    {
+      "hadith_id": 64820,
+      "segments": [[0, "chain"], [30, "link"], [32, "matn"]]
+    },
+    {
+      "hadith_id": 130136,
+      "segments": [[0, "chain"], [35, "link"], [36, "matn"], [66, "formula"], [73, "chain"], [82, "comment"]],
+      "note": "وبقريب من معناه روي في إحدى الروايتين (66-72) is labelled formula because it says how the wording of the chains it cites relates to this one, like بمعناه. Those chains, عن إسرائيل عن سماك وعن أبي الأحوص عن سماك (73-81), are not otherwise in the entry, so they are chain. In the closing remark (82-96), سماك بن حرب عن سعيد بن جبير points back at the entry's own chain, so it stays comment."
+    },
+    {
+      "hadith_id": 343321,
+      "segments": [[0, "chain"], [62, "matn"], [91, "comment"]]
+    },
+    {
+      "hadith_id": 406831,
+      "segments": [[0, "chain"], [25, "matn"]]
+    },
+    {
+      "hadith_id": 491505,
+      "segments": [[0, "chain"], [8, "link"], [12, "matn"]]
+    },
+    {
+      "hadith_id": 314487,
+      "segments": [[0, "chain"], [32, "link"], [35, "matn"]]
+    },
+    {
+      "hadith_id": 679367,
+      "segments": [[0, "chain"], [14, "link"], [15, "matn"]]
+    },
+    {
+      "hadith_id": 109627,
+      "segments": [[0, "chain"], [27, "link"], [29, "matn"]]
+    },
+    {
+      "hadith_id": 339280,
+      "segments": [[0, "chain"], [54, "link"], [58, "matn"]]
+    },
+    {
+      "hadith_id": 147831,
+      "segments": [[0, "chain"], [13, "link"], [16, "matn"]]
+    },
+    {
+      "hadith_id": 533519,
+      "segments": [[0, "chain"], [16, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 679064,
+      "segments": [[0, "chain"], [17, "link"], [18, "matn"]]
+    },
+    {
+      "hadith_id": 666772,
+      "segments": [[0, "chain"], [19, "link"], [20, "matn"], [106, "chain"], [122, "matn"]],
+      "note": "At 106 the narrator Ḥarām b. ʿUthmān speaks again to add another chain (حدثني سعيد بن معاذ وغيره), so a chain starts at قال, and his lead-in حدثت بهذا الحديث بالعراق فلما قدمت المدينة stays in it, as ثم لقيت فلانا does in the example in docs/segment-labels.md. What they told him, أنهم حضروا ذلك حين قاله زيد بن أرقم ليزيد (122-130), is labelled matn as the words that added chain carries. The dataset lists no chain for this addition."
+    },
+    {
+      "hadith_id": 352363,
+      "segments": [[0, "chain"], [25, "link"], [29, "matn"]],
+      "note": "قال: قال رسول الله ﷺ (25-28) is the link, and the matn starts at لعمه (29) so it keeps who the Prophet was speaking to. Starting the matn at the second قال, as the قال لمعاوية rule in docs/chain-wording.md does, would also keep the addressee but would put رسول الله ﷺ in the matn."
+    },
+    {
+      "hadith_id": 413069,
+      "segments": [[0, "chain"], [16, "formula"], [17, "chain"], [39, "link"], [40, "matn"]],
+      "note": "ما قد (0-1) is al-Ṭaḥāwī's lead-in to the chain, labelled chain like كما قد حدثنا. بنحوه (16), after the two joined teachers, is formula. هكذا قال عبد الله في حديثه وفي حديث عمرو (21-29) records that ʿAbd Allāh said حدثنا أبو المليح and ʿAmr said عن أبي المليح; it is about the words of transmission, not the matn's wording, so it stays chain rather than formula."
+    },
+    {
+      "hadith_id": 155264,
+      "segments": [[0, "chain"], [14, "link"], [19, "matn"]],
+      "note": "Ruling 2 (2026-11-08): قال لها (17-18), the person the Prophet speaks to, is link; the matn starts at يا أسماء (19)."
+    },
+    {
+      "hadith_id": 394554,
+      "segments": [[0, "chain"], [20, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 291661,
+      "segments": [[0, "chain"], [21, "link"], [25, "matn"]]
+    }
+  ]
+}

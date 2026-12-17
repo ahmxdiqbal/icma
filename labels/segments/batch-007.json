@@ -1,0 +1,112 @@
+{
+  "batch": "batch-007",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 649887,
+      "segments": [[0, "chain"], [56, "link"], [60, "matn"], [70, "comment"], [81, "chain"], [156, "formula"], [158, "comment"]],
+      "note": "Rules A and C (2026-11-09), with the 2026-11-08 rule on a question answered with the chain: Ziyād's visit to Hind, his question and her answer قالت سمعت أبي (31-55) are chain, and so is the same visit in the second chain (133-155) before فذكر مثله. Al-Muhallab, the earliest narrator, takes the Companion's place, so يقول قال رسول الله (56-59) is link and the matn starts at أطولكن (60)."
+    },
+    {
+      "hadith_id": 207250,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 700520,
+      "segments": [[0, "chain"], [7, "link"], [8, "matn"]]
+    },
+    {
+      "hadith_id": 307615,
+      "segments": [[0, "chain"], [59, "link"], [67, "matn"], [79, "comment"], [80, "chain"], [85, "comment"]],
+      "note": "Words 80-84 (مسلم من طريق عبد الرزاق) are labelled chain, following the convention for رواه مسلم عن قتيبة, because من طريق names the narrator through whom Muslim has the hadith. ʿAbd al-Razzāq is also in the entry's own chain, so a reviewer could instead keep 79-88 all comment, as a bare mention of Muslim."
+    },
+    {
+      "hadith_id": 58984,
+      "segments": [[0, "chain"], [14, "link"], [21, "matn"], [34, "formula"], [36, "matn"], [37, "chain"], [49, "link"], [52, "formula"]],
+      "note": "Words 14-20 (قال شعبة: رفعه مرة إلى النبي ﷺ قال) are labelled link. Shuʿba's remark that the hadith was once traced back to the Prophet is the only thing tying this chain to the Prophet before the matn. The alternative is chain for قال شعبة رفعه مرة (14-17) and link for إلى النبي قال (18-20), which splits one phrase."
+    },
+    {
+      "hadith_id": 654800,
+      "segments": [[0, "chain"], [34, "link"], [35, "matn"], [141, "comment"], [170, "chain"], [199, "link"], [201, "matn"], [213, "formula"], [221, "chain"], [252, "link"], [253, "matn"], [260, "formula"]]
+    },
+    {
+      "hadith_id": 91714,
+      "segments": [[0, "chain"], [61, "link"], [65, "matn"], [80, "formula"], [86, "matn"], [124, "comment"], [125, "chain"]]
+    },
+    {
+      "hadith_id": 307467,
+      "segments": [[0, "chain"], [75, "link"], [78, "matn"]]
+    },
+    {
+      "hadith_id": 516807,
+      "segments": [[0, "chain"], [35, "matn"], [86, "formula"], [107, "matn"], [148, "formula"], [153, "matn"], [171, "formula"], [176, "matn"]]
+    },
+    {
+      "hadith_id": 709414,
+      "segments": [[0, "chain"], [58, "link"], [62, "matn"], [129, "comment"]],
+      "note": "Words 129-190 (قال بعض الزهاد: رأيت رجلا ...) are labelled comment. They are a story from an unnamed ascetic that Ibn al-Jawzī adds after the hadith, with no chain, and they are not part of the hadith. Labelling بعض الزهاد as chain and the story as matn would create a chain the dataset does not have."
+    },
+    {
+      "hadith_id": 307339,
+      "segments": [[0, "chain"], [51, "link"], [55, "matn"]]
+    },
+    {
+      "hadith_id": 156425,
+      "segments": [[0, "chain"], [13, "matn"]]
+    },
+    {
+      "hadith_id": 149045,
+      "segments": [[0, "chain"], [18, "matn"]]
+    },
+    {
+      "hadith_id": 94369,
+      "segments": [[0, "chain"], [76, "link"], [80, "matn"], [90, "comment"], [98, "chain"], [103, "comment"]]
+    },
+    {
+      "hadith_id": 196901,
+      "segments": [[0, "chain"], [14, "link"], [15, "matn"]]
+    },
+    {
+      "hadith_id": 83170,
+      "segments": [[0, "chain"], [14, "formula"], [16, "chain"], [44, "link"], [45, "matn"]],
+      "note": "Words 14-15 (المعنى واحد) are labelled formula: Abū Dāwūd's statement that the matns of his three teachers agree in meaning, although it sits inside the chain, like a واللفظ لفلان placed there. Words 30-39 (قال ابن عيسى في حديثه: ابن أبي بكر، ثم اتفقوا) are labelled chain, not formula, because they report how each teacher named the narrator ʿAbd Allāh b. Muḥammad, not how their matns differ."
+    },
+    {
+      "hadith_id": 703909,
+      "segments": [[0, "chain"], [44, "link"], [45, "matn"], [71, "comment"], [73, "chain"], [90, "comment"], [91, "chain"]]
+    },
+    {
+      "hadith_id": 423882,
+      "segments": [[0, "chain"], [23, "link"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 697434,
+      "segments": [[0, "chain"], [30, "link"], [31, "matn"]]
+    },
+    {
+      "hadith_id": 367033,
+      "segments": [[0, "chain"], [45, "link"], [48, "matn"], [51, "formula"], [57, "matn"], [62, "formula"], [65, "chain"], [78, "formula"], [81, "comment"], [82, "chain"], [88, "comment"], [100, "chain"], [121, "comment"], [185, "chain"]],
+      "note": "Words 62-64 (وقال في آخره) are a formula. Yaḥyā's added chain through Shuʿba (65-77) is chain, under the rule for a narrator who adds a chain, and في هذا الحديث (78-80) is a formula like بهذا الحديث. Words 121-184: Hammām's story about whether Qatāda heard this hadith from Muṭarrif is labelled comment. Al-Bayhaqī cites this chain as evidence for his own comment (وأما همام بن يحيى فإنه زعم ...), the story gives none of the hadith's words, and chain-wording.md treats a chain cited in the comment whose words are about chains as a reference. If the story is instead read as what this chain passes on, 120 (قال) becomes link and 121-184 matn. Qatāda's answer naming his three teachers (185-208, فقال حدثنيه ثلاثة عنه ... وذكر ثالثا لم يحفظه همام) is chain; the unnamed third is treated like عن رجل لم يسمه."
+    },
+    {
+      "hadith_id": 29906,
+      "segments": [[0, "chain"], [12, "link"], [13, "matn"]]
+    },
+    {
+      "hadith_id": 696695,
+      "segments": [[0, "chain"], [19, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 32881,
+      "segments": [[0, "chain"], [19, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 112960,
+      "segments": [[0, "chain"], [8, "link"], [9, "matn"]]
+    },
+    {
+      "hadith_id": 316884,
+      "segments": [[0, "chain"], [24, "link"], [25, "matn"]]
+    }
+  ]
+}

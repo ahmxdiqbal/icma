@@ -1,0 +1,115 @@
+{
+  "batch": "batch-032",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 517939,
+      "segments": [[0, "chain"], [104, "link"], [105, "matn"], [285, "comment"]],
+      "note": "Words 285-303 (قال الطبراني: لا يروى عن زهير بن صرد بهذا التمام إلا بهذا الإسناد، تفرد به عبيد الله بن رماحس): al-Tabarani is a narrator in this chain, but the words are his judgement on the chain, not something passed on with the hadith, so they are comment rather than matn. Word 104 يقول after سمعت أبا جرول زهير بن صرد is the Companion's lone speech verb before his story, labelled link like a lone قال."
+    },
+    {
+      "hadith_id": 686529,
+      "segments": [[0, "chain"], [23, "link"], [26, "matn"]]
+    },
+    {
+      "hadith_id": 554266,
+      "segments": [[0, "chain"], [24, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 369940,
+      "segments": [[0, "chain"], [33, "link"], [37, "matn"], [68, "comment"], [69, "chain"]]
+    },
+    {
+      "hadith_id": 142436,
+      "segments": [[0, "chain"], [37, "link"], [41, "matn"]],
+      "note": "Words 13-19 (فيما ألزم العراقيين في مخالفة علي حكاية) say where and how al-Shafi'i gave the report: in his case against the Iraqis, as a report he did not hear himself. Kept in chain as a note on the transmission, like سماعا or إملاء elsewhere."
+    },
+    {
+      "hadith_id": 140739,
+      "segments": [[0, "chain"], [73, "link"], [74, "matn"], [165, "chain"], [194, "formula"], [197, "chain"], [223, "formula"], [224, "link"]],
+      "note": "Words 224-226 (يعني عن النبي ﷺ) follow the formula بمعناه and no matn comes after them; they say that Abu al-Darda' gave this chain's version from the Prophet. Labelled link because they tie the last narrator to the Prophet; comment would also be defensible. Word 197 وقال introduces Abu Dawud's second chain, so the chain starts there. Rule A (2026-11-09): Kathīr b. Qays's account of sitting with Abū al-Dardāʾ and the visitor's request (48-72) is chain; قال (73) is link and the matn starts at Abū al-Dardāʾ's first words, ولا (74)."
+    },
+    {
+      "hadith_id": 541632,
+      "segments": [[0, "link"], [3, "matn"]],
+      "note": "The entry gives no chain; it continues an earlier entry. قال وكان يقول (words 0-2) is read as the last narrator's words introducing what the Prophet used to say, so link, by analogy with أن نبي الله ﷺ كان يقول. The Prophet is not named, so this rests on the famous version of the hadith."
+    },
+    {
+      "hadith_id": 82765,
+      "segments": [[0, "chain"], [43, "link"], [44, "matn"], [70, "formula"], [75, "link"], [77, "matn"]],
+      "note": "Words 70-74 (هذا لفظ عمار ولفظ شعبة) form one formula. In Shu'ba's quoted wording, أن النبي ﷺ (75-76) is labelled link and his matn starts at سئل, following the start rule."
+    },
+    {
+      "hadith_id": 336495,
+      "segments": [[0, "chain"], [30, "link"], [31, "matn"], [60, "comment"]]
+    },
+    {
+      "hadith_id": 663165,
+      "segments": [[0, "chain"], [72, "link"], [73, "matn"], [112, "comment"], [115, "chain"], [128, "comment"], [136, "chain"], [146, "formula"]],
+      "note": "In al-Mizzi's comment (112-146) the two chains of the unnamed collector (from the book titles, al-Nasa'i) are chain: عن أحمد بن يوسف السلمي عن أبي المغيرة عبد القدوس بن الحجاج الخولاني, and عن عمرو بن عثمان الحمصي عن بقية بن الوليد عنه. The closing نحوه is formula because it describes that chain's wording. رواه في الوليمة، فوقع لنا بدلا عاليا and ورواه في اليوم والليلة stay comment."
+    },
+    {
+      "hadith_id": 283515,
+      "segments": [[0, "chain"], [32, "link"], [37, "matn"]],
+      "note": "Rule A (2026-11-09): Ibn al-Daylamī's meeting with Zayd b. Thābit and his question (26-31) are chain; by rule C the link runs from فقال (32) through يقول (36) and the matn starts at لو (37)."
+    },
+    {
+      "hadith_id": 572011,
+      "segments": [[0, "chain"], [65, "link"], [68, "matn"], [85, "formula"]]
+    },
+    {
+      "hadith_id": 80801,
+      "segments": [[0, "chain"], [42, "link"], [43, "matn"], [166, "comment"]]
+    },
+    {
+      "hadith_id": 141079,
+      "segments": [[0, "chain"], [47, "link"], [48, "matn"], [65, "comment"]],
+      "note": "Rule A (2026-11-09): Abū Naḍra's request to Abū Saʿīd (37-46) is chain; قال (47) is link and the matn starts at لا (48)."
+    },
+    {
+      "hadith_id": 324597,
+      "segments": [[0, "chain"], [38, "link"], [47, "matn"]]
+    },
+    {
+      "hadith_id": 103944,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 333704,
+      "segments": [[0, "chain"], [41, "link"], [42, "matn"], [81, "formula"], [85, "matn"], [96, "chain"], [114, "formula"]]
+    },
+    {
+      "hadith_id": 11447,
+      "segments": [[0, "chain"], [20, "link"], [25, "matn"], [73, "chain"], [93, "formula"]]
+    },
+    {
+      "hadith_id": 339785,
+      "segments": [[0, "chain"], [55, "link"], [59, "matn"]]
+    },
+    {
+      "hadith_id": 653543,
+      "segments": [[0, "chain"], [53, "link"], [57, "matn"]]
+    },
+    {
+      "hadith_id": 342831,
+      "segments": [[0, "chain"], [65, "link"], [66, "matn"], [122, "comment"]]
+    },
+    {
+      "hadith_id": 2281,
+      "segments": [[0, "chain"], [18, "link"], [22, "matn"], [61, "comment"]],
+      "note": "قال إسماعيل بن أبي أويس (65-69) inside al-Bukhari's comment names the source of a note on a narrator's name, not a chain of this hadith, so it stays comment."
+    },
+    {
+      "hadith_id": 674850,
+      "segments": [[0, "chain"], [19, "link"], [20, "matn"]]
+    },
+    {
+      "hadith_id": 660123,
+      "segments": [[0, "chain"], [76, "link"], [79, "matn"]]
+    },
+    {
+      "hadith_id": 400721,
+      "segments": [[0, "chain"], [12, "matn"]]
+    }
+  ]
+}

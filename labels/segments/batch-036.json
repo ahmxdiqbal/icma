@@ -1,0 +1,117 @@
+{
+  "batch": "batch-036",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 219366,
+      "segments": [[0, "chain"], [7, "matn"]],
+      "note": "Words 7-10 أن عمر بن الخطاب: the dataset's last narrator ʿUmar (after a gap) is the subject of Abū Qilāba's story (أن عمر بن الخطاب مر برجل ...), so the matn starts where the story starts, at the bare أن."
+    },
+    {
+      "hadith_id": 306306,
+      "segments": [[0, "chain"], [43, "link"], [47, "matn"]]
+    },
+    {
+      "hadith_id": 574548,
+      "segments": [[0, "chain"], [61, "link"], [65, "matn"]]
+    },
+    {
+      "hadith_id": 304892,
+      "segments": [[0, "chain"], [14, "comment"], [21, "chain"], [28, "link"], [32, "matn"]],
+      "note": "Words 14-20 قال الإسماعيلي يقال هو عاصم بن هلال: the collector's note identifying أبو النضر, labelled comment throughout. The dataset lists عاصم بن هلال as a separate narrator after أبو النضر (read as يحيى بن كثير), but the text makes them one man; if names inside such a note should keep chain, words 18-20 would be chain."
+    },
+    {
+      "hadith_id": 343417,
+      "segments": [[0, "chain"], [69, "link"], [70, "matn"]]
+    },
+    {
+      "hadith_id": 320412,
+      "segments": [[0, "chain"], [37, "link"], [41, "matn"]]
+    },
+    {
+      "hadith_id": 648415,
+      "segments": [[0, "chain"], [66, "matn"]],
+      "note": "The dataset's last narrator أبو هاشم بن عتبة is named inside Abū Hurayra's story (وفينا الرجل الصالح أبو هاشم ...), so the matn starts where Kuhayl's account of Abū Hurayra's visit starts, at the bare أنه (66); there is no link."
+    },
+    {
+      "hadith_id": 402457,
+      "segments": [[0, "chain"], [32, "link"], [36, "matn"]]
+    },
+    {
+      "hadith_id": 688720,
+      "segments": [[0, "chain"], [11, "matn"]],
+      "note": "Words 11-12 أن معاوية: the dataset ends one chain at Muʿāwiya and one at Ibn ʿAbbās, but Ibn Mawhab tells a scene (Muʿāwiya speaking to Ibn ʿAbbās as Marwān comes in and leaves), so the matn starts at the bare أن. Taking Muʿāwiya as the last narrator would start the matn at قال (13)."
+    },
+    {
+      "hadith_id": 556010,
+      "segments": [[0, "chain"], [22, "link"], [26, "matn"]]
+    },
+    {
+      "hadith_id": 695628,
+      "segments": [[0, "chain"], [25, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 360680,
+      "segments": [[0, "chain"], [56, "link"], [57, "matn"]]
+    },
+    {
+      "hadith_id": 94295,
+      "segments": [[0, "chain"], [53, "matn"], [74, "comment"], [75, "chain"], [92, "comment"], [93, "chain"]]
+    },
+    {
+      "hadith_id": 550208,
+      "segments": [[0, "chain"], [31, "link"], [32, "matn"], [72, "formula"], [78, "matn"]],
+      "note": "Words 72-77 ثم ذكر قصة طويلة قال فيها: an abridgement in the middle of Abū Dharr's story, labelled formula like وذكر الحديث; the quoted words resume at قلت (78) and are matn."
+    },
+    {
+      "hadith_id": 491299,
+      "segments": [[0, "chain"], [38, "link"], [43, "matn"], [108, "comment"], [109, "chain"]]
+    },
+    {
+      "hadith_id": 119760,
+      "segments": [[0, "chain"], [36, "link"], [37, "matn"]],
+      "note": "Rule A (2026-11-09): Abū Juḥayfa's question to ʿAlī (26-35) is chain; فقال (36) is link and the matn starts at لا (37)."
+    },
+    {
+      "hadith_id": 308174,
+      "segments": [[0, "chain"], [158, "link"], [159, "matn"], [169, "comment"], [170, "chain"], [171, "comment"], [173, "chain"], [174, "comment"], [176, "chain"], [187, "formula"], [188, "comment"], [189, "chain"], [206, "comment"]],
+      "note": "Word 205 سلمهبه joins سلمة and به in the source text; it can carry one label only, so it is chain and the به inside it is lost. In the takhrij, the book names في الشمائل (171-172) and في السنن (174-175) are comment between the cited chains' names, and the closing به (187) is formula. Words 206-220 ومطرف هو ابن عبد الله بن الشخير ... are the collector's note on a narrator, comment."
+    },
+    {
+      "hadith_id": 656608,
+      "segments": [[0, "chain"], [72, "link"], [75, "matn"]]
+    },
+    {
+      "hadith_id": 158982,
+      "segments": [[0, "chain"], [15, "link"], [18, "matn"]]
+    },
+    {
+      "hadith_id": 660680,
+      "segments": [[0, "chain"], [176, "link"], [177, "matn"], [211, "comment"]],
+      "note": "Words 100-105 وزاد إبراهيم بن عثمان فقال وأخبرنا: the وزاد adds a second teacher for إبراهيم بن عثمان, not words of the matn, so it stays chain rather than formula. Rule A (2026-11-09): Ibn ʿAqīl's account of sitting with Jābir and the Iraqi's request (145-175) is chain; فقال (176) is link and the matn starts at كنا (177)."
+    },
+    {
+      "hadith_id": 89959,
+      "segments": [[0, "chain"], [107, "link"], [110, "matn"], [161, "formula"], [163, "comment"], [164, "chain"]]
+    },
+    {
+      "hadith_id": 496194,
+      "segments": [[0, "chain"], [20, "link"], [24, "matn"]],
+      "note": "Rumaytha's aside ولو أشاء أن أقبل الخاتم ... لفعلت (24-34) splits سمعت رسول الله ﷺ ... يقول. The link is قالت سمعت رسول الله (20-23); the aside and the resumed يقول لسعد بن معاذ يوم مات (35-40) stay matn."
+    },
+    {
+      "hadith_id": 348414,
+      "segments": [[0, "chain"], [16, "link"], [18, "formula"], [20, "matn"], [48, "comment"]],
+      "note": "Words 18-19 مثله قال: the قال introduces the words given for this chain after مثله, so it is labelled with the formula (like إلا أنه قال فيه); it could instead be a narrator's lone قال (link). Words 48-57 وفيه عن أسيد بن حضير وأبي سعيد وابن عمر وحذيفة point to other Companions' hadiths with no chains, labelled comment throughout."
+    },
+    {
+      "hadith_id": 32452,
+      "segments": [[0, "chain"], [18, "link"], [22, "matn"], [29, "chain"], [47, "link"], [49, "formula"]]
+    },
+    {
+      "hadith_id": 343219,
+      "segments": [[0, "chain"], [67, "matn"], [116, "comment"]],
+      "note": "Word 66 أخبره (أن جابرا أخبره أنه غزا ...) is a transmission verb tying Jābir to Sinān, labelled chain rather than link; the matn starts at the bare أنه (67)."
+    }
+  ]
+}

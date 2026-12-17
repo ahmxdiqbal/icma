@@ -1,0 +1,116 @@
+{
+  "batch": "batch-070",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 310086,
+      "segments": [[0, "chain"], [18, "link"], [22, "matn"], [49, "comment"]],
+      "note": "وبه الي (0-1) is labelled chain: it stands for the collector's own chain down to al-Baghandi, not a formula about wording. رضي الله عنه (46-48) comes after the editor's closing quote but is kept in the matn as the blessing on عمر, the name it follows."
+    },
+    {
+      "hadith_id": 697483,
+      "segments": [[0, "chain"], [30, "link"], [33, "matn"], [47, "chain"], [91, "link"], [93, "formula"]]
+    },
+    {
+      "hadith_id": 377905,
+      "segments": [[0, "chain"], [184, "link"], [185, "matn"]],
+      "note": "قال عبيد الله فكان ابن عباس يقول إن الرزية كل الرزية ... (253-280) gives Ibn ʿAbbās's own words as ʿUbayd Allāh reports them; Ibn ʿAbbās is the Companion, and a Companion's own words stay matn (ruling 3 as limited by Ahmed, 2026-11-08)."
+    },
+    {
+      "hadith_id": 659200,
+      "segments": [[0, "chain"], [20, "link"], [21, "matn"], [29, "comment"]],
+      "note": "قال شعبه قلت لعبد الله بن دينار انت سمعته منه قال نعم ساله ابنه عنه (29-43) is Shu'ba checking that Ibn Dinar heard the hadith from Ibn Umar. Ruling 3 (2026-11-08): as a narrator's own remark after the hadith, it is comment."
+    },
+    {
+      "hadith_id": 316898,
+      "segments": [[0, "chain"], [38, "link"], [42, "matn"]]
+    },
+    {
+      "hadith_id": 11668,
+      "segments": [[0, "chain"], [34, "matn"]]
+    },
+    {
+      "hadith_id": 180761,
+      "segments": [[0, "chain"], [24, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 344371,
+      "segments": [[0, "comment"], [2, "chain"], [14, "link"], [18, "matn"], [22, "formula"], [23, "comment"], [24, "chain"], [32, "comment"], [36, "chain"], [69, "link"], [75, "matn"], [144, "comment"], [162, "chain"], [191, "link"], [195, "matn"], [206, "comment"], [235, "chain"], [251, "formula"]],
+      "note": "Ibn Hajar on al-Bukhari's suspended chain. Chains he cites in his comment are labelled chain and the words given for them matn: شعيب ... عن سعد (2-13), then link, اعطي رهطا وفيهم سعد as matn and الحديث (22) as formula; يونس وصالح ومعمر وابن اخي الزهري عن الزهري (24-31); the chain in Ibn Abi Hatim's question (162-190) with its link and matn; and ابو عبد الله (al-Bukhari) في كتاب الزكاه من حديث يعقوب ... عنه (235-250), then به as formula. The dataset's chain is Rusta's (36-68); في كتاب الايمان بالاسناد المتقدم اليه انفا (38-44) stays in that chain because it stands for Ibn Hajar's own chain to Rusta. The editor's marker 27 at 17 is attached to the link. يونس in وقد روي عن يونس (147) and the names in والصواب حديث الزهري عن عامر بن سعد عن ابيه (220-228) point back at the entry's own chain, so they stay comment."
+    },
+    {
+      "hadith_id": 46376,
+      "segments": [[0, "chain"], [19, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 419345,
+      "segments": [[0, "chain"], [35, "link"], [36, "matn"]],
+      "note": "انه ساله هل صلي النبي صلاه الخوف فقال (20-27) is Shu'ayb's question to al-Zuhri, who answers by continuing the chain (اخبرنا سالم ان عبد الله بن عمر). It is labelled chain because the chain runs through it; the matn starts after Ibn Umar's قال."
+    },
+    {
+      "hadith_id": 162642,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 704819,
+      "segments": [[0, "chain"], [59, "link"], [65, "matn"], [82, "comment"]],
+      "note": "يحدث طاوسا (44-45) is labelled chain as part of the transmission words: Tawus is the listener ('Ikrima told the story to him, as in Muslim's version), not a narrator between 'Ikrima and Ibn Umar as the dataset's chain has it. Rule A (2026-11-09): the man's question to Ibn ʿUmar (46-58) is chain, and by rule C the link runs from فقال through يقول (59-64), so the matn starts at بني (65)."
+    },
+    {
+      "hadith_id": 684156,
+      "segments": [[0, "chain"], [12, "link"], [13, "matn"]]
+    },
+    {
+      "hadith_id": 318543,
+      "segments": [[0, "chain"], [31, "link"], [39, "matn"]]
+    },
+    {
+      "hadith_id": 137252,
+      "segments": [[0, "chain"], [34, "link"], [35, "matn"], [47, "comment"]],
+      "note": "قال الشافعي ... مشركا بمكه (52-70) is labelled comment: al-Shafi'i is a narrator of this chain, but this is his own legal point, quoted after al-Bayhaqi's comment اخرجاه في الصحيح كما مضي, and قال الشافعي is a listed comment marker."
+    },
+    {
+      "hadith_id": 496181,
+      "segments": [[0, "chain"], [17, "link"], [18, "matn"]]
+    },
+    {
+      "hadith_id": 424130,
+      "segments": [[0, "chain"], [27, "link"], [28, "matn"], [49, "comment"]]
+    },
+    {
+      "hadith_id": 405879,
+      "segments": [[0, "chain"], [36, "link"], [37, "matn"]]
+    },
+    {
+      "hadith_id": 556991,
+      "segments": [[0, "chain"], [18, "link"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 407643,
+      "segments": [[0, "chain"], [42, "link"], [45, "matn"]]
+    },
+    {
+      "hadith_id": 96450,
+      "segments": [[0, "chain"], [35, "link"], [36, "matn"]],
+      "note": "وبه (0) is labelled chain: it stands for the collector's own chain down to Ibn Marduyah, not a formula about wording."
+    },
+    {
+      "hadith_id": 714162,
+      "segments": [[0, "chain"], [93, "link"], [103, "matn"]],
+      "note": "The hadith comes inside Yahya b. Aktham's story about al-Ma'mun, who is himself a narrator. Ruling 4 (2026-11-08): the story of how Yahya received the hadith from al-Ma'mun (41-82, ending with al-Ma'mun's لا) is chain, running on into al-Ma'mun's chain حدثني ابي عن ابيه عن جده عن عقبه بن عامر (83-92); then the link (93-102) and the Prophet's words (103-105)."
+    },
+    {
+      "hadith_id": 367100,
+      "segments": [[0, "chain"], [28, "link"], [32, "matn"], [82, "comment"], [86, "chain"], [125, "formula"], [130, "matn"], [147, "chain"], [152, "link"]],
+      "note": "قال قتاده وذكر لنا ... يبعثون (130-146) is the addition after وزاد في اخره, labelled matn. وعن اسماء بنت ابي بكر عن النبي (147-153) ends the entry with no words after it; it reads as al-Bayhaqi's pointer to the next report, labelled chain plus link as a chain the collector cites."
+    },
+    {
+      "hadith_id": 359935,
+      "segments": [[0, "chain"], [23, "link"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 206037,
+      "segments": [[0, "chain"], [20, "link"], [21, "matn"], [50, "comment"]]
+    }
+  ]
+}

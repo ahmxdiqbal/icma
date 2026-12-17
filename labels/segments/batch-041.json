@@ -1,0 +1,116 @@
+{
+  "batch": "batch-041",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 615764,
+      "segments": [[0, "chain"], [53, "link"], [54, "matn"]]
+    },
+    {
+      "hadith_id": 312721,
+      "segments": [[0, "chain"], [16, "link"], [20, "matn"], [30, "chain"], [47, "link"], [49, "formula"]]
+    },
+    {
+      "hadith_id": 699313,
+      "segments": [[0, "chain"], [30, "link"], [33, "matn"]]
+    },
+    {
+      "hadith_id": 514760,
+      "segments": [[0, "chain"], [36, "link"], [37, "matn"], [80, "comment"], [81, "chain"], [82, "comment"], [84, "chain"]]
+    },
+    {
+      "hadith_id": 312626,
+      "segments": [[0, "chain"], [14, "link"], [15, "matn"]],
+      "note": "The text opens mid-chain: the narrator heard ʿUmar b. ʿAbd al-ʿAzīz ask ʿAbd Allāh b. ʿAmr, the last narrator, whether he had heard the Prophet mention them. Rule A (2026-11-09): that scene and the question (0-13) are chain; قال (14) is link, and the matn starts at the answer, نعم (15)."
+    },
+    {
+      "hadith_id": 319060,
+      "segments": [[0, "chain"], [13, "link"], [14, "matn"]]
+    },
+    {
+      "hadith_id": 515586,
+      "segments": [[0, "chain"], [67, "matn"], [393, "comment"], [394, "chain"], [395, "comment"], [397, "chain"], [404, "formula"]],
+      "note": "Words 404-410 (إلا أنه لم يذكر العدد في آخره) follow the chain al-Bayhaqi cites for al-Bukhari and say how al-Bukhari's wording differs, so they are labelled formula; comment is the other reading, since they sit inside the رواه البخاري citation. Words 384-392 (قال: وأخبرني أنهم كانوا ثمان مائة أو ثلاث مائة) are a narrator's addition and stay matn. Rule A (2026-11-09): Ayman's request to Jabir for a hadith (52-64) is chain, and by rule B so is فقال جابر (65-66); the matn starts at كنا (67)."
+    },
+    {
+      "hadith_id": 538809,
+      "segments": [[0, "chain"], [28, "link"], [30, "matn"], [52, "comment"], [59, "chain"], [75, "link"], [77, "matn"], [78, "formula"]],
+      "note": "Words 52-58 (قال محمد: لم يذكر أمية إلا معتمر) are labelled comment: the speaker, Muhammad b. Isa, is the collector's teacher and a narrator in the chain, but the remark is about the chain (which of his three teachers named Umayya), not words passed on with the hadith. The chain at 59-74 (Ahmad b. Yunus, Zuhayr, al-Taymi, Ibn Umar) is not in the dataset; it gives the first word of the matn (صلى) and then نحوه."
+    },
+    {
+      "hadith_id": 348859,
+      "segments": [[0, "chain"], [16, "link"], [20, "matn"]]
+    },
+    {
+      "hadith_id": 707836,
+      "segments": [[0, "chain"], [48, "link"], [52, "matn"]]
+    },
+    {
+      "hadith_id": 532753,
+      "segments": [[0, "chain"], [2, "link"], [5, "matn"], [15, "chain"]]
+    },
+    {
+      "hadith_id": 424861,
+      "segments": [[0, "chain"], [34, "link"], [36, "matn"]],
+      "note": "Words 42-48 (لا يدري فضل سؤرها أو فضل طهورها) read as a narrator's doubt about the wording, passed on with the hadith, so they stay matn; the text does not say whose doubt it is, and it could be the collector's remark."
+    },
+    {
+      "hadith_id": 661918,
+      "segments": [[0, "chain"], [187, "link"], [191, "matn"], [210, "comment"]],
+      "note": "Words 106-113 (قال ابن الصلاح: سماعا عليه، وقال الباقون: كتابة) say how each teacher received the text from al-Saffar; they are kept in the chain as transmission words, as are the dates and places of the hearings."
+    },
+    {
+      "hadith_id": 664791,
+      "segments": [[0, "chain"], [62, "link"], [70, "matn"], [90, "comment"], [91, "chain"], [96, "comment"], [100, "chain"], [105, "comment"]],
+      "note": "In the comment, البخاري من حديث شعبة عنه (91-95) and من حديث إسماعيل ابن علية (100-104) are labelled chain as cited chains, counting من حديث as a transmission word; الباقون سوى النسائي (97-99) stays comment because it names collectors as a group, not a chain."
+    },
+    {
+      "hadith_id": 416696,
+      "segments": [[0, "chain"], [42, "link"], [46, "matn"], [54, "comment"], [55, "chain"], [62, "comment"], [66, "chain"], [70, "comment"], [103, "chain"], [108, "matn"], [117, "comment"], [213, "chain"], [243, "link"], [244, "matn"], [280, "chain"], [319, "link"], [320, "matn"], [334, "chain"], [361, "link"], [362, "matn"], [370, "comment"], [377, "chain"]],
+      "note": "Inside al-Bayhaqi's argument after the first matn, the chains he cites are labelled chain (55-61, 66-69, 103-107, 377-379), as are his three full chains to Abu Hanifa (213, 280, 334). The words those chains carry are labelled matn: Abu Hanifa's statements, and also Shu'ba's verdict quoted through Ibn Ulayya (108-116, أما جابر الجعفي ومحمد بن إسحاق فصدوقان في الحديث). That verdict could instead be read as comment, because al-Bayhaqi quotes it from his opponent without a chain of his own. The lone يقول after the last narrator of the first and third Abu Hanifa chains (243, 361) is labelled link. Rule A (2026-11-09), with Abu Hanifa as the last figure: in the second Abu Hanifa chain, Abu Sa'd al-Saghani's account of the man who came to Abu Hanifa with a question (307-318) is chain, and so is يقول (306); فقال (319) is link, and the matn starts at اكتب (320)."
+    },
+    {
+      "hadith_id": 10653,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"], [49, "chain"], [102, "formula"]],
+      "note": "Words 24-29 (ثنتان حفظتهما عن رسول الله ﷺ قال) are Shaddad's own opening and stay matn; only the قال after his name is link."
+    },
+    {
+      "hadith_id": 149779,
+      "segments": [[0, "chain"], [12, "matn"]]
+    },
+    {
+      "hadith_id": 709459,
+      "segments": [[0, "chain"], [30, "link"], [31, "matn"], [55, "comment"]]
+    },
+    {
+      "hadith_id": 461445,
+      "segments": [[0, "chain"], [26, "link"], [30, "matn"]]
+    },
+    {
+      "hadith_id": 566277,
+      "segments": [[0, "chain"], [26, "link"], [28, "matn"], [45, "formula"]]
+    },
+    {
+      "hadith_id": 136837,
+      "segments": [[0, "chain"], [44, "link"], [46, "matn"], [76, "chain"], [87, "comment"], [88, "chain"], [89, "comment"], [91, "chain"], [95, "comment"]],
+      "note": "Words 76-86 (حدثني بهذا الحديث عبد الله بن عمر، وكان في ذلك الجيش) are Nafi' naming his source after the story; they are labelled chain under the rule for a narrator who adds a chain, though they are part of Nafi's letter and the dataset's chain stops at Nafi'. The final passage from قال الشافعي (95-115) is al-Shafi'i's argument quoted by al-Bayhaqi and is comment. Rule A (2026-11-09): Ibn ʿAwn's letter asking Nāfiʿ (35-43) is chain; قال فكتب (44-45) is link and the matn starts at إنما (46)."
+    },
+    {
+      "hadith_id": 192630,
+      "segments": [[0, "chain"], [40, "link"], [41, "matn"]]
+    },
+    {
+      "hadith_id": 20771,
+      "segments": [[0, "chain"], [13, "link"], [14, "matn"]]
+    },
+    {
+      "hadith_id": 664031,
+      "segments": [[0, "chain"], [91, "link"], [99, "matn"], [116, "comment"], [117, "chain"], [139, "comment"], [154, "chain"]],
+      "note": "Rule A (2026-11-09): Husayn's report of Abd al-Rahman b. Zayd's sermon on the day of doubt, and Abd al-Rahman's words on sitting with and questioning the Prophet's Companions, the unnamed last narrators (63-90), are chain; their words open with the Prophet speaking, so by rule C أن رسول الله صلى الله عليه وسلم قال (91-98) is link and the matn starts at صوموا (99). In the comment, يزيد بن هارون أيضا عن حجاج بن أرطاة (154-161) is labelled chain with أيضا inside it; ولم يذكر حجاج بن أرطاة في إسناده (139-151) stays comment because Hajjaj is named there only as the subject of a remark."
+    },
+    {
+      "hadith_id": 311837,
+      "segments": [[0, "chain"], [29, "link"], [33, "matn"]]
+    }
+  ]
+}

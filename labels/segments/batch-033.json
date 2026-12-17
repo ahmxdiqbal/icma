@@ -1,0 +1,116 @@
+{
+  "batch": "batch-033",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 70167,
+      "segments": [[0, "chain"], [27, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 697597,
+      "segments": [[0, "chain"], [26, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 519106,
+      "segments": [[0, "chain"], [60, "link"], [61, "matn"]]
+    },
+    {
+      "hadith_id": 7845,
+      "segments": [[0, "chain"], [16, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 408184,
+      "segments": [[0, "chain"], [20, "link"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 707659,
+      "segments": [[0, "chain"], [66, "link"], [69, "matn"], [89, "comment"]],
+      "note": "Ruling 3 (2026-11-08): قال ابو قلابه بدا بالعيال ثم قال واي رجل ... ويغنيهم الله به (89-111), Abū Qilāba's own remark after the hadith, is comment."
+    },
+    {
+      "hadith_id": 315965,
+      "segments": [[0, "chain"], [26, "link"], [30, "matn"]]
+    },
+    {
+      "hadith_id": 391753,
+      "segments": [[0, "chain"], [22, "link"], [26, "matn"], [35, "chain"], [58, "link"], [60, "formula"]]
+    },
+    {
+      "hadith_id": 365882,
+      "segments": [[0, "chain"], [47, "link"], [50, "matn"], [64, "formula"], [68, "link"]],
+      "note": "Words 68-69 (أن النبي ﷺ) follow the formula وفي رواية أبي داود. The difference al-Bayhaqi records for Abu Dawud's chain is the link itself (أن النبي ﷺ in place of عن النبي ﷺ قال), so they are labelled link, not matn. The text stops after them."
+    },
+    {
+      "hadith_id": 379260,
+      "segments": [[0, "chain"], [43, "link"], [47, "matn"]]
+    },
+    {
+      "hadith_id": 500223,
+      "segments": [[0, "chain"], [28, "matn"], [49, "comment"], [52, "chain"], [54, "comment"], [56, "chain"], [62, "comment"], [63, "chain"], [68, "formula"], [69, "chain"], [103, "formula"]],
+      "note": "In رواه من الأئمة عن روح جماعة منهم أحمد بن حنبل وأبو خيثمة وبندار, the words عن روح (52-53) are labelled chain as part of the cited chains (each of the three from Rawh), although Rawh is also in the entry's own chain. Then رواه (62) is comment, جعفر بن سليمان عن بسطام (63-67) chain and مثله (68) formula, before the collector gives Ja'far's full chain. قال قال أبي (25-27) is chain: أبي is Qurra, the last narrator, and his own report follows with no link."
+    },
+    {
+      "hadith_id": 677128,
+      "segments": [[0, "chain"], [18, "link"], [22, "matn"]]
+    },
+    {
+      "hadith_id": 538764,
+      "segments": [[0, "chain"], [33, "link"], [44, "matn"], [59, "chain"], [83, "link"], [85, "formula"]],
+      "note": "Rule C (2026-11-09): the setting وهو يقول عند حفصة رضي الله عنها (37-43) joins the link, which runs from أنها (33); the matn starts at لا (44)."
+    },
+    {
+      "hadith_id": 651428,
+      "segments": [[0, "chain"], [51, "matn"]]
+    },
+    {
+      "hadith_id": 377855,
+      "segments": [[0, "chain"], [41, "link"], [45, "matn"]]
+    },
+    {
+      "hadith_id": 566913,
+      "segments": [[0, "comment"], [2, "chain"], [47, "link"], [51, "matn"], [61, "comment"]],
+      "note": "Words 0-1 (ومما أسند) are the collector's heading in his entry on Abu Mas'ud, labelled comment. Ruling 3 (2026-11-08): the closing exchange قلنا: عن النبي ﷺ؟ قال: عن النبي ﷺ (61-66), a narrator asking his teacher whether the hadith goes back to the Prophet, is comment."
+    },
+    {
+      "hadith_id": 188780,
+      "segments": [[0, "chain"], [25, "link"], [26, "matn"], [36, "comment"]],
+      "note": "The two 75 markers (36 and 39) are editor's insertions around رواته ثقات; they take the comment label of the words they enclose."
+    },
+    {
+      "hadith_id": 715435,
+      "segments": [[0, "chain"], [52, "link"], [55, "matn"], [82, "chain"], [84, "formula"], [85, "chain"], [98, "link"], [100, "matn"], [126, "formula"], [128, "matn"]],
+      "note": "قال سفيان (82-83) starts a chain by the rule for a narrator who adds a chain. وزاد (84) is labelled formula although Sufyan, not the collector, says it; ابن عجلان ... أبي شريح الخزاعي (85-97) is the added chain. وقال الصفار (126-127) is a formula for al-Saffar's variant: he has ثلاث where the other chain has ذلك (فما أنفق عليه بعد ثلاث). The closing فهو صدقة (129-130) probably ends the hadith for both chains, but it comes after the variant word, so 128-130 are one matn span after the formula."
+    },
+    {
+      "hadith_id": 303747,
+      "segments": [[0, "chain"], [20, "link"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 650764,
+      "segments": [[0, "chain"], [69, "link"], [72, "matn"], [94, "comment"], [109, "chain"], [177, "matn"], [178, "comment"]],
+      "note": "Rule A (2026-11-09): the hadith is mursal, so Abū Qilāba stands for the Companion. Sahl's account of the gathering at ʿUmar b. ʿAbd al-ʿAzīz's (53-65) and, by rule B, فقال أبو قلابة (66-68) are chain; by rule C the link is قال رسول الله (69-71) and the matn starts at إني (72). In the second telling the scene through فقال أبو قلابة (157-176) is chain and the matn is Abū Qilāba's نعم and ʿUmar's reply (177-184). ʿUmar b. ʿAbd al-ʿAzīz's reply after the hadith (94-108, and 178-184 in the second telling) is Sahl's frame story going on after the hadith, so it is comment (rule of 2026-11-08)."
+    },
+    {
+      "hadith_id": 91015,
+      "segments": [[0, "chain"], [70, "link"], [71, "matn"], [90, "formula"], [92, "comment"], [93, "chain"]],
+      "note": "لفظ فاروق (90-91) is labelled formula, following واللفظ لفلان in the label table. In رواه مسلم عن أبي موسى عن ابن أبي عدي عن هشام, مسلم and the cited chain (93-102) are chain although Abu Musa, Ibn Abi 'Adi and Hisham are also in the entry's third chain: the chain cited is Muslim's, which the entry does not otherwise give. Rule A (2026-11-09): Abū Salama's question to ʿĀʾisha (62-69) is chain; قالت (70) is link and the matn starts at كان (71)."
+    },
+    {
+      "hadith_id": 609685,
+      "segments": [[0, "chain"], [72, "link"], [76, "matn"]]
+    },
+    {
+      "hadith_id": 517479,
+      "segments": [[0, "chain"], [31, "link"], [33, "matn"], [42, "chain"], [47, "link"], [49, "matn"]]
+    },
+    {
+      "hadith_id": 4462,
+      "segments": [[0, "chain"], [16, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 328025,
+      "segments": [[0, "chain"], [17, "link"], [21, "matn"], [40, "comment"], [174, "chain"], [177, "comment"]],
+      "note": "al-Shafi'i's discussion from قال الشافعي (40) to the end is comment, including the Prophetic sayings he quotes inside it (الولد للفراش وللعاهر الحجر, and his restatement of the li'an hadith at 131-161), because he gives them without a chain as part of his argument. مالك عن نافع (174-176) is chain: a chain he cites that the entry does not otherwise give. إبراهيم بن سعد (44-46) points back at the entry's own chains and stays comment."
+    }
+  ]
+}

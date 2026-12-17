@@ -1,0 +1,115 @@
+{
+  "batch": "batch-042",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 531387,
+      "segments": [[0, "chain"], [25, "link"], [26, "matn"], [57, "chain"], [58, "formula"], [61, "chain"], [110, "comment"]],
+      "note": "58-60 بهذا الحديث ايضا sits inside the second chain (واخبرنا بهذا الحديث ايضا محمد بن عبيد) and is labelled formula, splitting واخبرنا (chain) from the names. 110-114 وتمام الحديث في بعض المغازي is labelled comment as a pointer to where the full hadith is; it could instead be read as a closing formula like وذكر الحديث for the Waqidi chain, which gives no words."
+    },
+    {
+      "hadith_id": 166106,
+      "segments": [[0, "chain"], [25, "link"], [27, "matn"], [40, "comment"]]
+    },
+    {
+      "hadith_id": 414100,
+      "segments": [[0, "chain"], [30, "link"], [33, "matn"], [71, "comment"], [72, "chain"]]
+    },
+    {
+      "hadith_id": 201157,
+      "segments": [[0, "chain"], [34, "link"], [38, "matn"]]
+    },
+    {
+      "hadith_id": 714795,
+      "segments": [[0, "chain"], [49, "link"], [50, "matn"]]
+    },
+    {
+      "hadith_id": 305187,
+      "segments": [[0, "chain"], [38, "link"], [39, "matn"]]
+    },
+    {
+      "hadith_id": 371167,
+      "segments": [[0, "chain"], [80, "link"], [83, "matn"], [103, "comment"], [106, "formula"], [112, "chain"], [122, "formula"], [123, "matn"]],
+      "note": "103-105 قال الشيخ احمد is the collector's speaker tag, labelled comment. 106-111 وفي روايه اسماعيل بن ابي اويس is formula. 112-121 عن عبد الله بن عبد الله بن عمر بن الخطاب is labelled chain: it is the name Ismail's version gives in place of عبيد الله بن عبد الله بن عمر. 122 قال is labelled formula as the word introducing the words quoted for this chain (123-135); it could also be read as link."
+    },
+    {
+      "hadith_id": 403059,
+      "segments": [[0, "chain"], [20, "link"], [21, "matn"], [76, "comment"]],
+      "note": "76-125 (وكان احمد بن حنبل يري ...) is Ibn al-Mundhir's own legal discussion with no marker such as قال ابو بكر; labelled comment by meaning. The matn ends with Ibn Abi Awfa's هكذا كان رسول الله يصنع (75)."
+    },
+    {
+      "hadith_id": 700997,
+      "segments": [[0, "chain"], [45, "link"], [50, "matn"]]
+    },
+    {
+      "hadith_id": 32137,
+      "segments": [[0, "chain"], [23, "link"], [26, "matn"]]
+    },
+    {
+      "hadith_id": 218169,
+      "segments": [[0, "chain"], [8, "link"], [11, "matn"]],
+      "note": "8-10 ان رسول الله is labelled link by the أن رسول الله ﷺ rule, but رسول الله is the first of three subjects (رسول الله وابا بكر وعمر بعض خلافته كانوا يصلون), so the matn could instead start at 9 to keep the Prophet in it."
+    },
+    {
+      "hadith_id": 340674,
+      "segments": [[0, "chain"], [93, "formula"], [96, "chain"], [98, "formula"], [100, "chain"], [110, "link"], [113, "matn"], [118, "comment"]],
+      "note": "93-95 زاد ابن غالب and 98-99 ثم اتفقوا are the collector's words comparing the three chains, labelled formula; 96-97 ابن الحجاج is the part of Abu Salama's name that Ibn Ghalib's chain adds, labelled chain. ثم اتفقوا could also be read as a chain joining word like كلاهما. 118-133 قال ابن ابي داود ...: Ibn Abi Dawud is a narrator in chain 347289, but his words are a note on a narrator and on the sunna, so they are labelled comment, not matn."
+    },
+    {
+      "hadith_id": 617449,
+      "segments": [[0, "chain"], [41, "link"], [44, "matn"], [49, "comment"]],
+      "note": "Word 0 ما (from ما اخبرنا, the end of the collector's lead-in) is labelled chain with the chain it introduces. 49-54 عبد الرحمن بن عمرو البجلي الحراني identifies the bare عبد الرحمن of the chain, or heads the next biography; labelled comment."
+    },
+    {
+      "hadith_id": 184191,
+      "segments": [[0, "chain"], [29, "link"], [31, "matn"], [46, "comment"], [51, "matn"], [53, "formula"], [54, "chain"], [62, "formula"], [65, "matn"], [68, "chain"], [98, "link"], [100, "formula"], [101, "comment"]],
+      "note": "Ruling 3 (2026-11-08): the narrator's note on wording وقال ابن لهيعه مره اخري (46-50) is comment; the words of the hadith it reports, فنضح فرجه (51-52), stay matn. رواه (54) and ورواه (68) introduce the entry's own chains from Abd b. Humayd and al-Harith, so they are labelled chain like the opening وقال; وكذا (53) is formula. 101-116 قلت رواه ابن ماجه في سننه من طريق ابن لهيعه ... stays comment: من طريق ابن لهيعه names a route rather than giving a chain with transmission words, and Ibn Lahia is in the entry's own chains."
+    },
+    {
+      "hadith_id": 552878,
+      "segments": [[0, "chain"], [32, "link"], [35, "matn"]]
+    },
+    {
+      "hadith_id": 702866,
+      "segments": [[0, "chain"], [28, "link"], [37, "matn"]]
+    },
+    {
+      "hadith_id": 697161,
+      "segments": [[0, "chain"], [28, "link"], [32, "matn"]]
+    },
+    {
+      "hadith_id": 347775,
+      "segments": [[0, "chain"], [20, "link"], [28, "matn"]],
+      "note": "Rule C (2026-11-09): كان رسول الله ﷺ يقول is treated like سمعت رسول الله ﷺ يقول, so the link runs from 20 through 27, with any setting before the Prophet's first word, and the matn starts at 28."
+    },
+    {
+      "hadith_id": 299508,
+      "segments": [[0, "chain"], [34, "link"], [38, "matn"]]
+    },
+    {
+      "hadith_id": 378076,
+      "segments": [[0, "chain"], [65, "link"], [66, "matn"]]
+    },
+    {
+      "hadith_id": 497288,
+      "segments": [[0, "chain"], [24, "link"], [26, "matn"]]
+    },
+    {
+      "hadith_id": 520449,
+      "segments": [[0, "chain"], [21, "link"], [22, "matn"]]
+    },
+    {
+      "hadith_id": 707267,
+      "segments": [[0, "chain"], [95, "link"], [96, "matn"]]
+    },
+    {
+      "hadith_id": 657305,
+      "segments": [[0, "chain"], [1, "link"], [5, "matn"], [24, "comment"]],
+      "note": "Word 0 وبالاسناد stands for the chain of an earlier entry in Usd al-ghaba; no chain is written here. Labelled chain because it is the only stand-in for the dataset's chain; it could also be read as a formula like بهذا الإسناد."
+    },
+    {
+      "hadith_id": 351321,
+      "segments": [[0, "chain"], [17, "link"], [18, "matn"], [32, "chain"], [53, "link"], [55, "formula"]]
+    }
+  ]
+}

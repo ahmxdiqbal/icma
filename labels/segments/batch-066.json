@@ -1,0 +1,116 @@
+{
+  "batch": "batch-066",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 593212,
+      "segments": [[0, "chain"], [54, "link"], [55, "matn"]]
+    },
+    {
+      "hadith_id": 653862,
+      "segments": [[0, "chain"], [22, "link"], [26, "matn"], [30, "comment"]],
+      "note": "Word 0 حديثه ('his hadith from ʿAbd Allāh b. Yūsuf') opens a suspended chain cut from the author's prose; labelled chain as a transmission word, though it could be read as the author's comment. From احتج (30) to the end is al-Rāfiʿī's comment, including the hadith he alludes to without a chain (كما ورد أنه ﷺ يقرأ ...)."
+    },
+    {
+      "hadith_id": 115909,
+      "segments": [[0, "chain"], [32, "matn"]]
+    },
+    {
+      "hadith_id": 661837,
+      "segments": [[0, "chain"], [66, "link"], [67, "matn"], [76, "comment"]],
+      "note": "Words 76-88 (وكما أن النبي ﷺ كان إذا خطب قال أما بعد كذلك كانت فصحاء العرب) read as al-Subkī's explanation, not Ziyād's words, so comment; Ziyād's saying ends at أما بعد (75). يقول (66) after the last narrator is labelled link, like a lone قال."
+    },
+    {
+      "hadith_id": 699371,
+      "segments": [[0, "chain"], [20, "matn"]]
+    },
+    {
+      "hadith_id": 305627,
+      "segments": [[0, "chain"], [46, "link"], [47, "matn"], [103, "chain"], [114, "formula"], [116, "chain"], [129, "matn"]],
+      "note": "Words 116-134 are a separate report through al-Wāṣilī and al-Būshanjī that Aḥmad b. Ḥanbal was overcome with grief and wept when he mentioned it (فإن ذكره علاه الغم ويذرف العين; the text looks garbled, probably فإذا ذكره). The dataset lists no chain for it. Labelled chain, then matn as a remark that narrators of the chain pass on; comment (a note on a narrator) is the alternative."
+    },
+    {
+      "hadith_id": 531000,
+      "segments": [[0, "chain"], [26, "link"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 314422,
+      "segments": [[0, "chain"], [30, "link"], [33, "matn"]]
+    },
+    {
+      "hadith_id": 709075,
+      "segments": [[0, "chain"], [56, "link"], [57, "matn"]]
+    },
+    {
+      "hadith_id": 5704,
+      "segments": [[0, "chain"], [27, "link"], [29, "matn"], [130, "chain"]],
+      "note": "أنهما حدثاه (27-28) after the two Companions is labelled link, like أخبرته, and the bare أن (29) opens the story. قال سهل (118) stays matn: Sahl's own addition passed on in the same report. قال يحيى: حسبت أنه قال: مع رافع بن خديج (138-146) is Yaḥyā's doubt about al-Layth's chain, and وحده (156) describes Ibn ʿUyayna's chain; both labelled chain."
+    },
+    {
+      "hadith_id": 371017,
+      "segments": [[0, "chain"], [45, "link"], [49, "matn"], [58, "comment"]],
+      "note": "عن علي (69-70) in al-Bayhaqī's comment (وهذا إنما يعرف عن علي موقوفا) stays comment: it judges where the text comes from and cites no chain. جابر بن نوح (63-65) points back at the entry's own chain, so it stays comment too."
+    },
+    {
+      "hadith_id": 538395,
+      "segments": [[0, "chain"], [27, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 655271,
+      "segments": [[0, "chain"], [18, "link"], [19, "matn"], [37, "comment"]]
+    },
+    {
+      "hadith_id": 55952,
+      "segments": [[0, "chain"], [15, "link"], [19, "matn"], [26, "chain"], [31, "formula"], [35, "matn"]]
+    },
+    {
+      "hadith_id": 593949,
+      "segments": [[0, "chain"], [43, "link"], [44, "matn"]]
+    },
+    {
+      "hadith_id": 495837,
+      "segments": [[0, "chain"], [40, "link"], [44, "matn"], [86, "comment"], [87, "chain"], [93, "comment"], [94, "chain"]]
+    },
+    {
+      "hadith_id": 208756,
+      "segments": [[0, "chain"], [28, "comment"], [33, "formula"], [34, "link"], [38, "matn"]],
+      "note": "فذكر أحاديث بهذا، ثم قال (28-32) is the compiler's (al-Haythamī's) note that al-Bazzār gave several hadiths with this chain: labelled comment. وبإسناده (33) is al-Bazzār's own 'with the same chain': labelled formula, like بهذا الإسناد."
+    },
+    {
+      "hadith_id": 515013,
+      "segments": [[0, "chain"], [82, "link"], [84, "matn"]],
+      "note": "أدركت أنس بن مالك وزيد بن أرقم والمغيرة بن شعبة فسمعتهم يتحدثون (70-81) is read as Abū Muṣʿab's statement of how he received the report, so chain, not a story that names the last narrators; the matn starts after the link أن النبي ﷺ (82-83)."
+    },
+    {
+      "hadith_id": 313950,
+      "segments": [[0, "chain"], [33, "link"], [37, "matn"]]
+    },
+    {
+      "hadith_id": 360466,
+      "segments": [[0, "chain"], [67, "matn"], [91, "formula"]],
+      "note": "Rules A and B (2026-11-09): Ibn Muḥayrīz's visit to Abū Saʿīd and his question about ʿazl (52-63) are chain, and so is فقال أبو سعيد (64-66), so there is no link and the matn starts at خرجنا (67)."
+    },
+    {
+      "hadith_id": 686338,
+      "segments": [[0, "chain"], [23, "link"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 359213,
+      "segments": [[0, "chain"], [22, "link"], [26, "matn"], [41, "chain"], [44, "link"], [47, "matn"]],
+      "note": "Words 41-65 are a second report, Jubayr b. Muṭʿim from the Prophet, cited with no chain below the Companion; the dataset lists no chain for it. Labelled chain (جبير بن مطعم), link (عن النبي ﷺ قال) and matn."
+    },
+    {
+      "hadith_id": 351358,
+      "segments": [[0, "chain"], [35, "matn"], [86, "chain"], [100, "formula"]]
+    },
+    {
+      "hadith_id": 537222,
+      "segments": [[0, "chain"], [5, "link"], [7, "matn"], [13, "comment"]],
+      "note": "Ruling 3 (2026-11-08): قال عطاء: وأحب إلي أن يسعى وإن لم يسع فلا بأس (13-23), Ata's own opinion after the hadith, is comment."
+    },
+    {
+      "hadith_id": 302726,
+      "segments": [[0, "chain"], [25, "link"], [30, "matn"], [38, "chain"], [59, "link"], [61, "formula"]]
+    }
+  ]
+}

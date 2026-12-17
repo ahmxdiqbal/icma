@@ -1,0 +1,116 @@
+{
+  "batch": "batch-026",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 462112,
+      "segments": [[0, "chain"], [21, "link"], [26, "matn"]],
+      "note": "Words 20-21 سمعه يقول: سمعه (Yazid heard Anas) is a transmission word and stays chain; يقول is Anas's own speech verb, so the link starts there, as قال does in \"قال: قال رسول الله\". Abu Sakhr's remark فلم أحص من الرقاشي إلا هؤلاء الكلمات (102-108) is a narrator's remark and stays matn."
+    },
+    {
+      "hadith_id": 6884,
+      "segments": [[0, "chain"], [24, "matn"], [56, "chain"], [63, "link"], [66, "matn"]]
+    },
+    {
+      "hadith_id": 63411,
+      "segments": [[0, "chain"], [51, "matn"], [83, "formula"]]
+    },
+    {
+      "hadith_id": 656068,
+      "segments": [[0, "chain"], [82, "link"], [83, "matn"]]
+    },
+    {
+      "hadith_id": 703277,
+      "segments": [[0, "chain"], [47, "link"], [51, "matn"]]
+    },
+    {
+      "hadith_id": 86110,
+      "segments": [[0, "chain"], [13, "formula"], [14, "matn"]]
+    },
+    {
+      "hadith_id": 709256,
+      "segments": [[0, "chain"], [30, "link"], [31, "matn"], [174, "comment"], [175, "chain"], [182, "formula"]]
+    },
+    {
+      "hadith_id": 685273,
+      "segments": [[0, "chain"], [18, "link"], [22, "matn"]],
+      "note": "لأصحاب الحجر (22-23) comes after قال رسول الله ﷺ and says whom or what the words concern, so it starts the matn, by analogy with the rule that an addressee after a closing قال stays in the matn."
+    },
+    {
+      "hadith_id": 700969,
+      "segments": [[0, "chain"], [35, "link"], [38, "matn"]]
+    },
+    {
+      "hadith_id": 130110,
+      "segments": [[0, "chain"], [71, "link"], [75, "matn"], [85, "comment"], [86, "chain"], [87, "comment"], [89, "chain"], [91, "comment"], [92, "chain"]]
+    },
+    {
+      "hadith_id": 352295,
+      "segments": [[0, "chain"], [8, "formula"], [11, "chain"], [31, "link"], [34, "matn"], [231, "formula"], [235, "matn"], [237, "formula"], [238, "matn"], [242, "formula"], [243, "matn"], [247, "comment"]],
+      "note": "وهذا حديث بندار (8-10) inside the chain is a lafz formula. After the matn, Ibn Khuzayma gives words Bundar used on one occasion: قال لنا بندار مرة (231-234) and each وقال (237, 242) are labelled formula, and the quoted words ائتوا عيسى / فيقول لست بصاحب ذلك / مثقال ذرة من إيمان are labelled matn. سمعته من بندار مرتين ... (247-259) and قال أبو بكر ... جوثة بن عبيد (260-273) are his own notes, so comment; the name جوثة بن عبيد points back at the entry's own chain and stays comment."
+    },
+    {
+      "hadith_id": 677018,
+      "segments": [[0, "chain"], [15, "matn"]]
+    },
+    {
+      "hadith_id": 661853,
+      "segments": [[0, "chain"], [199, "link"], [200, "matn"], [388, "comment"], [410, "chain"], [416, "comment"], [417, "chain"], [426, "formula"], [429, "matn"], [435, "comment"]],
+      "note": "قال شيخنا (36-37) introduces a further chain after ح, so it is labelled chain, not comment. وكان سيد قومه وكان يكنى أبا صرد (192-198) is a note on the last narrator, so chain. In the comment, al-Ramli's version: وذكر في حديثه (426-428) is formula and the words given for his version (429-434) matn; the gloss يعني أن زهيرا كان يكنى أبا جرول وأبا صرد (435-443) reads as the collector's explanation, so comment. Ruling 3 (2026-11-08): the narrators' age remarks وكان أبو عمرو يقول ... وأنا ابن مائة سنة (388-405) and قال وقال عبيد الله كان زياد بن طارق ... وكان ابن مائة سنة (444-470) are comment."
+    },
+    {
+      "hadith_id": 248977,
+      "segments": [[0, "chain"], [16, "link"], [20, "matn"]]
+    },
+    {
+      "hadith_id": 663878,
+      "segments": [[0, "chain"], [79, "link"], [80, "matn"], [114, "comment"], [115, "chain"], [132, "comment"], [133, "chain"], [151, "comment"]],
+      "note": "حدثتها (79), Maymuna's verb after her name and epithet, is labelled link, as the matn-start rule treats a lone أخبرته; the bare أنه (80) opens the story and starts the matn."
+    },
+    {
+      "hadith_id": 439250,
+      "segments": [[0, "chain"], [31, "matn"], [46, "chain"], [50, "link"], [54, "matn"]],
+      "note": "فزعم حميد عن زينب (46-49) is Yahya b. Sa'id restating the chain for the Prophet's words in the middle of the matn, so it is labelled chain and أن رسول الله ﷺ قال (50-53) link, by the rule for a narrator who speaks again inside the matn to give a chain. It adds no new dataset chain; it repeats part of the existing chains, so the rules may wrongly end the shared matn at 45."
+    },
+    {
+      "hadith_id": 692012,
+      "segments": [[0, "formula"], [1, "link"], [2, "matn"]],
+      "note": "The entry opens with وبه (0), which stands for the previous entry's chain, so no chain words appear and segment-check warns. وبه is labelled formula, as the table lists به; it could instead be labelled chain because it is the chain's only trace. The nested سمعت أبا الدرداء يقول سمعت رسول الله ﷺ يقول (69-76) is inside Umm al-Darda's speech in the story, so it stays matn."
+    },
+    {
+      "hadith_id": 307050,
+      "segments": [[0, "chain"], [60, "link"], [63, "matn"], [110, "comment"], [111, "chain"], [117, "comment"], [120, "chain"]],
+      "note": "أنهما شهدا أبا بردة يحدث عمر بن عبد العزيز (49-57) describes how 'Awn and Sa'id received the hadith, so it is labelled chain, although 'Umar b. 'Abd al-'Aziz is not a narrator; the oath scene that follows (77-99) and Qatada's remark فلم يحدثني سعيد ... (100-109) are matn. Word 48 reads حدثنا where the sense needs حدثاه."
+    },
+    {
+      "hadith_id": 162437,
+      "segments": [[0, "chain"], [27, "link"], [29, "matn"]]
+    },
+    {
+      "hadith_id": 360138,
+      "segments": [[0, "chain"], [105, "link"], [109, "matn"], [113, "formula"], [116, "matn"], [117, "formula"], [119, "matn"], [145, "chain"], [157, "formula"], [158, "matn"]],
+      "note": "قال أبو عمران (113-115) and وقال ثابت (117-118) are Hammad naming each of his two joined teachers' words, so they are labelled formula (the bare قال فلان case for joined teachers), with أربعة and رجلان as matn. Hammad says them, not the collector."
+    },
+    {
+      "hadith_id": 309706,
+      "segments": [[0, "chain"], [46, "link"], [49, "matn"], [55, "comment"]]
+    },
+    {
+      "hadith_id": 710942,
+      "segments": [[0, "chain"], [19, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 90120,
+      "segments": [[0, "chain"], [45, "link"], [48, "matn"], [59, "comment"], [60, "chain"]]
+    },
+    {
+      "hadith_id": 518050,
+      "segments": [[0, "chain"], [33, "link"], [34, "matn"]]
+    },
+    {
+      "hadith_id": 365542,
+      "segments": [[0, "chain"], [48, "link"], [54, "matn"], [89, "comment"], [96, "chain"], [112, "comment"]],
+      "note": "قال كتب لي علي بن أبي طالب رضي الله عنه كتابا (37-47) is read as transmission by writing, like قال لي فلان, so chain; قال أمرني به رسول الله ﷺ قال (48-53) is labelled link, though أمرني به could be read as the start of the matn. In the comment, the cited chain ends عن النبي ﷺ (110-111); it is labelled chain, not link, because no matn follows."
+    }
+  ]
+}

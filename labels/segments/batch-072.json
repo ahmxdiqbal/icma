@@ -1,0 +1,118 @@
+{
+  "batch": "batch-072",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 305025,
+      "segments": [[0, "chain"], [38, "link"], [39, "matn"]],
+      "note": "Rule A (2026-11-09): the visit to Anas and the visitors' words to him (19-37) are chain and قال (38) is link; the matn starts at his reply وأكثر من ذلك (39), which does not open with the Prophet speaking, so سمعت رسول الله ﷺ يقول stays in the matn."
+    },
+    {
+      "hadith_id": 323578,
+      "segments": [[0, "chain"], [43, "matn"], [84, "comment"]],
+      "note": "Ruling 3 (2026-11-08): قال طلحة: وأنا أحب أن أقرأ بهاتين السورتين في هاتين الركعتين (84-94) is Talha's own practice after the hadith, so comment."
+    },
+    {
+      "hadith_id": 98342,
+      "segments": [[0, "chain"], [29, "link"], [34, "matn"], [38, "comment"]],
+      "note": "Words 38-50 (وإنما روي عن سعيد بن المسيب ...) are the collector's comment, though no marker such as قال أبو عيسى opens them. Words 51-59 (وفي الباب عن عمر وعلي وأبي أمامة وابن عمر) are labelled comment, names included: they point to other Companions' hadiths on the same topic, not to a chain, and the names have no teacher-student order."
+    },
+    {
+      "hadith_id": 434311,
+      "segments": [[0, "chain"], [12, "link"], [13, "matn"]]
+    },
+    {
+      "hadith_id": 284497,
+      "segments": [[0, "chain"], [27, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 548211,
+      "segments": [[0, "chain"], [23, "link"], [25, "matn"]],
+      "note": "أن (word 25), after سمع النبي ﷺ, is labelled matn: it opens the reported words, whose subject is the basin and not the Prophet, so it is not the أن of a link such as أن النبي ﷺ."
+    },
+    {
+      "hadith_id": 179886,
+      "segments": [[0, "chain"], [21, "link"], [25, "matn"]]
+    },
+    {
+      "hadith_id": 690468,
+      "segments": [[0, "chain"], [23, "link"], [28, "matn"]],
+      "note": "Rule A (2026-11-09): Zirr's words to Ubayy (10-22) are chain. By rule C, Ubayy's words open with the Prophet telling him, so the link runs from فقال through أشهد أن النبي ﷺ أخبرني (23-27) and the matn starts at أن جبريل (28)."
+    },
+    {
+      "hadith_id": 148412,
+      "segments": [[0, "chain"], [10, "link"], [15, "matn"], [29, "chain"], [48, "formula"]],
+      "note": "رفعه (word 10) is labelled link: it says Safwan attributed the hadith to the Prophet, so it does the work of عن النبي ﷺ and ties the last narrator to the Prophet. No rule names it; chain would be the other choice."
+    },
+    {
+      "hadith_id": 687595,
+      "segments": [[0, "chain"], [14, "matn"]]
+    },
+    {
+      "hadith_id": 164759,
+      "segments": [[0, "chain"], [24, "link"], [25, "matn"], [79, "comment"]]
+    },
+    {
+      "hadith_id": 661133,
+      "segments": [[0, "chain"], [19, "link"], [22, "matn"]],
+      "note": "وبه (word 0) is labelled chain: it is al-Dhahabi's shorthand for his chain to Muslim, given before this entry. It opens the chain and says nothing about wording, so formula does not fit."
+    },
+    {
+      "hadith_id": 654692,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"], [85, "chain"], [91, "formula"], [95, "chain"], [110, "link"], [113, "matn"], [115, "formula"], [118, "comment"], [130, "chain"], [150, "link"], [154, "formula"]],
+      "note": "The text gives three chains (Sufyan from Amr b. Dinar, Sufyan directly from al-Zuhri, and a third through a teacher whose name the editor left as dots); the dataset lists one. Words 91-94 (فلم يذكر هذا الكلام), Sufyan saying al-Zuhri's direct version lacked these words, are labelled formula: they say how one chain's wording relates to another's, though Sufyan is a narrator, not the collector. Words 118-129 (قال سفيان: وهذا أصح حديث ... يعني الصرف) are labelled comment: a grading that comes after the closing ثم ذكر الحديث, though a narrator says it."
+    },
+    {
+      "hadith_id": 199380,
+      "segments": [[0, "chain"], [12, "link"], [16, "matn"]]
+    },
+    {
+      "hadith_id": 163074,
+      "segments": [[0, "chain"], [39, "link"], [42, "matn"], [58, "comment"]]
+    },
+    {
+      "hadith_id": 429049,
+      "segments": [[0, "chain"], [7, "matn"]],
+      "note": "أقسم بالله الشعبي (words 4-6) is labelled chain: Jabir reports what al-Sha'bi said under oath, so أقسم is the speaking verb that ties Jabir to al-Sha'bi, the last narrator, and the matn starts at ما. The other reading, Jabir telling a story about al-Sha'bi (قال as link, matn from أقسم), would leave al-Sha'bi out of the chain. Word 8 (ردالنبي) is two words run together in the source."
+    },
+    {
+      "hadith_id": 424940,
+      "segments": [[0, "chain"], [39, "link"], [43, "matn"]]
+    },
+    {
+      "hadith_id": 708649,
+      "segments": [[0, "chain"], [31, "link"], [35, "matn"], [48, "comment"]]
+    },
+    {
+      "hadith_id": 312152,
+      "segments": [[0, "chain"], [28, "link"], [29, "matn"], [216, "comment"]],
+      "note": "Ruling 3 (2026-11-08): قال قتادة: وإن أهل الإسلام قليل في كثير ... إلا بعمله (216-248) is Qatada's own explanation and advice after the hadith, so comment."
+    },
+    {
+      "hadith_id": 670927,
+      "segments": [[0, "chain"], [15, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 663523,
+      "segments": [[0, "chain"], [67, "link"], [74, "matn"], [241, "chain"], [287, "formula"], [289, "comment"], [290, "chain"], [294, "comment"], [302, "chain"], [312, "comment"]],
+      "note": "In the closing comment, مسلم عن أبي خيثمة (words 290-293) and أبو داود عن أحمد بن حنبل عن الوليد بن مسلم (words 302-311) are labelled chain: the entry does not otherwise give these chains, although they meet its third chain at Abu Khaythama and at al-Walid."
+    },
+    {
+      "hadith_id": 366347,
+      "segments": [[0, "chain"], [69, "link"], [72, "matn"], [122, "formula"], [130, "matn"], [143, "comment"], [144, "chain"], [145, "comment"], [149, "chain"], [161, "formula"], [166, "link"], [167, "matn"]],
+      "note": "وقال (word 129) after وفي رواية أبي داود is labelled formula, as the word that introduces Abu Dawud's added words. In وفي رواية أبي داود قال قال (words 161-166) the first قال is labelled formula the same way and the second link. Either قال could instead be a narrator's own قال, which would make it link."
+    },
+    {
+      "hadith_id": 404503,
+      "segments": [[0, "chain"], [22, "link"], [23, "matn"], [32, "chain"], [46, "formula"]]
+    },
+    {
+      "hadith_id": 167233,
+      "segments": [[0, "chain"], [17, "link"], [20, "matn"], [24, "comment"]]
+    },
+    {
+      "hadith_id": 333706,
+      "segments": [[0, "chain"], [31, "link"], [35, "matn"]]
+    }
+  ]
+}

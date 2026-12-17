@@ -1,0 +1,115 @@
+{
+  "batch": "batch-023",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 402961,
+      "segments": [[0, "chain"], [26, "matn"]]
+    },
+    {
+      "hadith_id": 684054,
+      "segments": [[0, "chain"], [17, "link"], [23, "matn"]],
+      "note": "قالا: بلغنا أن رسول الله ﷺ قال (17-22) is labelled link. بلغنا marks the unnamed gap that the dataset shows as <mubham>; read as chain instead, the matn would still start at لما (23)."
+    },
+    {
+      "hadith_id": 461590,
+      "segments": [[0, "chain"], [17, "link"], [22, "matn"], [47, "comment"]]
+    },
+    {
+      "hadith_id": 218911,
+      "segments": [[0, "chain"], [10, "link"], [11, "matn"], [38, "comment"], [54, "chain"], [66, "link"], [67, "matn"], [77, "formula"], [86, "matn"]],
+      "note": "The bare قال at 85, right after the formula ثم ذكر نحو حديث عبد الله بن عمر, is labelled formula because it introduces further words given for the Ibn Jurayj chain, as قال does after نحوه in docs/chain-wording.md. If it should count as the narrator's own word, it becomes matn. Ruling 3 (2026-11-08): قال نافع فحدثت به عمر بن عبد العزيز ... الا لابن خمس عشرة (38-53), Nafi's own report of how the hadith was used, is comment."
+    },
+    {
+      "hadith_id": 560183,
+      "segments": [[0, "chain"], [25, "link"], [29, "matn"]]
+    },
+    {
+      "hadith_id": 341232,
+      "segments": [[0, "chain"], [50, "link"], [51, "matn"]],
+      "note": "Rule A (2026-11-09): the man's question to Ibn ʿUmar, أن رجلا سأل ابن عمر عن صوم عرفة بعرفات (41-49), is chain; فقال (50) is link, and the matn starts at خرجنا (51)."
+    },
+    {
+      "hadith_id": 517333,
+      "segments": [[0, "chain"], [104, "link"], [107, "matn"], [188, "formula"], [195, "comment"]],
+      "note": "In Bayhaqi's comment, والذي روي عن ابن مسعود (253-257) and والذي روي عنه، عن أبي بن كعب (271-277) stay comment: they point at what is reported from these two Companions, not at a chain for this hadith, like a bare رواه مسلم. Rules A and B (2026-11-09): Ibn ʿAbbās's question to ʿUthmān, the dataset's last narrator (65-101), and فقال عثمان (102-103) are chain; إن رسول الله ﷺ (104-106) is link, as before a verb other than قال, and the matn starts at كان (107)."
+    },
+    {
+      "hadith_id": 365124,
+      "segments": [[0, "chain"], [41, "formula"], [59, "chain"], [83, "link"], [86, "matn"], [132, "comment"], [133, "chain"], [134, "comment"], [136, "chain"], [144, "comment"], [145, "chain"]],
+      "note": "فذكر الحديث بطوله ... على الحسن بن أبي الحسن البصري (41-58) is one formula: the collector shortens the story and names what he left out. al-Ḥasan is not in the dataset's chain; the matn after the formula is what he says Anas told him. Rule A (2026-11-09): the visit to Anas (32-40) and al-Ḥasan's account of how Anas told him the rest (59-82), a chain added inside the matn, are chain; قال يعني النبي ﷺ (83-85) is link, and the matn starts at ثم (86)."
+    },
+    {
+      "hadith_id": 398591,
+      "segments": [[0, "chain"], [30, "link"], [31, "matn"], [51, "comment"], [57, "chain"]]
+    },
+    {
+      "hadith_id": 660747,
+      "segments": [[0, "chain"], [48, "link"], [49, "matn"]]
+    },
+    {
+      "hadith_id": 145757,
+      "segments": [[0, "chain"], [36, "link"], [38, "matn"], [80, "comment"], [83, "chain"], [88, "formula"], [90, "matn"], [93, "comment"]],
+      "note": "In Bayhaqi's comment, Hammam's chain (83-87) is followed by وقال فيه (formula) and قالها ثلاث مرات (matn, the words given for that chain). لم يشك (93-94), the collector's remark that Hammam does not doubt where Hammad's version says مرتين أو ثلاثا, is labelled comment; it could also be read as formula. همام بن يحيى بن إسحاق likely stands for همام بن يحيى عن إسحاق (Hammam's grandfather was Dinar); all five words are chain either way."
+    },
+    {
+      "hadith_id": 529649,
+      "segments": [[0, "chain"], [18, "link"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 643218,
+      "segments": [[0, "chain"], [57, "link"], [61, "matn"]],
+      "note": "Rule A (2026-11-09): the men who came to Abū Dharr at al-Rabadha and their offer (37-56) are chain; فقال بكفيه في وجوههم (57-60) is link, and the matn starts at مهلا (61)."
+    },
+    {
+      "hadith_id": 48531,
+      "segments": [[0, "chain"], [17, "link"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 422687,
+      "segments": [[0, "chain"], [54, "matn"]]
+    },
+    {
+      "hadith_id": 684607,
+      "segments": [[0, "chain"], [16, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 489444,
+      "segments": [[0, "chain"], [30, "link"], [31, "matn"]]
+    },
+    {
+      "hadith_id": 397357,
+      "segments": [[0, "chain"], [40, "link"], [41, "matn"], [49, "comment"]]
+    },
+    {
+      "hadith_id": 28945,
+      "segments": [[0, "chain"], [18, "link"], [20, "matn"]]
+    },
+    {
+      "hadith_id": 418472,
+      "segments": [[0, "chain"], [40, "matn"], [56, "comment"]],
+      "note": "Ruling 3 (2026-11-08): قال سفيان يعني أنه نهى ... يعني نكاح المتعة (56-69), Sufyan's explanation, is comment and joins Ibn Abd al-Barr's comment (70-78)."
+    },
+    {
+      "hadith_id": 496419,
+      "segments": [[0, "chain"], [8, "formula"], [10, "chain"], [25, "link"], [26, "matn"], [63, "chain"], [81, "link"], [83, "formula"]],
+      "note": "عن النبي ﷺ (81-82) before مثله is labelled link although no matn follows it. والمعنى واحد (8-9), between the two teachers and قالا, is formula."
+    },
+    {
+      "hadith_id": 383103,
+      "segments": [[0, "chain"], [5, "link"], [6, "matn"]]
+    },
+    {
+      "hadith_id": 394553,
+      "segments": [[0, "chain"], [27, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 132831,
+      "segments": [[0, "chain"], [39, "link"], [40, "matn"], [82, "comment"], [83, "chain"], [84, "comment"], [89, "chain"], [92, "comment"], [93, "chain"], [102, "comment"]]
+    },
+    {
+      "hadith_id": 50590,
+      "segments": [[0, "chain"], [18, "link"], [22, "matn"]]
+    }
+  ]
+}

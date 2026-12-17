@@ -1,0 +1,117 @@
+{
+  "batch": "batch-064",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 308203,
+      "segments": [[0, "chain"], [129, "link"], [132, "matn"], [182, "comment"], [208, "chain"], [225, "formula"]],
+      "note": "Words 207-225 (أخرجه أبو عبد الرحمن النسائي عن الربيع ... عن الليث بن سعد به): أخرجه is comment, the cited chain is chain, and the closing به is formula, as به is after a main chain. It could also be read as part of the comment. Ruling 3 (2026-11-08): Jubayr's account after the hadith of meeting Shaddad b. Aws, فلقيت شداد بن أوس ... حتى لا ترى خاشعا (182-206), is comment: Shaddad's words are his own, not the Prophet's."
+    },
+    {
+      "hadith_id": 587489,
+      "segments": [[0, "chain"], [97, "link"], [99, "matn"]]
+    },
+    {
+      "hadith_id": 492484,
+      "segments": [[0, "chain"], [43, "link"], [44, "matn"]],
+      "note": "Word 0 فان: the entry starts mid-sentence in the collector's argument (فإن هشام بن عمار حدثنا). Labelled chain because it governs the chain's first name; it could also be a one-word comment. Rule A (2026-11-09): Abū Umayya's visit to Abū Thaʿlaba and his question about the verse (23-42) are chain; فقال (43) is link, and the matn starts at سألت (44), an event, so rule C does not apply."
+    },
+    {
+      "hadith_id": 691785,
+      "segments": [[0, "chain"], [22, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 599792,
+      "segments": [[0, "chain"], [52, "matn"]]
+    },
+    {
+      "hadith_id": 381451,
+      "segments": [[0, "chain"], [12, "link"], [16, "matn"], [49, "chain"], [57, "link"], [59, "formula"]]
+    },
+    {
+      "hadith_id": 603090,
+      "segments": [[0, "chain"], [51, "link"], [53, "matn"]]
+    },
+    {
+      "hadith_id": 135718,
+      "segments": [[0, "chain"], [38, "matn"], [88, "comment"]],
+      "note": "Word 38: Bilal's قال has an addressee (قال له: إني رأيتك ...), so it starts the matn instead of being a link; ruling 2 covers only the person the Prophet speaks to, and here Bilal is the speaker. Ruling 3 (2026-11-08): فكان علقمة يقول: رب حديث قد حال بيني وبينه ما سمعت من بلال (88-100), Alqama's own remark after the hadith, is comment."
+    },
+    {
+      "hadith_id": 404320,
+      "segments": [[0, "chain"], [44, "link"], [48, "matn"], [53, "chain"], [70, "formula"]],
+      "note": "Words 44-47 (قال: سمعت رسول الله ﷺ) are link and the matn starts at يقرأ (48), treating سمعت رسول الله ﷺ as the link form although the verb is يقرأ, not يقول. The alternative is link on قال alone and matn from سمعت (45)."
+    },
+    {
+      "hadith_id": 569756,
+      "segments": [[0, "chain"], [34, "link"], [37, "matn"], [41, "comment"], [70, "chain"], [74, "link"], [76, "comment"]],
+      "note": "Words 41-69 (لم يسنده عن شعبة إلا مالك ويزيد بن زريع والنعمان بن عبد السلام ومؤمل بن إسماعيل جميعا بين شعبة وسفيان وأسنداه فأما الباقون ... رووا) stay comment: the names are a list of who gave the full chain, not a chain written out. Words 70-75 (عنهما عن أبي بردة عن النبي ﷺ) write out the mursal path as a chain, so chain then link; مرسلا is comment. If every cited name in a comment should be chain, words 47-56 (ويزيد بن زريع ... ومؤمل بن إسماعيل) would become chain."
+    },
+    {
+      "hadith_id": 508028,
+      "segments": [[0, "chain"], [24, "formula"], [27, "chain"], [38, "link"], [39, "matn"], [82, "formula"], [84, "comment"]],
+      "note": "وربما قال: ثنا الشعبي (29-32) is a remark on the transmission term inside the chain; kept chain rather than comment."
+    },
+    {
+      "hadith_id": 308309,
+      "segments": [[0, "chain"], [137, "matn"], [164, "comment"], [170, "chain"], [171, "comment"], [178, "chain"], [209, "formula"], [212, "comment"]],
+      "note": "The chain runs through قال: رأيت عبد الله بن بسر وسمعته يقول (129-136) and the matn starts at أترون (137): I read رأيت ... وسمعته يقول as Hassan's statement that he met and heard the Companion, not as a story. Under the rule for a last narrator named inside a story, it would be link at قال (129) and matn from رأيت (130). أعلى من هذا بدرجة (1-4), the compiler's note that this chain is one step shorter, is kept in the chain. In the comment, النسائي (170) is chain as the head of the cited chain, with في الصوم من سننه من طرق منها (171-177) as comment between it and the rest of that chain."
+    },
+    {
+      "hadith_id": 196289,
+      "segments": [[0, "chain"], [10, "link"], [11, "matn"]],
+      "note": "Word 0 وبه stands for the collector's chain through Malik and Zayd b. Aslam (the dataset chain includes them), so it is chain, not formula."
+    },
+    {
+      "hadith_id": 154461,
+      "segments": [[0, "chain"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 384927,
+      "segments": [[0, "chain"], [17, "link"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 141770,
+      "segments": [[0, "chain"], [23, "formula"], [24, "chain"], [34, "matn"], [53, "formula"], [56, "matn"], [62, "comment"], [124, "chain"], [125, "comment"], [126, "chain"], [128, "link"], [129, "matn"], [133, "formula"], [134, "comment"]],
+      "note": "Word 0 ما (ما أخبرنا): the entry starts mid-sentence in al-Bayhaqi's text; labelled chain, as it governs the chain. المعنى (23) is formula: Abu Dawud's word that the two joined teachers agree in meaning. وبلغني عن إسحاق بن إبراهيم بن جبلة أنه سأل علي بن المديني (78-89) stays comment: it passes on a critic's judgement, not the hadith. In Ma'mar's version (124-134), معمر and عن أيوب are chain and فرواه between them is comment, following روى in the example in docs/segment-labels.md; قال is link, أذن بلال مرة بليل matn, فذكره formula, مرسلا comment."
+    },
+    {
+      "hadith_id": 379358,
+      "segments": [[0, "chain"], [47, "link"], [48, "matn"]]
+    },
+    {
+      "hadith_id": 166838,
+      "segments": [[0, "matn"], [18, "chain"], [32, "formula"]],
+      "note": "Word 17 حروناه merges the matn's last word حر with وناه (that is, وحدثناه) of the next chain. Labelled matn so the matn keeps حر; the chain starts at أحمد (18)."
+    },
+    {
+      "hadith_id": 593933,
+      "segments": [[0, "chain"], [68, "link"], [69, "matn"]]
+    },
+    {
+      "hadith_id": 342544,
+      "segments": [[0, "chain"], [103, "link"], [107, "matn"]]
+    },
+    {
+      "hadith_id": 497239,
+      "segments": [[0, "chain"], [27, "link"], [28, "matn"], [35, "chain"], [64, "formula"]]
+    },
+    {
+      "hadith_id": 54493,
+      "segments": [[0, "chain"], [12, "matn"]]
+    },
+    {
+      "hadith_id": 704825,
+      "segments": [[0, "chain"], [56, "link"], [57, "matn"], [247, "formula"], [256, "matn"], [262, "chain"], [282, "formula"]],
+      "note": "Words 247-255 (ورواه غيره عن علي بن حجر فقال في أوله) are formula: they give the opening words of the version the collector cites next (حدثنا أبو سعد الزاهد ... حدثنا علي بن حجر فذكره بإسناده), like وفي رواية فلان. غيره عن علي بن حجر is not labelled chain because that chain is written out right after. The quoted words (256-261) are matn."
+    },
+    {
+      "hadith_id": 262247,
+      "segments": [[0, "chain"], [16, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 165696,
+      "segments": [[0, "chain"], [30, "link"], [33, "matn"], [45, "comment"]]
+    }
+  ]
+}

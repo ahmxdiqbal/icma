@@ -1,0 +1,117 @@
+{
+  "batch": "batch-047",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 84201,
+      "segments": [[0, "chain"], [39, "link"], [40, "matn"], [58, "chain"], [67, "link"], [70, "matn"]],
+      "note": "Ismail's story (40-57, اجتمعت أنا والزهري ... أحدث بها عليك) is matn, and the rest of the chain comes inside it. حدثني عامر بن سعد بن أبي وقاص عن أبيه (58-66) is labelled chain and أن رسول الله (67-69) link, because these are the dataset's last two narrators given with transmission words, not people in the story. Reading the named-inside-story rule literally would make 40-75 all matn."
+    },
+    {
+      "hadith_id": 152706,
+      "segments": [[0, "chain"], [17, "link"], [18, "matn"]],
+      "note": "قال: قال أحدهما ... وقال الآخر ... (36-38 and 48-49) is Shuba, or the collector, giving the wordings of his two teachers Mansur and al-Amash without saying which is whose. Kept as matn: it is a narrator's remark and both chains get words, so nothing is split. It could also be read as formula."
+    },
+    {
+      "hadith_id": 84773,
+      "segments": [[0, "chain"], [32, "link"], [33, "matn"]]
+    },
+    {
+      "hadith_id": 399037,
+      "segments": [[0, "chain"], [25, "link"], [29, "matn"], [49, "chain"], [82, "link"], [86, "formula"], [89, "matn"], [91, "formula"], [94, "matn"], [96, "formula"], [100, "comment"], [106, "chain"], [112, "comment"], [113, "chain"], [121, "formula"], [122, "matn"]],
+      "note": "After فذكر مثله وقال, the words given for Mamar's chain are إياكم والظن (89-90) and ولا تناجشوا (94-95). ذكره ثلاثا (91-92) and بدل قوله: ولا تجسسوا (96-99) are formula: the collector describing the wording, and ولا تجسسوا there quotes the other chain's words that this chain replaces, so it is not matn. The closing وزاد: ولا تحسسوا ولا تجسسوا (121-125) belongs to the chains cited in the comment (Muslim's from Yahya b. Yahya, or both cited chains from Malik), so formula then matn."
+    },
+    {
+      "hadith_id": 182101,
+      "segments": [[0, "chain"], [19, "link"], [20, "matn"], [39, "chain"], [60, "formula"]]
+    },
+    {
+      "hadith_id": 389357,
+      "segments": [[0, "chain"], [10, "link"], [11, "matn"], [28, "comment"]]
+    },
+    {
+      "hadith_id": 163953,
+      "segments": [[0, "chain"], [30, "link"], [35, "matn"], [46, "comment"]],
+      "note": "Rule A (2026-11-09): جاءنا سهل بن أبي حثمة (24-29) is chain; Sahl's words open with the Prophet speaking, so by rule C فقال إن رسول الله قال (30-34) is link and the matn starts at إذا (35)."
+    },
+    {
+      "hadith_id": 487867,
+      "segments": [[0, "chain"], [46, "link"], [50, "matn"], [63, "comment"], [67, "chain"]]
+    },
+    {
+      "hadith_id": 699963,
+      "segments": [[0, "chain"], [31, "link"], [34, "matn"], [48, "chain"], [78, "link"], [81, "formula"]]
+    },
+    {
+      "hadith_id": 705060,
+      "segments": [[0, "chain"], [36, "link"], [39, "matn"], [65, "comment"]],
+      "note": "وبلغني عن الحاكم أبي عبد الله عن الحليمي (72-79) is a chain for al-Halimi's explanation, not for the hadith, so it stays comment."
+    },
+    {
+      "hadith_id": 423329,
+      "segments": [[0, "chain"], [47, "matn"]]
+    },
+    {
+      "hadith_id": 63231,
+      "segments": [[0, "chain"], [64, "link"], [67, "matn"], [82, "formula"], [85, "comment"]],
+      "note": "هذا حديث بندار (82-84) is formula: it says whose wording the matn is. غير أنه قال: عن النضر بن أنس، وكذا قال يحيى بن حكيم في حديث ابن أبي عدي عن النضر بن أنس (85-105) is about the chain's wording (عن in place of سمعت ... يحدث), not the matn's, and its names point back at the entry's own chains, so it is comment rather than formula and matn."
+    },
+    {
+      "hadith_id": 334132,
+      "segments": [[0, "chain"], [33, "link"], [34, "matn"]]
+    },
+    {
+      "hadith_id": 311498,
+      "segments": [[0, "chain"], [12, "link"], [16, "matn"]]
+    },
+    {
+      "hadith_id": 688101,
+      "segments": [[0, "chain"], [25, "link"], [29, "matn"]]
+    },
+    {
+      "hadith_id": 273567,
+      "segments": [[0, "chain"], [15, "link"], [19, "matn"]],
+      "note": "The entry continues an earlier one: the chain down to Shahr b. Hawshab is not in this text. وهو عند أبي أمامة (4-7) is a note on Abu Zabya and stays chain. بذلك (14) points back at the earlier entry's hadith; it is kept in chain as part of يحدث بذلك rather than labelled formula, because the entry gives its own wording after ويقول."
+    },
+    {
+      "hadith_id": 707610,
+      "segments": [[0, "chain"], [18, "link"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 268512,
+      "segments": [[0, "chain"], [47, "link"], [48, "matn"], [60, "comment"]],
+      "note": "Rule A (2026-11-09): Qatāda's question to Anas (32-46) is chain; فقال (47) is link, and the matn starts at كان (48)."
+    },
+    {
+      "hadith_id": 342947,
+      "segments": [[0, "chain"], [65, "link"], [66, "matn"], [89, "formula"], [103, "matn"], [107, "comment"]],
+      "note": "وهم يقولون: لم يدرك النبي ﷺ (107-111) is a note on whether Jariya met the Prophet, labelled comment. If the speaker is Yahya al-Qattan, a narrator in the chain, the narrator-remark rule would make it part of the matn of Abd al-Rahman b. Bishr's partial wording. قال يحيى: قال هشام فيه (98-102) stays formula together with قال عبد الرحمن بن بشر بن الحكم في حديثه."
+    },
+    {
+      "hadith_id": 691963,
+      "segments": [[0, "chain"], [25, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 209314,
+      "segments": [[0, "chain"], [33, "link"], [34, "matn"]]
+    },
+    {
+      "hadith_id": 190552,
+      "segments": [[0, "chain"], [19, "link"], [20, "matn"]]
+    },
+    {
+      "hadith_id": 548308,
+      "segments": [[0, "chain"], [19, "link"], [20, "matn"]]
+    },
+    {
+      "hadith_id": 625633,
+      "segments": [[0, "chain"], [52, "link"], [66, "matn"]],
+      "note": "Rule C (2026-11-09): the link runs from عن النبي (52) to the Prophet's first word, so the verse his words explain, في قوله: يوم تبدل الأرض غير الأرض ... قال (54-65), joins the link, like a question that sets the topic before a Companion's words; the matn starts at أرض (66)."
+    },
+    {
+      "hadith_id": 669346,
+      "segments": [[0, "chain"], [39, "link"], [40, "matn"], [93, "comment"], [94, "chain"], [101, "formula"], [102, "chain"], [107, "formula"]],
+      "note": "In رواه أحمد بن يونس عن زهير بن معاوية بإسناده فقال: عن ربيع بن زياد مثله the cited chain is not one of the dataset's chains, so its names are chain. فقال (102) introduces how Ahmad b. Yunus named the Companion, so it is labelled chain together with عن ربيع بن زياد; بإسناده (101) and مثله (107) are formula."
+    }
+  ]
+}

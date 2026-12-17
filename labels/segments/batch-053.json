@@ -1,0 +1,112 @@
+{
+  "batch": "batch-053",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 86061,
+      "segments": [[0, "chain"], [18, "matn"]]
+    },
+    {
+      "hadith_id": 675376,
+      "segments": [[0, "chain"], [17, "link"], [20, "matn"]]
+    },
+    {
+      "hadith_id": 12574,
+      "segments": [[0, "chain"], [24, "link"], [27, "matn"], [32, "comment"]],
+      "note": "Ruling 3 (2026-11-08): the narrators' remarks after the hadith, قال ابراهيم مثل اذاننا (32-35) and قال بشر فقلت له اعد علي فوصف الاذان بالترجيع (36-44), are comment, running into al-Tirmidhi's comment (45-66)."
+    },
+    {
+      "hadith_id": 85369,
+      "segments": [[0, "chain"], [22, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 690402,
+      "segments": [[0, "chain"], [21, "link"], [27, "matn"]],
+      "note": "بلغنا (22) marks a gap: Ishaq b. Abd Allah b. Abi Farwa does not name his source (the dataset ends the chain with <irsal>). All of 'قال: بلغنا أن رسول الله ﷺ قال' (21-26) is labelled link because it ties the last named narrator to the Prophet; بلغنا could instead be read as a chain transmission word."
+    },
+    {
+      "hadith_id": 702991,
+      "segments": [[0, "chain"], [61, "link"], [70, "matn"]]
+    },
+    {
+      "hadith_id": 365280,
+      "segments": [[0, "chain"], [41, "link"], [42, "matn"]]
+    },
+    {
+      "hadith_id": 98105,
+      "segments": [[0, "chain"], [21, "link"], [22, "matn"], [116, "comment"]]
+    },
+    {
+      "hadith_id": 30256,
+      "segments": [[0, "chain"], [21, "link"], [22, "matn"]]
+    },
+    {
+      "hadith_id": 497853,
+      "segments": [[0, "chain"], [42, "link"], [46, "matn"]]
+    },
+    {
+      "hadith_id": 541139,
+      "segments": [[0, "chain"], [16, "matn"]]
+    },
+    {
+      "hadith_id": 505757,
+      "segments": [[0, "chain"], [28, "link"], [29, "matn"], [77, "comment"], [78, "chain"], [86, "formula"]]
+    },
+    {
+      "hadith_id": 375908,
+      "segments": [[0, "chain"], [30, "link"], [32, "matn"]]
+    },
+    {
+      "hadith_id": 487885,
+      "segments": [[0, "chain"], [59, "link"], [75, "matn"]],
+      "note": "Anas's 'إني سمعت هذا الحديث من رسول الله ﷺ عدد أناملي هذه العشر' (60-70) says how often he heard it from the Prophet, so it is labelled link together with قال (59) and 'أن رسول الله ﷺ قال' (71-74). It could instead be read as a remark Anas passes on with the hadith (matn)."
+    },
+    {
+      "hadith_id": 311683,
+      "segments": [[0, "chain"], [16, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 13645,
+      "segments": [[0, "chain"], [25, "link"], [29, "matn"], [42, "comment"]]
+    },
+    {
+      "hadith_id": 560558,
+      "segments": [[0, "chain"], [72, "link"], [73, "matn"], [94, "formula"]]
+    },
+    {
+      "hadith_id": 653431,
+      "segments": [[0, "chain"], [53, "link"], [54, "matn"], [69, "formula"]]
+    },
+    {
+      "hadith_id": 164528,
+      "segments": [[0, "chain"], [32, "link"], [35, "matn"], [53, "comment"], [129, "chain"], [246, "comment"], [262, "chain"], [288, "comment"]],
+      "note": "Al-Bazzar's comment cites the chains through Shu'ba and al-Rukayn, al-Thawri and al-Mas'udi (53-128), sums up that they all agree (288-303), and cites Muhammad b. Jabir's chain (304-318). The entry gives each of these chains elsewhere, so those mentions stay comment. His own chains with no matn after them (129-245) are chain. 'المسعودي عن قيس عن طارق بن شهاب عن عبد الله بن مسعود' (262-273) is labelled chain although it sits in his comment, because 'أخبرنا به محمد بن يحيى القطعي ... عن المسعودي' (274-287) attaches his own route to it: together they make chain 203482, whose narrators earlier than al-Mas'udi are otherwise given only in the summaries (97-111, 288-303)."
+    },
+    {
+      "hadith_id": 208447,
+      "segments": [[0, "chain"], [18, "link"], [19, "matn"], [40, "comment"]]
+    },
+    {
+      "hadith_id": 365339,
+      "segments": [[0, "chain"], [50, "link"], [51, "matn"], [123, "comment"], [124, "chain"], [125, "comment"], [127, "chain"]],
+      "note": "'رواه مسلم في الصحيح عن أبي بكر بن أبي النضر': مسلم (124) and 'عن أبي بكر بن أبي النضر' (127-132) are chain, since Muslim's own chain to Abu Bakr is not otherwise given; رواه (123) and في الصحيح (125-126) are comment, like 'أول هذا الحديث' in the rule's example."
+    },
+    {
+      "hadith_id": 341254,
+      "segments": [[0, "chain"], [41, "matn"]]
+    },
+    {
+      "hadith_id": 326481,
+      "segments": [[0, "chain"], [34, "link"], [35, "matn"], [115, "comment"]],
+      "note": "'قال عيثر: ففسرها لنا سفيان الثوري' (115-120): a narrator of the chain (عبثر, spelled عيثر here) names Sufyan al-Thawri as the one who told them which three verses are meant. Ruling 3 (2026-11-08): this remark after the hadith is comment together with the verses it cites (115-157)."
+    },
+    {
+      "hadith_id": 341769,
+      "segments": [[0, "chain"], [52, "link"], [54, "matn"]]
+    },
+    {
+      "hadith_id": 704123,
+      "segments": [[0, "chain"], [39, "link"], [44, "matn"], [59, "comment"]]
+    }
+  ]
+}

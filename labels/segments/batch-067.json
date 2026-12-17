@@ -1,0 +1,113 @@
+{
+  "batch": "batch-067",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 663621,
+      "segments": [[0, "chain"], [77, "link"], [86, "matn"], [101, "comment"], [104, "chain"], [112, "comment"], [113, "chain"], [114, "comment"], [119, "chain"]],
+      "note": "The comment (101-129) cites two chains. النضر بن شميل عن موسى بن ثروان عنه (104-111) is not otherwise in the entry, so chain. In وانفرد مسلم بحديث فضيل بن غزوان فرواه عن ..., مسلم (113) and the chain he cites (119-129) are chain, following the open convention for رواه مسلم عن قتيبة; بحديث فضيل بن غزوان فرواه (114-118) stays comment because فضيل بن غزوان points back at the entry's own chain."
+    },
+    {
+      "hadith_id": 199290,
+      "segments": [[0, "chain"], [40, "link"], [41, "matn"], [49, "formula"], [53, "matn"], [74, "formula"], [78, "matn"]]
+    },
+    {
+      "hadith_id": 711211,
+      "segments": [[0, "chain"], [16, "link"], [25, "matn"]],
+      "note": "Rule C (2026-11-09): the setting يوما and the person spoken to لعبد الله بن عمرو (20-24) are link, so the link is قال قال رسول الله يوما لعبد الله بن عمرو (16-24) and the matn starts at كيف (25)."
+    },
+    {
+      "hadith_id": 559892,
+      "segments": [[0, "chain"], [41, "link"], [44, "matn"]]
+    },
+    {
+      "hadith_id": 697162,
+      "segments": [[0, "chain"], [25, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 307596,
+      "segments": [[0, "chain"], [64, "link"], [65, "matn"], [82, "comment"]]
+    },
+    {
+      "hadith_id": 118659,
+      "segments": [[0, "chain"], [37, "link"], [40, "matn"], [66, "comment"]]
+    },
+    {
+      "hadith_id": 156977,
+      "segments": [[0, "chain"], [26, "link"], [29, "matn"]]
+    },
+    {
+      "hadith_id": 116585,
+      "segments": [[0, "chain"], [37, "link"], [41, "matn"]]
+    },
+    {
+      "hadith_id": 699519,
+      "segments": [[0, "chain"], [24, "link"], [25, "matn"]]
+    },
+    {
+      "hadith_id": 550983,
+      "segments": [[0, "chain"], [21, "link"], [22, "matn"]]
+    },
+    {
+      "hadith_id": 153255,
+      "segments": [[0, "chain"], [13, "link"], [14, "matn"]]
+    },
+    {
+      "hadith_id": 424088,
+      "segments": [[0, "chain"], [39, "link"], [40, "matn"]]
+    },
+    {
+      "hadith_id": 398415,
+      "segments": [[0, "chain"], [47, "matn"], [61, "comment"]]
+    },
+    {
+      "hadith_id": 390546,
+      "segments": [[0, "chain"], [17, "link"], [21, "matn"], [26, "comment"], [31, "matn"]],
+      "note": "هكذا قال ابن أبي الدنيا (26-30) names the collector in the third person, so it is a later transmitter's or editor's remark: comment, with the matn resuming at من طلب الحلال (31). The gloss يقول: تعبا (24-25) is kept matn like a يعني gloss; if the remark means the gloss is Ibn Abi al-Dunya's own, 24-25 are comment too."
+    },
+    {
+      "hadith_id": 322039,
+      "segments": [[0, "chain"], [18, "link"], [22, "matn"]]
+    },
+    {
+      "hadith_id": 376380,
+      "segments": [[0, "chain"], [41, "link"], [45, "matn"]]
+    },
+    {
+      "hadith_id": 157904,
+      "segments": [[0, "chain"], [20, "link"], [22, "chain"], [67, "link"], [71, "matn"], [90, "formula"], [94, "matn"], [105, "chain"], [145, "link"], [147, "formula"], [148, "chain"], [175, "link"], [179, "formula"], [180, "chain"], [199, "link"], [201, "formula"], [202, "chain"], [242, "link"], [246, "formula"], [247, "chain"], [280, "link"], [282, "formula"], [288, "matn"], [299, "formula"], [301, "matn"], [307, "formula"], [310, "chain"], [351, "link"], [353, "formula"], [358, "chain"], [387, "link"], [389, "formula"], [390, "chain"], [414, "link"], [416, "formula"], [417, "chain"], [430, "link"], [432, "formula"], [433, "chain"], [452, "link"], [454, "formula"], [455, "chain"], [470, "link"], [472, "formula"], [473, "chain"], [485, "link"], [487, "formula"], [488, "chain"], [512, "link"], [514, "formula"], [515, "chain"], [529, "link"], [531, "formula"]],
+      "note": "عن النبي ﷺ is labelled link wherever it closes a chain at the Prophet, also where a formula or the next chain follows instead of a matn (20, 145, 199, 280, 351, 387, 414, 430, 452, 470, 485, 512, 529). ذلك (179) in إسماعيل's أنه سمع النبي ﷺ يقول ذلك points back at the hadith already given, so formula, like بهذا الحديث. ولم يذكر الكوكب (307-309) says how خالد's wording differs, so formula, although chain-wording.md lists لم يذكر among comment markers. The editor's /18 (378, 380) sits inside the chain and is chain."
+    },
+    {
+      "hadith_id": 318653,
+      "segments": [[0, "chain"], [11, "link"], [15, "matn"]],
+      "note": "وبه (0) means 'and by the same chain' and stands for the chain of the book's previous entry, so it is chain, not the formula به."
+    },
+    {
+      "hadith_id": 391558,
+      "segments": [[0, "chain"], [29, "link"], [32, "matn"]]
+    },
+    {
+      "hadith_id": 97709,
+      "segments": [[0, "chain"], [37, "link"], [41, "matn"], [52, "comment"]],
+      "note": "وفي الباب عن سمرة بن جندب (57-62) points to other hadiths on the topic rather than citing a chain, so all of it stays comment."
+    },
+    {
+      "hadith_id": 711008,
+      "segments": [[0, "chain"], [33, "link"], [35, "matn"]]
+    },
+    {
+      "hadith_id": 92788,
+      "segments": [[0, "chain"], [54, "link"], [55, "matn"]]
+    },
+    {
+      "hadith_id": 309223,
+      "segments": [[0, "chain"], [65, "link"], [68, "matn"], [71, "comment"]]
+    },
+    {
+      "hadith_id": 652430,
+      "segments": [[0, "chain"], [34, "link"], [35, "matn"]],
+      "note": "روى عنه ميسرة بن علي، وغالب الظن أنه قزويني، قال (0-9) is al-Rafi'i opening a chain with no chain of his own to ميسرة (the dataset's <taliq>). All of it is labelled chain; the note on origin (5-8) is treated as a note on a narrator inside the chain, and could instead be comment as the collector's own guess."
+    }
+  ]
+}

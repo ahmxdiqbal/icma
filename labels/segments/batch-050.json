@@ -1,0 +1,114 @@
+{
+  "batch": "batch-050",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 654888,
+      "segments": [[0, "chain"], [19, "link"], [23, "matn"], [28, "comment"]],
+      "note": "Words 19-22 (انه قال ان النبي) are link: ان النبي followed by an action is read like the listed link أن النبي ﷺ, so the matn starts at صلي. Words 28-38 (هكذا قال حماد بن سلمه عن النبي لم يذكر ابا هريره) are the collector's remark that this same chain is mursal, so the names stay comment."
+    },
+    {
+      "hadith_id": 284179,
+      "segments": [[0, "chain"], [30, "link"], [33, "matn"]],
+      "note": "Link is عن النبي انه (30-32). قال بيده (33-34) means he pointed with his hand as he spoke; like قال لمعاوية, a قال with a complement stays in the matn."
+    },
+    {
+      "hadith_id": 426852,
+      "segments": [[0, "chain"], [54, "link"], [55, "matn"], [101, "comment"]]
+    },
+    {
+      "hadith_id": 674082,
+      "segments": [[0, "chain"], [10, "link"], [14, "matn"]]
+    },
+    {
+      "hadith_id": 157915,
+      "segments": [[0, "chain"], [16, "link"], [20, "matn"], [37, "chain"], [52, "link"], [56, "formula"]]
+    },
+    {
+      "hadith_id": 91995,
+      "segments": [[0, "chain"], [34, "matn"], [147, "comment"], [148, "chain"], [186, "link"], [187, "matn"], [206, "formula"], [223, "comment"], [224, "chain"], [234, "formula"], [235, "matn"]],
+      "note": "Word 34 انه starts the matn: the قال after it has an addressee (قال لعبد الله بن عمر) and belongs to the story, so انه قال is not skipped as a link. Words 206-222 (وساق الحديث بهذا المعني الا في قصه الاهلال فانه خالف روايه المقبري فذكر يعني سوي ذكره اياه) are one formula; the last five words are garbled in the source. Word 234 وقال, after the cited chain of Muslim, is formula because it introduces the words of Abu Sakhr's version (235-261, matn)."
+    },
+    {
+      "hadith_id": 419940,
+      "segments": [[0, "chain"], [71, "link"], [78, "matn"]],
+      "note": "وهو الصادق المصدوق (75-77) is Ibn Masud's description of the Prophet inside the link, so it is labelled link; the matn starts at ان خلق (78). It could instead be read as the opening of the matn, since every version carries it."
+    },
+    {
+      "hadith_id": 12245,
+      "segments": [[0, "chain"], [22, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 90936,
+      "segments": [[0, "chain"], [45, "link"], [46, "matn"], [79, "chain"], [94, "formula"], [101, "comment"], [102, "chain"]],
+      "note": "Ibn ʿAbbās's sermon past sunset (46-61) is what he did, part of the hadith, so it stays matn. قال عبد الله بن شقيق ... فأتيت أبا هريرة فسألته (79-93) adds a chain to Abū Hurayra, so it is chain like a narrator who adds a chain inside the matn, and the scene-setting before it is chain by rule A (2026-11-09); فصدق مقالته (94-95) says that chain's wording is the same and is formula, like لفظ يوسف عن أبي الربيع (96-100)."
+    },
+    {
+      "hadith_id": 561287,
+      "segments": [[0, "chain"], [37, "link"], [41, "matn"]]
+    },
+    {
+      "hadith_id": 9892,
+      "segments": [[0, "chain"], [17, "link"], [20, "matn"], [35, "chain"], [55, "formula"]]
+    },
+    {
+      "hadith_id": 32680,
+      "segments": [[0, "chain"], [23, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 477067,
+      "segments": [[0, "chain"], [31, "link"], [32, "matn"]]
+    },
+    {
+      "hadith_id": 491194,
+      "segments": [[0, "chain"], [46, "link"], [50, "matn"]]
+    },
+    {
+      "hadith_id": 305276,
+      "segments": [[0, "chain"], [50, "link"], [54, "matn"]]
+    },
+    {
+      "hadith_id": 192156,
+      "segments": [[0, "chain"], [45, "matn"]]
+    },
+    {
+      "hadith_id": 705034,
+      "segments": [[0, "chain"], [40, "link"], [44, "matn"], [55, "chain"], [77, "formula"]]
+    },
+    {
+      "hadith_id": 36155,
+      "segments": [[0, "chain"], [13, "matn"]]
+    },
+    {
+      "hadith_id": 546363,
+      "segments": [[0, "chain"], [21, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 520752,
+      "segments": [[0, "chain"], [76, "formula"], [82, "link"], [83, "matn"]],
+      "note": "دخل حديث بعضهم في حديث بعض (76-81) is labelled formula: it says the five chains' wordings are merged into one text. No listed formula matches it exactly; comment is the alternative."
+    },
+    {
+      "hadith_id": 398711,
+      "segments": [[0, "chain"], [55, "link"], [56, "matn"], [94, "comment"]],
+      "note": "Rule A (2026-11-09): Abū l-Malīḥ's account of the women of Ḥimṣ coming to ʿĀʾisha (47-54) is chain; فقالت (55) is link, and the matn starts at her first words, من (56); the dialogue after them stays matn."
+    },
+    {
+      "hadith_id": 288796,
+      "segments": [[0, "chain"], [39, "link"], [42, "matn"]]
+    },
+    {
+      "hadith_id": 651247,
+      "segments": [[0, "chain"], [28, "link"], [32, "matn"]]
+    },
+    {
+      "hadith_id": 335385,
+      "segments": [[0, "comment"], [3, "link"], [8, "matn"], [53, "chain"], [83, "link"], [85, "matn"], [86, "comment"], [88, "chain"], [100, "formula"], [102, "matn"], [103, "comment"]],
+      "note": "قال ابو سليمان (0-2) is the author, al-Khattabi, introducing a hadith he discusses, so comment; في حديث النبي انه قال (3-7) is the link. The chain comes after the matn (حدثنيه). After it, انه قال (83-84) is link and اجادب (85) is the one word given for that chain, so matn; باسناده فقال (100-101) is formula and احارب (102) matn. The spelling notes بالجيم والدال and بالحاء والراء are comment, though they may be al-Ismaili's words passed on with the chain."
+    },
+    {
+      "hadith_id": 677944,
+      "segments": [[0, "chain"], [23, "link"], [26, "matn"], [31, "comment"]]
+    }
+  ]
+}

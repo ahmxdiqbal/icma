@@ -1,0 +1,112 @@
+{
+  "batch": "batch-062",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 566846,
+      "segments": [[0, "chain"], [32, "link"], [33, "matn"]]
+    },
+    {
+      "hadith_id": 627179,
+      "segments": [[0, "chain"], [51, "link"], [56, "matn"], [62, "comment"]]
+    },
+    {
+      "hadith_id": 200517,
+      "segments": [[0, "chain"], [13, "link"], [14, "matn"]]
+    },
+    {
+      "hadith_id": 524366,
+      "segments": [[0, "chain"], [50, "link"], [51, "matn"]],
+      "note": "Words 45-49 قد كانت بايعت رسول الله describe Umm al-Ala (a note on the last narrator), so chain. Word 50 وذكرت is her lone verb of telling, labelled link like a lone قالت; the matn starts at أن (51), as a bare أن opening the story."
+    },
+    {
+      "hadith_id": 202897,
+      "segments": [[0, "chain"], [16, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 334272,
+      "segments": [[0, "chain"], [42, "matn"]]
+    },
+    {
+      "hadith_id": 366509,
+      "segments": [[0, "chain"], [72, "link"], [85, "matn"], [119, "comment"], [120, "chain"]],
+      "note": "Rule C (2026-11-09): the setting ونحن عصابة من أصحابه فينا أبو بكر وعمر فقال (76-84) is link, so the link is قال حدثنا رسول الله ... فقال (72-84) and the matn starts at إن (85). The closing ورواه (119) is comment and the chain it cites through Ishaq and Abda (120-142) is chain, since the entry does not otherwise give it."
+    },
+    {
+      "hadith_id": 404910,
+      "segments": [[0, "chain"], [35, "link"], [36, "matn"]]
+    },
+    {
+      "hadith_id": 120206,
+      "segments": [[0, "comment"], [3, "chain"], [7, "link"], [12, "matn"], [16, "chain"], [56, "formula"], [57, "chain"], [76, "formula"], [77, "comment"], [80, "chain"]],
+      "note": "The collector quotes the matn first, in his own framing وفي الحديث الثابت (0-2, comment) with the Companion عن عقبة بن عامر (3-6, chain), then gives both chains with فذكره. Words 77-79 واقام اسناده فقال are his remark that Harun's route states the chain in full; 80-86 عن ابي الخير عن عقبة بن عامر finish that route and are chain. The dataset's chain 156401 lacks Abu al-Khayr."
+    },
+    {
+      "hadith_id": 551949,
+      "segments": [[0, "chain"], [25, "link"], [26, "matn"]]
+    },
+    {
+      "hadith_id": 98743,
+      "segments": [[0, "chain"], [42, "link"], [46, "matn"], [59, "comment"]],
+      "note": "Rules A and B (2026-11-09): Abū Umāma's report that ʿUmar wrote to Abū ʿUbayda, قال كتب عمر بن الخطاب إلى أبي عبيدة بن الجراح (32-41), is chain; أن رسول الله ﷺ قال (42-45) is link (rule C), and the matn starts at الله (46). وفي الباب عن عائشة والمقدام بن معديكرب (59-65) is labelled comment, names included: it points to other Companions' hadiths on the topic, not to a chain of this hadith, so it is treated like a bare رواه مسلم."
+    },
+    {
+      "hadith_id": 538643,
+      "segments": [[0, "chain"], [26, "link"], [29, "matn"]]
+    },
+    {
+      "hadith_id": 70768,
+      "segments": [[0, "chain"], [36, "link"], [39, "matn"]]
+    },
+    {
+      "hadith_id": 384013,
+      "segments": [[0, "chain"], [16, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 318906,
+      "segments": [[0, "chain"], [34, "link"], [37, "matn"]]
+    },
+    {
+      "hadith_id": 92189,
+      "segments": [[0, "chain"], [43, "link"], [44, "matn"], [59, "comment"], [60, "chain"], [67, "formula"], [69, "matn"]]
+    },
+    {
+      "hadith_id": 517661,
+      "segments": [[0, "chain"], [44, "link"], [45, "matn"]]
+    },
+    {
+      "hadith_id": 312577,
+      "segments": [[0, "chain"], [30, "link"], [34, "matn"]],
+      "note": "No rule fits words 9-18, the question في امراه لها مال تستاذن زوجها في الحج فلا ياذن لها. It sits inside the chain, between Hassan b. Ibrahim and Ibrahim al-Sa'igh, as the occasion for Ibrahim's answer. Labelled chain so the chain stays one stretch; calling it matn would split the chain in two around it."
+    },
+    {
+      "hadith_id": 195392,
+      "segments": [[0, "chain"], [32, "link"], [36, "matn"]]
+    },
+    {
+      "hadith_id": 61243,
+      "segments": [[0, "chain"], [17, "link"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 163613,
+      "segments": [[0, "chain"], [25, "link"], [26, "matn"], [45, "comment"]]
+    },
+    {
+      "hadith_id": 357200,
+      "segments": [[0, "chain"], [41, "link"], [45, "matn"]]
+    },
+    {
+      "hadith_id": 157431,
+      "segments": [[0, "chain"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 317852,
+      "segments": [[0, "chain"], [29, "link"], [32, "matn"], [69, "comment"], [73, "chain"], [84, "comment"]],
+      "note": "قال ابو اسحاق (69-85) is a remark by the collector's teacher al-Hujaymi, a narrator in the chain, about who else heard the hadith from Ja'far al-Sa'igh. It is about the chain, not the hadith, so it is labelled comment rather than matn. Inside it, من جعفر الصائغ ابو داود السجستاني وعبد الله بن احمد بن حنبل (73-83) cites routes the entry does not otherwise give, so chain; سمعه and وانا معهما stay comment."
+    },
+    {
+      "hadith_id": 365873,
+      "segments": [[0, "comment"], [7, "chain"], [42, "matn"], [92, "comment"], [93, "chain"], [94, "comment"], [96, "chain"], [101, "comment"], [102, "chain"], [110, "comment"]]
+    }
+  ]
+}

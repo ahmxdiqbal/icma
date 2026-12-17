@@ -1,0 +1,115 @@
+{
+  "batch": "batch-069",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 540792,
+      "segments": [[0, "chain"], [15, "link"], [16, "matn"], [66, "chain"], [79, "link"], [80, "matn"]]
+    },
+    {
+      "hadith_id": 328790,
+      "segments": [[0, "chain"], [26, "link"], [30, "matn"]]
+    },
+    {
+      "hadith_id": 177831,
+      "segments": [[0, "chain"], [23, "link"], [26, "matn"], [31, "formula"], [33, "matn"], [37, "formula"], [39, "matn"]],
+      "note": "قال أحدهما (31-32) and وقال الآخر (37-38) split the wording between the two chains that share the matn (Thabit from Anas, al-Aʿmash from Abu Waʾil from ʿAbd Allah). They are probably Shuʿba's or a later narrator's words, not the collector's, but they work as formula, so they are labelled formula and the words quoted after each are matn."
+    },
+    {
+      "hadith_id": 438681,
+      "segments": [[0, "comment"], [5, "chain"], [35, "link"], [39, "matn"], [43, "comment"]],
+      "note": "ما (5) in 'ما حدثني به' is labelled chain as the word that introduces the chain, like كما قد حدثنا; وعلة من قال هذه المقالة (0-4) is al-Tabari's heading. وقال آخرون ... (43-60) opens al-Tabari's next opinion, so comment."
+    },
+    {
+      "hadith_id": 677547,
+      "segments": [[0, "chain"], [17, "link"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 522898,
+      "segments": [[0, "chain"], [21, "link"], [22, "matn"]],
+      "note": "يقسم (21) in 'سمعت أبا ذر يقسم' is the verb introducing the last narrator's words, with no link to the Prophet; labelled link like a lone قال or يقول."
+    },
+    {
+      "hadith_id": 664116,
+      "segments": [[0, "chain"], [86, "link"], [88, "matn"], [172, "comment"], [183, "chain"], [185, "comment"], [186, "chain"], [200, "link"], [206, "chain"], [246, "link"], [252, "matn"], [259, "formula"], [262, "comment"], [263, "chain"], [275, "formula"], [277, "link"], [283, "matn"], [293, "comment"], [298, "chain"], [325, "formula"], [326, "comment"], [332, "chain"], [339, "comment"], [340, "chain"], [350, "comment"]],
+      "note": "Ibn Saʿid's remark 'قال أبو محمد بن صاعد: هكذا يرويه ... عن النبي ﷺ' (172-205) is about the chains, not the hadith, so it is labelled comment with its cited chain as chain, although Ibn Saʿid is a narrator in the chain; فرواه (185) stays comment as the remark's verb, like روى in the doc's example. عن النبي ﷺ (200-205) ends the cited chain with no matn after it; labelled link. بإسناده مختصرا (275-276) and بتمامه (325) are al-Mizzi's words on how those versions' wording relates to this one, so formula; the words he quotes for al-Bukhari's version (277-292) are link and matn."
+    },
+    {
+      "hadith_id": 358636,
+      "segments": [[0, "chain"], [25, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 71726,
+      "segments": [[0, "chain"], [29, "link"], [31, "matn"]]
+    },
+    {
+      "hadith_id": 422006,
+      "segments": [[0, "chain"], [33, "matn"], [74, "comment"]]
+    },
+    {
+      "hadith_id": 392067,
+      "segments": [[0, "chain"], [27, "link"], [30, "matn"], [52, "chain"], [76, "link"], [78, "formula"], [79, "chain"], [104, "link"], [107, "formula"]],
+      "note": "عن النبي ﷺ (76-77) and عن رسول الله ﷺ (104-106) come before بنحوه, not before a matn; labelled link because they tie the chain to the Prophet."
+    },
+    {
+      "hadith_id": 158322,
+      "segments": [[0, "chain"], [17, "link"], [20, "matn"]]
+    },
+    {
+      "hadith_id": 7878,
+      "segments": [[0, "chain"], [23, "link"], [27, "matn"], [78, "comment"], [79, "chain"], [108, "formula"], [117, "matn"], [118, "formula"], [125, "matn"]],
+      "note": "وقال ابن منصور: شعبة عن محمد بن زياد (78-85) is Muslim's note on how Ibn Mansur worded the chain; وقال is comment and the names and عن are chain. فذعته (117) is quoted as the word missing from Ibn Jaʿfar's version; labelled matn as a quoted word of the hadith."
+    },
+    {
+      "hadith_id": 540660,
+      "segments": [[0, "chain"], [21, "link"], [26, "matn"]]
+    },
+    {
+      "hadith_id": 214106,
+      "segments": [[0, "chain"], [7, "link"], [9, "matn"]]
+    },
+    {
+      "hadith_id": 104165,
+      "segments": [[0, "chain"], [20, "matn"], [51, "chain"], [70, "formula"]]
+    },
+    {
+      "hadith_id": 118563,
+      "segments": [[0, "chain"], [33, "link"], [38, "matn"]]
+    },
+    {
+      "hadith_id": 701489,
+      "segments": [[0, "chain"], [30, "link"], [34, "matn"]]
+    },
+    {
+      "hadith_id": 193482,
+      "segments": [[0, "chain"], [25, "link"], [26, "matn"]]
+    },
+    {
+      "hadith_id": 326186,
+      "segments": [[0, "chain"], [66, "link"], [75, "matn"]],
+      "note": "رجع قال السيد (32-34) switches to al-Shajari's second chain, like ح; labelled chain."
+    },
+    {
+      "hadith_id": 703256,
+      "segments": [[0, "chain"], [27, "link"], [30, "matn"], [79, "chain"], [101, "formula"]]
+    },
+    {
+      "hadith_id": 180998,
+      "segments": [[0, "chain"], [8, "comment"], [9, "formula"], [11, "chain"], [29, "link"], [30, "matn"], [129, "comment"]],
+      "note": "فرقهما (8) is Ibn Hajar's note that Abu Yaʿla gave the two chains separately; it is about the chains, not the wording, so comment. وهذالفظ أمية (9-10) is formula. The matn starts at إن عثمان (30) because the last narrator, Ibn ʿUmar, is named inside Ibn Mawhab's story."
+    },
+    {
+      "hadith_id": 420644,
+      "segments": [[0, "chain"], [44, "link"], [46, "matn"]]
+    },
+    {
+      "hadith_id": 706919,
+      "segments": [[0, "chain"], [94, "comment"], [96, "chain"], [98, "comment"], [100, "link"], [104, "matn"]],
+      "note": "زاد الحربي (94-95) and ثم اتفقا (98-99) are al-Khatib's notes on how his two teachers worded the chain (al-Harbi adds ابن مالك after أنس), not on the matn, so comment, as with وقال ابن منصور in entry 7878; ابن مالك (96-97) is chain. Formula would also fit, since وزاد فلان is a listed formula."
+    },
+    {
+      "hadith_id": 489006,
+      "segments": [[0, "chain"], [36, "link"], [37, "matn"], [53, "comment"]]
+    }
+  ]
+}

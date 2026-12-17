@@ -1,0 +1,112 @@
+{
+  "batch": "batch-028",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 500283,
+      "segments": [[0, "chain"], [42, "link"], [46, "matn"], [120, "comment"]]
+    },
+    {
+      "hadith_id": 373220,
+      "segments": [[0, "chain"], [40, "link"], [41, "matn"], [51, "comment"]],
+      "note": "Ruling 3 (2026-11-08): قال ابن سيرين هكذا الحديث ... وواحده بينهما (51-67), Ibn Sīrīn's note on the wording and his own preference after the hadith, is comment. Rule A (2026-11-09): Ibn Sīrīn's question to Anas, سألت أنسا عن كحل رسول الله ﷺ (33-39), is chain; قال (40) is link, and the matn starts at كان (41)."
+    },
+    {
+      "hadith_id": 207331,
+      "segments": [[0, "chain"], [18, "link"], [22, "matn"], [44, "comment"]]
+    },
+    {
+      "hadith_id": 334310,
+      "segments": [[0, "chain"], [32, "link"], [35, "matn"]]
+    },
+    {
+      "hadith_id": 21243,
+      "segments": [[0, "chain"], [26, "link"], [30, "matn"]]
+    },
+    {
+      "hadith_id": 364777,
+      "segments": [[0, "chain"], [63, "link"], [64, "matn"], [405, "comment"], [406, "chain"], [417, "formula"], [419, "matn"], [447, "comment"], [448, "chain"], [459, "formula"], [465, "matn"], [513, "comment"]],
+      "note": "Two chains cited in al-Bayhaqi's comment after the matn. ورواه (405, 447) is comment, as روى is in the doc's example. قال فيه (417-418) is formula: it introduces the words given for Zuhayr's chain, like وقال فلان في حديثه. فذكر قصه خروجه خلف النبي قال (459-464) is formula: a closing-type فذكر with a description of the content, plus the قال that introduces the quoted words; no listed formula matches it exactly."
+    },
+    {
+      "hadith_id": 1861,
+      "segments": [[0, "chain"], [46, "matn"]]
+    },
+    {
+      "hadith_id": 179628,
+      "segments": [[0, "chain"], [26, "link"], [30, "matn"]]
+    },
+    {
+      "hadith_id": 663567,
+      "segments": [[0, "chain"], [62, "link"], [63, "matn"]]
+    },
+    {
+      "hadith_id": 683982,
+      "segments": [[0, "chain"], [14, "link"], [18, "matn"]]
+    },
+    {
+      "hadith_id": 160015,
+      "segments": [[0, "chain"], [19, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 679607,
+      "segments": [[0, "chain"], [22, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 391140,
+      "segments": [[0, "chain"], [30, "link"], [31, "matn"], [44, "formula"], [46, "chain"], [70, "link"], [71, "matn"], [82, "formula"]],
+      "note": "Rule A (2026-11-09): in the second chain, ʿUthmān Abū al-Yaqẓān's كنا جلوسا مع عابس الغفاري (64-69) is chain; فقال (70) is link, and the matn starts at ستا (71)."
+    },
+    {
+      "hadith_id": 113879,
+      "segments": [[0, "chain"], [19, "link"], [22, "matn"]]
+    },
+    {
+      "hadith_id": 490063,
+      "segments": [[0, "chain"], [12, "link"], [13, "matn"]]
+    },
+    {
+      "hadith_id": 311904,
+      "segments": [[0, "chain"], [26, "link"], [27, "matn"]],
+      "note": "The closing الايه (52) after the partial Quran quote is kept as matn: it shortens the verse, not the hadith, so it is not a closing الحديث formula. The editor's insertion سوره الفتح ايه 25 (48-51) takes the matn label around it."
+    },
+    {
+      "hadith_id": 713941,
+      "segments": [[0, "chain"], [19, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 324750,
+      "segments": [[0, "chain"], [52, "link"], [60, "matn"]]
+    },
+    {
+      "hadith_id": 572182,
+      "segments": [[0, "chain"], [45, "link"], [46, "matn"]]
+    },
+    {
+      "hadith_id": 198441,
+      "segments": [[0, "chain"], [38, "link"], [39, "matn"], [74, "chain"], [96, "formula"]]
+    },
+    {
+      "hadith_id": 400136,
+      "segments": [[0, "comment"], [16, "link"], [18, "matn"], [48, "chain"], [73, "comment"]],
+      "note": "Ibn al-Mundhir gives the matn first and its chain after it. وقد احتج ... بحديث رواه ابن مسعود في اسناده مقال فيه (0-15) is his comment; ابن مسعود stays comment because it points at the entry's own chain given at 48-72. انه قال (16-17) is labelled link as the lone انه قال before Ibn Mas'ud's story, although it sits inside the collector's sentence."
+    },
+    {
+      "hadith_id": 104133,
+      "segments": [[0, "chain"], [28, "link"], [32, "matn"], [44, "formula"], [46, "matn"]]
+    },
+    {
+      "hadith_id": 300086,
+      "segments": [[0, "chain"], [9, "link"], [10, "matn"]]
+    },
+    {
+      "hadith_id": 413251,
+      "segments": [[0, "chain"], [14, "matn"], [46, "chain"], [66, "link"], [69, "formula"], [70, "chain"], [90, "link"], [93, "formula"], [94, "chain"], [116, "link"], [118, "formula"]],
+      "note": "عن رسول الله (66-68, 90-92) and عن النبي (116-117) before مثله are labelled link: they tie Ibn Umar to the Prophet, though a formula follows them instead of a matn."
+    },
+    {
+      "hadith_id": 351902,
+      "segments": [[0, "chain"], [32, "link"], [34, "matn"]]
+    }
+  ]
+}

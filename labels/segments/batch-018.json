@@ -1,0 +1,116 @@
+{
+  "batch": "batch-018",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 307957,
+      "segments": [[0, "chain"], [98, "link"], [99, "matn"]]
+    },
+    {
+      "hadith_id": 690864,
+      "segments": [[0, "chain"], [21, "link"], [22, "matn"], [49, "chain"], [69, "link"], [71, "matn"], [74, "formula"]]
+    },
+    {
+      "hadith_id": 686040,
+      "segments": [[0, "chain"], [21, "link"], [24, "matn"], [35, "chain"], [48, "link"], [50, "formula"]]
+    },
+    {
+      "hadith_id": 494176,
+      "segments": [[0, "chain"], [21, "link"], [25, "matn"], [37, "comment"]],
+      "note": "Words 37-97 (فكان الكلب العقور ... لهذا المعنى) are al-Tahawi's explanation of why the five animals are called fawasiq, with no marker such as قال أبو جعفر; labelled comment. The matn ends at والغراب (36)."
+    },
+    {
+      "hadith_id": 347893,
+      "segments": [[0, "chain"], [12, "link"], [13, "matn"]],
+      "note": "Words 0-1 (فزعم أن) are al-Darimi's words reporting the chain his opponent claims (a taliq from Hammad b. Salama). Labelled chain as the words that introduce the entry's only chain; they could also be read as comment."
+    },
+    {
+      "hadith_id": 11992,
+      "segments": [[0, "chain"], [20, "formula"], [22, "chain"], [36, "link"], [40, "matn"]]
+    },
+    {
+      "hadith_id": 413138,
+      "segments": [[0, "chain"], [61, "matn"]],
+      "note": "Words 24-30 (قال أبو جعفر: يعني مولى بني هاشم) are al-Tahawi's own identification of the narrator Abu Said Abd al-Rahman b. Abd Allah, inside the chain. Labelled chain as a narrator description; قال أبو جعفر marks the collector's words, so comment is the alternative. Rules A and B (2026-11-09): the case brought to ʿAbd Allāh (42-57) and فقال عبد الله (58-60) are chain, and the matn starts at his first words, سلوا (61)."
+    },
+    {
+      "hadith_id": 712311,
+      "segments": [[0, "chain"], [20, "matn"]]
+    },
+    {
+      "hadith_id": 700234,
+      "segments": [[0, "chain"], [18, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 664075,
+      "segments": [[0, "chain"], [213, "link"], [214, "matn"], [218, "formula"], [220, "matn"], [229, "formula"], [231, "matn"], [257, "comment"], [258, "chain"], [262, "comment"]],
+      "note": "زاد الكتاني (218-219) introduces words given only in al-Kattani's chain (220-228); ثم اتفقوا (229-230) is labelled formula because it says the chains agree again from there. Ammar is named inside Abu Wail's story, so قال: سمعت رسول الله ﷺ يقول (231-239) stays matn. In the closing comment, عن سريج بن يونس (258-261) is labelled chain as a cited chain: the text drops the collector's name, as in رواه مسلم عن سريج بن يونس; رواه and فوافقناه فيه بعلو are comment."
+    },
+    {
+      "hadith_id": 363845,
+      "segments": [[0, "chain"], [49, "link"], [52, "matn"]]
+    },
+    {
+      "hadith_id": 88955,
+      "segments": [[0, "chain"], [20, "formula"], [22, "matn"]],
+      "note": "Words 22-29 (صدق ابن عمر، حرم رسول الله ﷺ نبيذ الجرة) follow بإسناده مثله with no غير أن، وزاد or قال, but they are Ibn Abbas's words from the hadith, quoted for this chain, not the collector's comment; labelled matn."
+    },
+    {
+      "hadith_id": 357607,
+      "segments": [[0, "comment"], [6, "chain"], [45, "link"], [46, "matn"], [79, "comment"], [80, "chain"]],
+      "note": "Words 0-5 (ورواه سفيان بن عيينة عن إسماعيل) are al-Daraqutni's heading for the chain that follows; labelled comment because the names point at the entry's own chain. Words 79-94 (ورواه مروان بن معاوية ... عن إسماعيل) head routes the entry does not give: ورواه is comment and the names are chain."
+    },
+    {
+      "hadith_id": 300817,
+      "segments": [[0, "chain"], [21, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 510190,
+      "segments": [[0, "chain"], [28, "link"], [32, "matn"], [43, "comment"], [49, "chain"]],
+      "note": "In رواه موسى بن عقبة في آخرين عنه, the cited chain Musa b. Uqba from Nafi (49-54) is labelled chain, with في آخرين (among others) kept inside it as joining words, like وغيره."
+    },
+    {
+      "hadith_id": 268222,
+      "segments": [[0, "chain"], [28, "link"], [29, "matn"], [64, "comment"]]
+    },
+    {
+      "hadith_id": 391316,
+      "segments": [[0, "chain"], [27, "link"], [29, "matn"]]
+    },
+    {
+      "hadith_id": 669457,
+      "segments": [[0, "chain"], [45, "link"], [52, "matn"], [64, "comment"], [65, "chain"], [145, "formula"], [146, "comment"], [147, "chain"], [165, "comment"], [166, "chain"], [194, "formula"], [195, "comment"], [196, "chain"], [225, "comment"], [226, "chain"], [245, "comment"], [246, "chain"], [265, "matn"], [267, "comment"], [268, "chain"]],
+      "note": "Each رواه، ورواه and وقال is comment and the names after it are chain: they either give the earlier part of chains the collector then reaches with his own أخبرنا (Malik, Qabisa from al-Thawri, Affan) or cite routes the entry does not otherwise give. أن جبريل (265-266) after Hammad b. Salama's cited chain is labelled matn as the opening words of his version."
+    },
+    {
+      "hadith_id": 379360,
+      "segments": [[0, "chain"], [37, "link"], [41, "matn"]]
+    },
+    {
+      "hadith_id": 684413,
+      "segments": [[0, "chain"], [24, "link"], [29, "matn"]]
+    },
+    {
+      "hadith_id": 319159,
+      "segments": [[0, "chain"], [15, "matn"]],
+      "note": "The dataset's last narrator, Abu Qatada (al-Harith b. Ribi), is the subject of Ibn Abi Mulayka's third-person story (أن أبا قتادة ... قال لخالد بن الوليد يوم الفتح), not its narrator, so the matn starts at أن (15). If Abu Qatada is taken as the narrator, words 15-20 would be chain and the matn would start at قال لخالد (21)."
+    },
+    {
+      "hadith_id": 500878,
+      "segments": [[0, "chain"], [25, "link"], [29, "matn"], [37, "comment"]]
+    },
+    {
+      "hadith_id": 688115,
+      "segments": [[0, "chain"], [27, "link"], [31, "matn"]]
+    },
+    {
+      "hadith_id": 660264,
+      "segments": [[0, "chain"], [52, "link"], [53, "matn"], [173, "comment"], [175, "chain"]],
+      "note": "وكذلك رواه (173-174) is labelled comment, not formula, because al-Dhahabi is remarking on the chain (through Ibrahim) rather than the wording; the cited names زائدة وغيره عن الأعمش عن إبراهيم (175-180) are chain. Rule A (2026-11-09): the man's coming to ʿUmar with his news and ʿUmar's alarm (35-51) are chain; فقال (52) is link, and the matn starts at ʿUmar's first words, ويحك (53)."
+    },
+    {
+      "hadith_id": 483346,
+      "segments": [[0, "chain"], [16, "link"], [17, "matn"]]
+    }
+  ]
+}

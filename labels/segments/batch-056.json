@@ -1,0 +1,116 @@
+{
+  "batch": "batch-056",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 114415,
+      "segments": [[0, "chain"], [25, "link"], [26, "matn"]]
+    },
+    {
+      "hadith_id": 87095,
+      "segments": [[0, "chain"], [30, "matn"]]
+    },
+    {
+      "hadith_id": 455963,
+      "segments": [[0, "chain"], [10, "link"], [13, "matn"]],
+      "note": "Words 10-12 (قال ذكر لنا) are labelled link: Qatada's 'it was mentioned to us' ties him to the story without naming his source (the dataset marks a gap here), so it is not the hadith's own words. The matn starts at the bare أن (13). If vague source phrases like this should count as matn, 11-12 become matn."
+    },
+    {
+      "hadith_id": 387525,
+      "segments": [[0, "chain"], [10, "link"], [11, "matn"], [19, "comment"]],
+      "note": "Ruling 3 (2026-11-08): قال وقال الحسن كانوا يحبون ان يذكروا الله علي طهاره (19-28), al-Hasan's own explanation after the hadith, is comment, running into Abu Ubayd's comment (29-58)."
+    },
+    {
+      "hadith_id": 29717,
+      "segments": [[0, "chain"], [23, "link"], [26, "matn"], [46, "comment"]],
+      "note": "Ruling 3 (2026-11-08): قال أبو مروان: لابتيها حرتي المدينة (46-51), a gloss given after the hadith by Abu Marwan, Ibn Majah's own teacher and so a narrator in the chain, is comment."
+    },
+    {
+      "hadith_id": 661441,
+      "segments": [[0, "chain"], [55, "matn"]]
+    },
+    {
+      "hadith_id": 19640,
+      "segments": [[0, "chain"], [17, "link"], [18, "matn"]]
+    },
+    {
+      "hadith_id": 529784,
+      "segments": [[0, "chain"], [10, "link"], [12, "matn"]]
+    },
+    {
+      "hadith_id": 199436,
+      "segments": [[0, "chain"], [36, "link"], [39, "chain"], [41, "link"], [42, "matn"], [90, "comment"]],
+      "note": "Muhammad b. Wasi' tells how he met Salim, who gives the earlier chain himself (حدثنيه أبي عن جدي عن رسول الله, 32-38). Rule A (2026-11-09): the meeting and Salim's offer (14-35) are chain, عن رسول الله (36-38) is link as at the end of a chain, قلت بلى (39-40) is chain and قال (41) is link, so the matn starts at من (42). His closing account of passing the hadith to Qutayba b. Muslim (90-111) is a frame story that goes on after the hadith, so comment."
+    },
+    {
+      "hadith_id": 20456,
+      "segments": [[0, "chain"], [22, "link"], [26, "matn"]]
+    },
+    {
+      "hadith_id": 199234,
+      "segments": [[0, "chain"], [333, "link"], [334, "matn"], [342, "formula"], [358, "matn"], [362, "formula"], [365, "comment"], [366, "chain"], [387, "comment"], [390, "chain"]],
+      "note": "Words 342-357 (وقال موسى بن بكير ... والهياج حديثهم) are formula and 358-361 (عن لحوم الحمر الأهلية) are the words quoted for those five chains (matn). 362-364 (ولم يذكره الباقون) is labelled formula because it says how the other chains' wording differs; docs/chain-wording.md lists لم يذكر among comment markers, so it could be comment. After ورواه (365, comment) the students of Abu Hanifa listed are labelled chain as cited chains, except وأسد بن عمرو (387-389), labelled comment because the entry already gives his chain (through Bahlul b. Ishaq). The list is cut off in the source (وإبراهيم بن الأخو ... الثقفي)."
+    },
+    {
+      "hadith_id": 668317,
+      "segments": [[0, "chain"], [7, "link"], [10, "matn"]]
+    },
+    {
+      "hadith_id": 100628,
+      "segments": [[0, "chain"], [29, "link"], [33, "matn"]]
+    },
+    {
+      "hadith_id": 630160,
+      "segments": [[0, "chain"], [72, "link"], [77, "matn"], [108, "comment"]]
+    },
+    {
+      "hadith_id": 64559,
+      "segments": [[0, "chain"], [25, "link"], [26, "matn"], [33, "formula"], [36, "matn"]],
+      "note": "Words 33-35 (فذكر الحديث وقال) are formula: وقال shares its subject with فذكر (the narrator who shortened the hadith) and introduces the closing words quoted for these chains (36-44, matn). If وقال is read as the Prophet speaking inside the story, 35 becomes matn."
+    },
+    {
+      "hadith_id": 319378,
+      "segments": [[0, "chain"], [40, "link"], [41, "matn"]]
+    },
+    {
+      "hadith_id": 540455,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"], [42, "chain"], [48, "link"], [54, "matn"], [62, "chain"], [81, "link"], [82, "matn"], [105, "comment"]],
+      "note": "The text has three chains; the dataset lists two and joins the Sulayman b. al-Mughira chain to Sulayman b. Harb. Labelled from the text: 0-22 Sulayman b. Harb from Hammad; 42-47 'Abdan from 'Abd Allah [Ibn al-Mubarak]; 62-80 Ibn 'Uthman [= 'Abdan] from 'Abd Allah from Sulayman b. al-Mughira. In 48-53 (يقول ذكروا عن النبي أنه قال) the vague 'they mentioned' is labelled link. The remarks introduced by قال عبد الله (57-61, 93-104) are Ibn al-Mubarak's, a narrator, so matn. 105-126 (وحضرت سليمان بن حرب ...) is the collector Ya'qub b. Sufyan's own account of asking about the chains, so comment."
+    },
+    {
+      "hadith_id": 654133,
+      "segments": [[0, "chain"], [67, "link"], [68, "matn"], [99, "formula"]]
+    },
+    {
+      "hadith_id": 95616,
+      "segments": [[0, "chain"], [54, "link"], [55, "matn"]],
+      "note": "قال عبادة ولولا ذلك ما رقيت بها إنسانا أبدا (78-86) is ʿUbāda's own remark; he is the Companion, and a Companion's own words stay matn (ruling 3 as limited by Ahmed, 2026-11-08)."
+    },
+    {
+      "hadith_id": 687486,
+      "segments": [[0, "chain"], [12, "link"], [13, "matn"]]
+    },
+    {
+      "hadith_id": 340426,
+      "segments": [[0, "chain"], [87, "link"], [91, "matn"]]
+    },
+    {
+      "hadith_id": 205709,
+      "segments": [[0, "chain"], [20, "comment"], [28, "chain"], [31, "link"], [36, "matn"]],
+      "note": "Words 20-27 (فذكر أحاديث بهذه الترجمة يقول فيها: وعن، فمنها) are al-Haythami's note that Abu Ya'la gave several hadiths under this one chain; labelled comment because it says nothing about wording. وعن أبي سعيد (28-30) resumes the chain before the link, so chain."
+    },
+    {
+      "hadith_id": 497238,
+      "segments": [[0, "chain"], [25, "link"], [26, "matn"]]
+    },
+    {
+      "hadith_id": 434341,
+      "segments": [[0, "chain"], [20, "link"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 652886,
+      "segments": [[0, "chain"], [68, "link"], [70, "matn"], [80, "chain"], [107, "link"], [108, "matn"], [110, "formula"]],
+      "note": "Words 68-69 (أن النبي ﷺ) are labelled link by the usual rule, which splits the shared subject 'the Prophet, Abu Bakr and 'Umar': the matn starts at وأبا بكر (70). If a shared subject should keep the Prophet in the matn, 68 starts the matn. In the first chain, Sufyan's remark أن بانيه أخذته من فلق فيه يعيده ويبديه (56-63; the text looks corrupt) describes how he heard it from al-Zuhri and is labelled chain. At 80 al-Sahib, a narrator in the chain, speaks again to add his own chain, so chain runs from قال (80) through شاركت الطبراني في إسناده to عن أبيه (106)."
+    }
+  ]
+}

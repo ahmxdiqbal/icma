@@ -1,0 +1,116 @@
+{
+  "batch": "batch-025",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 2818,
+      "segments": [[0, "chain"], [24, "link"], [28, "matn"], [32, "chain"], [51, "link"], [54, "matn"]],
+      "note": "Rule A (2026-11-09): Sālim's account of Ibn Abī Awfā's letter reaching ʿUmar b. ʿUbayd Allāh (8-23) is chain; أن رسول الله ﷺ قال (24-27) is link, and the matn starts at لا (28)."
+    },
+    {
+      "hadith_id": 671070,
+      "segments": [[0, "chain"], [21, "link"], [22, "matn"], [53, "chain"], [66, "link"], [67, "matn"]]
+    },
+    {
+      "hadith_id": 74226,
+      "segments": [[0, "chain"], [36, "link"], [41, "matn"], [52, "comment"]],
+      "note": "Words 36-37 أنها حدثته ('that she told him') come after the last narrator and before أن النبي ﷺ قال; labelled link together with it, like the narrator's own قال in قال: قال رسول الله ﷺ. They could also be read as chain (transmission words)."
+    },
+    {
+      "hadith_id": 116497,
+      "segments": [[0, "chain"], [33, "link"], [37, "matn"], [48, "chain"], [56, "link"], [58, "formula"]]
+    },
+    {
+      "hadith_id": 712873,
+      "segments": [[0, "chain"], [22, "link"], [25, "matn"]]
+    },
+    {
+      "hadith_id": 682772,
+      "segments": [[0, "chain"], [14, "link"], [15, "matn"]]
+    },
+    {
+      "hadith_id": 89617,
+      "segments": [[0, "chain"], [17, "formula"], [23, "chain"], [61, "link"], [63, "matn"], [135, "comment"], [136, "chain"]],
+      "note": "Words 18-22 وأما حديث بشر بن السري ('as for the hadith of Bishr b. al-Sari'): the collector's words saying the matn that follows is Bishr's version, after giving Abu Asim's chain with only a closing الحديث (17); labelled formula together with الحديث. No listed formula matches exactly; it works like وفي رواية فلان."
+    },
+    {
+      "hadith_id": 663963,
+      "segments": [[0, "chain"], [71, "link"], [84, "matn"], [89, "comment"], [99, "chain"], [107, "comment"], [108, "chain"], [124, "comment"], [129, "chain"], [136, "comment"]],
+      "note": "Words 89-97 قال أبو بكر: هذه سنة تفرد بها أهل المدينة: Abu Bakr is Ibn Abi Dawud, a narrator in this chain (words 35-42). Labelled comment because it is a critic's note on who transmitted the hadith (تفرد), not part of the hadith. عبد الحميد in 139-146 points back at the entry's own chain and stays comment. Rule C (2026-11-09): the topic phrase في الرجل يأتي امرأته وهي حائض (77-82) stands before the Prophet's first word, so the link runs from عن النبي ﷺ (71) through قال (83), and the matn starts at يتصدق (84)."
+    },
+    {
+      "hadith_id": 570354,
+      "segments": [[0, "chain"], [2, "formula"], [4, "chain"], [37, "matn"], [68, "comment"]],
+      "note": "Words 2-3 علي التمام: read as على التمام ('in full'), the collector's remark that this telling gives the hadith complete; the text's vowels make it a name, but no such narrator is in the dataset chain, which runs from al-Khatib straight to Mas'ud b. Muhammad. Labelled formula inside the chain."
+    },
+    {
+      "hadith_id": 193786,
+      "segments": [[0, "chain"], [24, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 130440,
+      "segments": [[0, "chain"], [55, "link"], [59, "matn"], [66, "comment"], [78, "chain"], [81, "comment"], [87, "chain"], [91, "comment"], [95, "matn"]],
+      "note": "Words 95-101 أنه كره بيع السمك في الماء are the words the collector gives for the cited mawquf chains (Hushaym and Sufyan from Yazid), so they are labelled matn. موقوفا على عبد الله (81-84, 91-94) stays comment: it is the collector's description of where those chains stop, and عبد الله points back at the entry's own Companion."
+    },
+    {
+      "hadith_id": 119943,
+      "segments": [[0, "chain"], [30, "link"], [35, "matn"]]
+    },
+    {
+      "hadith_id": 415728,
+      "segments": [[0, "chain"], [30, "matn"]],
+      "note": "Words 0-2 وبه إلى مسلم ('and by the same chain to Muslim'): Ibn Hazm's shorthand for his chain to Muslim, labelled chain rather than formula because it stands for narrators and says nothing about wording. Word 30 أنه opens Thabit's story and starts the matn (the bare أنه convention); the last narrator, Abd Allah b. Amr, is named inside that story."
+    },
+    {
+      "hadith_id": 519343,
+      "segments": [[0, "chain"], [31, "link"], [32, "matn"], [86, "chain"], [89, "matn"]],
+      "note": "Words 86-88 وقال ابن إسحاق: the collector quotes Ibn Ishaq without a chain and the dataset lists no chain for him; labelled chain, with his report (89-136) as matn, as for a suspended chain like al-Bukhari's وقال فلان. It could instead be read as the collector's comment. Words 107-119 وفي ذلك يقول فضالة ... في ذكر يوم الفتح, which introduce the verses, may be the collector's own words rather than Ibn Ishaq's; kept in the matn."
+    },
+    {
+      "hadith_id": 696733,
+      "segments": [[0, "chain"], [23, "link"], [26, "matn"]]
+    },
+    {
+      "hadith_id": 256723,
+      "segments": [[0, "chain"], [13, "link"], [14, "matn"]]
+    },
+    {
+      "hadith_id": 283930,
+      "segments": [[0, "chain"], [33, "link"], [36, "matn"]]
+    },
+    {
+      "hadith_id": 314849,
+      "segments": [[0, "chain"], [21, "link"], [22, "matn"]]
+    },
+    {
+      "hadith_id": 33483,
+      "segments": [[0, "chain"], [27, "link"], [31, "matn"]],
+      "note": "Rule A (2026-11-09): جاء سهل بن أبي حثمة إلى مجلسنا (19-26) is chain; فحدث أن النبي ﷺ قال (27-30) is link, and the matn starts at إذا (31)."
+    },
+    {
+      "hadith_id": 686083,
+      "segments": [[0, "chain"], [15, "link"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 347210,
+      "segments": [[0, "chain"], [12, "link"], [13, "matn"]]
+    },
+    {
+      "hadith_id": 307800,
+      "segments": [[0, "chain"], [112, "link"], [115, "matn"]]
+    },
+    {
+      "hadith_id": 420668,
+      "segments": [[0, "chain"], [29, "link"], [34, "matn"]]
+    },
+    {
+      "hadith_id": 178182,
+      "segments": [[0, "chain"], [25, "link"], [26, "matn"], [33, "chain"], [65, "link"], [67, "formula"]],
+      "note": "Words 26-27 رأيت النبي: رأيت is not among the listed links, so the matn starts at رأيت and only the lone قال (25) is link. If رأيت النبي ﷺ should count as a link like سمعت رسول الله ﷺ يقول, the matn would start at توضأ (28)."
+    },
+    {
+      "hadith_id": 411279,
+      "segments": [[0, "chain"], [25, "link"], [26, "matn"], [87, "chain"], [111, "link"], [114, "formula"]]
+    }
+  ]
+}

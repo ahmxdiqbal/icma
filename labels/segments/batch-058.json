@@ -1,0 +1,115 @@
+{
+  "batch": "batch-058",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 492490,
+      "segments": [[0, "chain"], [17, "link"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 684241,
+      "segments": [[0, "chain"], [18, "link"], [19, "matn"]],
+      "note": "قال رسول الله ﷺ للأنصار (19-22): the Prophet's قال has an addressee, so by the rule that a قال with an addressee stays, the verb, subject and addressee open the matn and only Anas's lone قال (18) is link. The alternative is link 18-21 with the matn starting at للأنصار."
+    },
+    {
+      "hadith_id": 299752,
+      "segments": [[0, "chain"], [26, "link"], [30, "matn"]],
+      "note": "Rule A (2026-11-09): ʿAṭāʾ's خطبنا ابن الزبير (22-25) is chain; فقال قال رسول الله (26-29) is link (rule C), and the matn starts at صلاة (30)."
+    },
+    {
+      "hadith_id": 703171,
+      "segments": [[0, "chain"], [34, "link"], [43, "matn"]]
+    },
+    {
+      "hadith_id": 535594,
+      "segments": [[0, "chain"], [45, "link"], [46, "matn"]]
+    },
+    {
+      "hadith_id": 387607,
+      "segments": [[0, "chain"], [18, "link"], [19, "matn"], [44, "chain"], [55, "formula"], [59, "link"], [61, "formula"], [64, "matn"]],
+      "note": "عن النبي ﷺ (59-60) sits inside the formula ثمذكر مثل هذا الحديث ... إلا أنه قال. It is labelled link because it ties Sa'id b. Abi l-Hasan to the Prophet; the whole run 55-63 could also be read as one formula."
+    },
+    {
+      "hadith_id": 495785,
+      "segments": [[0, "chain"], [45, "link"], [46, "matn"]]
+    },
+    {
+      "hadith_id": 16736,
+      "segments": [[0, "chain"], [21, "link"], [25, "formula"], [29, "link"], [35, "matn"]],
+      "note": "After Musaddad's link (21-24), وقال موسى في حديثه (25-28) is formula, and Musa's own wording of the link, فيما يحسب عمرو إن النبي ﷺ قال (29-34), is link: فيما يحسب عمرو gives Amr's doubt that Abu Sa'id raised it to the Prophet. Those three words could also be read as chain, a note on the transmission that ends where the link begins."
+    },
+    {
+      "hadith_id": 9272,
+      "segments": [[0, "chain"], [26, "link"], [29, "matn"]]
+    },
+    {
+      "hadith_id": 18239,
+      "segments": [[0, "chain"], [30, "link"], [31, "matn"], [43, "comment"], [46, "chain"], [53, "formula"], [55, "comment"], [74, "chain"], [101, "formula"]],
+      "note": "قال مسدد، ابن عميرة: وقال وهب، الأسدي (23-29) gives how each teacher named al-Harith; labelled chain as a note on the last narrator that ends where the link begins. فقال: قيس بن الحارث مكان الحارث بن قيس (55-62) and قال أحمد بن إبراهيم ... يعني قيس بن الحارث (63-73) are notes on the narrator's name inside Abu Dawud's comment, so comment; the names there point back at the entry's own chains."
+    },
+    {
+      "hadith_id": 13974,
+      "segments": [[0, "chain"], [24, "link"], [27, "matn"], [40, "comment"]]
+    },
+    {
+      "hadith_id": 709068,
+      "segments": [[0, "chain"], [40, "link"], [43, "matn"]]
+    },
+    {
+      "hadith_id": 151336,
+      "segments": [[0, "chain"], [16, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 300209,
+      "segments": [[0, "chain"], [26, "link"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 313164,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 181156,
+      "segments": [[0, "chain"], [28, "link"], [29, "matn"], [135, "comment"], [136, "chain"], [141, "formula"]],
+      "note": "بطوله (141) after رواه أبو يعلى عن أبي بكر is labelled formula: it says Abu Ya'la gives the same text in full. الآية (134) after the quoted verse stays matn, since it shortens the verse, not the hadith."
+    },
+    {
+      "hadith_id": 68642,
+      "segments": [[0, "chain"], [21, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 660705,
+      "segments": [[0, "chain"], [63, "link"], [66, "matn"]]
+    },
+    {
+      "hadith_id": 75937,
+      "segments": [[0, "chain"], [11, "link"], [15, "matn"]]
+    },
+    {
+      "hadith_id": 83473,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 661773,
+      "segments": [[0, "chain"], [28, "comment"], [34, "chain"], [75, "link"], [76, "matn"], [263, "comment"]],
+      "note": "بضم الجيم، وإسكان الواو، بعدها زاي (28-33) is al-Subki's note on how to read the name الجوزي, inside the chain; labelled comment as the author's own note, though it could be kept in the chain as part of naming the narrator."
+    },
+    {
+      "hadith_id": 489599,
+      "segments": [[0, "chain"], [14, "matn"]],
+      "note": "The verse quoted right after عن ابن جريج (14-27, with the editor's سورة آل عمران آية 172) is labelled matn as the head of Ibn Jurayj's comment on it, though it could be the collector's heading. أخبرت (28) is Ibn Jurayj's own 'I was told' (the dataset marks irsal after him) and stays in the matn."
+    },
+    {
+      "hadith_id": 487700,
+      "segments": [[0, "chain"], [6, "link"], [10, "matn"]]
+    },
+    {
+      "hadith_id": 498203,
+      "segments": [[0, "link"], [1, "matn"]],
+      "note": "The text holds no chain; the two dataset chains are not in its words. The opening قال (0) is the narrator's lone قال and is labelled link; the matn starts at قلت."
+    },
+    {
+      "hadith_id": 655197,
+      "segments": [[0, "chain"], [16, "link"], [17, "matn"]]
+    }
+  ]
+}

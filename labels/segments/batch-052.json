@@ -1,0 +1,115 @@
+{
+  "batch": "batch-052",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 396269,
+      "segments": [[0, "chain"], [39, "link"], [41, "matn"], [64, "comment"], [68, "chain"]]
+    },
+    {
+      "hadith_id": 17222,
+      "segments": [[0, "chain"], [6, "matn"], [42, "chain"], [61, "link"], [62, "matn"], [74, "comment"], [80, "chain"], [89, "link"], [91, "formula"], [93, "matn"]],
+      "note": "Words 6-8 (ان ابن عمر): Ibn Umar, the last narrator, is the subject of Nafi's story (he called the adhan on a cold night), so the matn starts at the bare ان that opens the story, not after his name. The stray يعني (9) stays in the matn. In Abu Dawud's comment, عن النبي (89-90) is link and قال فيه (91-92) is formula for the words في السفر given for Yahya b. Said's chain."
+    },
+    {
+      "hadith_id": 308666,
+      "segments": [[0, "chain"], [34, "link"], [38, "matn"], [50, "comment"], [51, "chain"], [52, "comment"], [56, "chain"], [64, "formula"], [67, "comment"]],
+      "note": "وبه (0) stands for the chain given in the entries before this one. It is labelled chain because it replaces a chain and says nothing about wording; the formula list has به, but there it follows a chain that has its own names. In the closing comment, الترمذي and عن قتيبة بن سعيد عن رشدين بن سعد are chain, في الفتن من جامعه is comment, نحو ما رويناه is formula, and فوقع لنا بدلا له is comment."
+    },
+    {
+      "hadith_id": 493585,
+      "segments": [[0, "chain"], [20, "link"], [21, "matn"], [34, "chain"], [49, "formula"]]
+    },
+    {
+      "hadith_id": 319461,
+      "segments": [[0, "chain"], [90, "link"], [91, "matn"]]
+    },
+    {
+      "hadith_id": 550757,
+      "segments": [[0, "chain"], [15, "link"], [16, "matn"]],
+      "note": "From قال ابن اسحاق (140) to the end is Ibn Ishaq's own account (the date of Khaybar, the women's share, the story of al-Hajjaj b. Ilat), given with no chain of its own. It is kept in the matn as words the chain passes on from Ibn Ishaq, who is a narrator in this chain, although it is not part of what Said b. al-Musayyab tells."
+    },
+    {
+      "hadith_id": 387684,
+      "segments": [[0, "chain"], [30, "link"], [33, "matn"]]
+    },
+    {
+      "hadith_id": 312042,
+      "segments": [[0, "chain"], [32, "link"], [36, "matn"], [61, "chain"], [72, "formula"]]
+    },
+    {
+      "hadith_id": 24804,
+      "segments": [[0, "chain"], [34, "matn"], [63, "comment"]]
+    },
+    {
+      "hadith_id": 493960,
+      "segments": [[0, "chain"], [32, "link"], [33, "matn"], [66, "chain"], [81, "link"], [82, "matn"], [88, "formula"], [91, "chain"], [121, "link"], [122, "matn"], [128, "formula"]]
+    },
+    {
+      "hadith_id": 175008,
+      "segments": [[0, "chain"], [21, "matn"]],
+      "note": "Words 21-26 (يخطب علي هذا المنبر وهو يقول) describe Ibn al-Zubayr speaking from the pulpit. They are labelled matn as part of Abu al-Zubayr's account of the scene. They could instead be read as link, with the matn starting at كان (27)."
+    },
+    {
+      "hadith_id": 264877,
+      "segments": [[0, "chain"], [9, "link"], [10, "matn"]]
+    },
+    {
+      "hadith_id": 132588,
+      "segments": [[0, "chain"], [29, "link"], [35, "chain"], [45, "formula"], [49, "link"], [57, "matn"]],
+      "note": "Sufyan gives two chains before one matn: Amr b. Dinar from the Prophet with no Companion, and Ibn Ajlan from Amr b. Shuayb from his father from his grandfather. عن النبي صلي الله عليه وسلم (29-34) ends the first chain and is labelled link, although the second chain follows before the matn. يزيد احدهما علي صاحبه (45-48) is formula: it says one version adds to the other. The dataset's chains join Amr b. Dinar to Amr b. Shuayb, which the text does not support."
+    },
+    {
+      "hadith_id": 184759,
+      "segments": [[0, "chain"], [18, "link"], [22, "matn"], [33, "comment"], [35, "chain"], [46, "formula"], [47, "comment"], [49, "chain"], [58, "formula"], [59, "comment"], [61, "chain"], [62, "comment"], [64, "chain"], [69, "formula"], [70, "comment"]],
+      "note": "رواه (0) opens the entry and introduces the main chain (al-Busiri citing Ahmad b. Mani), so it is labelled chain, unlike رواه inside the comment. In the comment, each وكذا رواه is comment and each فذكره and the final به is formula. In رواه البيهقي في سننه من طريق يزيد بن هارون, the word البيهقي is chain, في سننه is comment, and من طريق يزيد بن هارون is chain, with من طريق treated as the joining word between two names."
+    },
+    {
+      "hadith_id": 674100,
+      "segments": [[0, "chain"], [26, "link"], [29, "matn"]]
+    },
+    {
+      "hadith_id": 667453,
+      "segments": [[0, "matn"]],
+      "note": "This entry has no chain. It continues Uthman's appeal from the entry before (Abu Salama's story of Uthman under siege), so every word is matn, including the opening قال, which is the same story verb as the قال at 21, 25 and 41."
+    },
+    {
+      "hadith_id": 359892,
+      "segments": [[0, "chain"], [33, "link"], [37, "matn"]]
+    },
+    {
+      "hadith_id": 358863,
+      "segments": [[0, "chain"], [113, "link"], [117, "matn"]]
+    },
+    {
+      "hadith_id": 686923,
+      "segments": [[0, "chain"], [22, "link"], [26, "matn"]]
+    },
+    {
+      "hadith_id": 399920,
+      "segments": [[0, "chain"], [2, "link"], [5, "matn"]],
+      "note": "وبهذا الاسناد (0-1) opens the entry and stands for the chain of the entry before it (al-Baghawi's chain to Abu Said al-Khudri). It is labelled chain, not formula, because it replaces a chain and says nothing about wording."
+    },
+    {
+      "hadith_id": 563642,
+      "segments": [[0, "chain"], [39, "link"], [42, "matn"], [49, "comment"], [50, "chain"], [70, "comment"]]
+    },
+    {
+      "hadith_id": 662911,
+      "segments": [[0, "chain"], [70, "link"], [78, "matn"], [99, "comment"], [100, "chain"], [103, "comment"]]
+    },
+    {
+      "hadith_id": 518491,
+      "segments": [[0, "link"], [1, "matn"]],
+      "note": "This entry has no chain; it follows the entry before (... عن ثابت عن انس قال ...). The opening وقال introduces Anas's own words, so it is labelled link, like a lone قال after a chain."
+    },
+    {
+      "hadith_id": 493962,
+      "segments": [[0, "chain"], [28, "link"], [32, "matn"], [40, "chain"], [62, "link"], [65, "formula"], [66, "chain"], [89, "link"], [92, "formula"], [93, "chain"], [121, "link"], [125, "formula"], [126, "chain"], [146, "link"], [149, "formula"], [150, "chain"], [168, "link"], [171, "formula"], [172, "comment"]]
+    },
+    {
+      "hadith_id": 334438,
+      "segments": [[0, "chain"], [36, "link"], [40, "matn"], [61, "comment"]]
+    }
+  ]
+}

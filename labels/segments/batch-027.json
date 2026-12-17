@@ -1,0 +1,115 @@
+{
+  "batch": "batch-027",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 12712,
+      "segments": [[0, "chain"], [26, "link"], [29, "matn"], [34, "comment"]],
+      "note": "Words 54-112 are al-Tirmidhi's account of who held this view: Companions named without chains (عمر بن الخطاب، علي بن أبي طالب، ابن عباس), then the sayings of Ibn Umar and Ibn al-Mubarak. All kept comment, including the repeated ما بين المشرق والمغرب قبلة, because they report opinions, not other chains of this hadith."
+    },
+    {
+      "hadith_id": 300640,
+      "segments": [[0, "chain"], [43, "link"], [44, "matn"]]
+    },
+    {
+      "hadith_id": 308828,
+      "segments": [[0, "chain"], [110, "link"], [111, "matn"]]
+    },
+    {
+      "hadith_id": 121661,
+      "segments": [[0, "chain"], [30, "link"], [31, "matn"]]
+    },
+    {
+      "hadith_id": 414082,
+      "segments": [[0, "chain"], [52, "matn"]],
+      "note": "The chain ends with A'isha's blessings وصلى الله على بعلها ونبيها (51). Her opening offer ألا أحدثك حديثا سمعته عن رسول الله ﷺ؟ قلت: بلى، قالت: (52-61) is labelled matn as the frame of her story, since it is not one of the link forms; it could be read as link."
+    },
+    {
+      "hadith_id": 208750,
+      "segments": [[0, "chain"], [29, "link"], [32, "matn"], [48, "formula"], [50, "matn"], [56, "comment"]]
+    },
+    {
+      "hadith_id": 417893,
+      "segments": [[0, "chain"], [30, "link"], [31, "matn"]]
+    },
+    {
+      "hadith_id": 658162,
+      "segments": [[0, "chain"], [41, "link"], [42, "matn"], [63, "comment"]]
+    },
+    {
+      "hadith_id": 374795,
+      "segments": [[0, "chain"], [34, "link"], [35, "matn"]]
+    },
+    {
+      "hadith_id": 192657,
+      "segments": [[0, "chain"], [36, "link"], [39, "matn"]]
+    },
+    {
+      "hadith_id": 314281,
+      "segments": [[0, "chain"], [21, "link"], [32, "matn"]],
+      "note": "The dataset lists يزيد بن أسد as the last narrator, but the text makes him the addressee: أن النبي ﷺ قال لجده يزيد بن أسد. Ruling 2 (2026-11-08): قال لجده يزيد بن أسد (27-31), the person spoken to, is link with أن النبي صلى الله عليه وسلم (21-26), and the matn starts at أحب (32)."
+    },
+    {
+      "hadith_id": 187035,
+      "segments": [[0, "chain"], [26, "link"], [27, "matn"], [48, "comment"], [49, "chain"], [50, "comment"], [52, "chain"], [61, "formula"]],
+      "note": "Word 0 رواه opens the entry's own chain and is labelled chain. Word 48 رواه comes after the matn and is labelled comment, with the cited chain البزار ... ثنا إبراهيم بن زياد، ثنا عبد الله بن نمير labelled chain and في مسنده (50-51) comment, as for a chain cited in a comment. The formula فذكر مثل حديث ابن أبي شيبة (61-66) points at Ibn Abi Shayba's version, which is not in this entry."
+    },
+    {
+      "hadith_id": 76233,
+      "segments": [[0, "chain"], [41, "link"], [42, "matn"], [102, "comment"]]
+    },
+    {
+      "hadith_id": 121382,
+      "segments": [[0, "chain"], [31, "link"], [35, "matn"], [53, "comment"], [54, "chain"], [55, "comment"], [57, "chain"], [64, "comment"], [65, "chain"], [70, "comment"], [71, "chain"], [75, "comment"], [76, "chain"]],
+      "note": "After the matn, the citing verbs رواه، ورواه، وروته and في الصحيح (55-56) are comment; the cited chains البخاري ... عن يحيى بن سليمان عن ابن وهب and مسلم عن هارون بن سعيد are chain. The Companions عائشة وأسماء بنت الصديق (71-74) and رافع بن خديج كلهم عن النبي ﷺ (76-81) are also labelled chain, as chains cited at the Companion level; they could instead be read as a bare source note (comment). قال نافع وكان عبد الله بن عمر يقول اللهم أذهب عنا الرجز (41-52) gives Ibn ʿUmar's own words as Nāfiʿ reports them; Ibn ʿUmar is the Companion, and a Companion's own words stay matn (ruling 3 as limited by Ahmed, 2026-11-08)."
+    },
+    {
+      "hadith_id": 706975,
+      "segments": [[0, "chain"], [73, "link"], [77, "matn"]],
+      "note": "Two notes inside the chain on how al-Tanukhi's chain differs, وفي حديث التنوخي أنا (28-31) and وقال التنوخي عن ابن أخي الحارث عن الحارث (63-70), are kept chain: they concern the chain, not the matn's wording, so formula would wrongly suggest a partial wording. Word 62 (1200) is an editor's mark inside the chain."
+    },
+    {
+      "hadith_id": 711463,
+      "segments": [[0, "chain"], [20, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 115971,
+      "segments": [[0, "chain"], [29, "link"], [32, "matn"], [64, "chain"], [98, "link"], [101, "matn"], [105, "formula"], [108, "matn"]],
+      "note": "وكان من خيار الناس (86-89) is a note on يحيى بن عباد in the middle of the second chain; labelled chain by analogy with the rule for a note on the last narrator."
+    },
+    {
+      "hadith_id": 663227,
+      "segments": [[0, "chain"], [76, "link"], [84, "matn"], [98, "comment"], [99, "chain"], [119, "formula"], [121, "chain"], [131, "formula"], [132, "comment"]]
+    },
+    {
+      "hadith_id": 351785,
+      "segments": [[0, "chain"], [26, "link"], [29, "matn"]]
+    },
+    {
+      "hadith_id": 267183,
+      "segments": [[0, "chain"], [15, "link"], [21, "matn"]],
+      "note": "والعاقب ليس بعده أحد (43-46) glosses العاقب. It reads as part of the Prophet's list, like the explanations of الماحي and الحاشر before it, so it stays matn; if it is a narrator's gloss it is matn too."
+    },
+    {
+      "hadith_id": 265982,
+      "segments": [[0, "chain"], [2, "matn"]]
+    },
+    {
+      "hadith_id": 338706,
+      "segments": [[0, "comment"], [1, "chain"], [40, "link"], [48, "matn"]],
+      "note": "Word 0 ما ends al-Khatib's own sentence introducing the example (ما أخبرنا: what X told us), so it is labelled comment. It could also be read as part of the chain's opening."
+    },
+    {
+      "hadith_id": 173527,
+      "segments": [[0, "chain"], [22, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 311691,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 364403,
+      "segments": [[0, "chain"], [49, "link"], [53, "matn"]]
+    }
+  ]
+}

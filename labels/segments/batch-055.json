@@ -1,0 +1,119 @@
+{
+  "batch": "batch-055",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 656037,
+      "segments": [[0, "chain"], [78, "link"], [82, "matn"], [85, "formula"]]
+    },
+    {
+      "hadith_id": 140552,
+      "segments": [[0, "chain"], [52, "link"], [56, "matn"]],
+      "note": "رضي الله عنهم (90-92) closes the matn. It is a blessing on the Companions just named, probably added by a narrator or copyist, but nothing marks it as a comment, so it stays matn."
+    },
+    {
+      "hadith_id": 311005,
+      "segments": [[0, "chain"], [9, "link"], [11, "matn"]]
+    },
+    {
+      "hadith_id": 425846,
+      "segments": [[0, "matn"]],
+      "note": "The text has no chain. It is a fragment that starts mid-story (فقال رجل), so every word is matn. The dataset's chain (Ibn ʿAbd al-Barr back to Ibn Masʿūd) does not appear in the text."
+    },
+    {
+      "hadith_id": 523276,
+      "segments": [[0, "chain"], [21, "link"], [23, "matn"]],
+      "note": "قال: سئل سعيد بن أبي عروبة عن الحرير، فأخبرنا (6-14) tells the occasion on which ʿAbd al-Wahhāb heard the hadith from Saʿīd, who is not the last narrator, so it is labelled chain, not matn."
+    },
+    {
+      "hadith_id": 142890,
+      "segments": [[0, "chain"], [21, "matn"]],
+      "note": "وبهذا الإسناد (0-1) stands for the chain given with the previous entry, so it is labelled chain, not formula. The matn starts at أن (21) with no link: the Prophet is one of four subjects of كانوا يبدءون (أن النبي ﷺ وأبا بكر وعمر وعثمان كانوا ...), and cutting أن النبي ﷺ off as a link would start the matn at وأبا بكر."
+    },
+    {
+      "hadith_id": 312919,
+      "segments": [[0, "chain"], [29, "formula"], [32, "chain"], [48, "link"], [51, "matn"], [71, "formula"], [73, "matn"]],
+      "note": "وللمروزي لفظ الحديث (29-31) is a formula between two parts of the chain; عن بشر (32) resumes the chain. وقال حامد (71-72) is a formula giving Ḥāmid's word حزن (73) in place of حرق (70); the shared matn resumes at 74 with no boundary, because both are matn."
+    },
+    {
+      "hadith_id": 559449,
+      "segments": [[0, "chain"], [33, "link"], [34, "matn"], [61, "comment"], [62, "chain"], [75, "comment"], [78, "chain"], [86, "formula"], [87, "comment"], [88, "chain"], [97, "comment"]],
+      "note": "In the collector's comment, the narrators listed after رواه (يزيد بن زريع ... ثابت بن يزيد, 62-74) are other transmitters of this hadith that the entry does not give, so they are chain, as are the chains of Ibn Jurayj (78-85) and Sulaymān al-Taymī (88-96). نحوه (86) is formula. وقيل: إن الرجل هو ابن عون (97-102) stays comment, since Ibn ʿAwn points back at the entry's own chain."
+    },
+    {
+      "hadith_id": 360629,
+      "segments": [[0, "chain"], [62, "link"], [63, "matn"]]
+    },
+    {
+      "hadith_id": 492073,
+      "segments": [[0, "chain"], [14, "link"], [15, "matn"]],
+      "note": "قال: قال ابن عباس (70-73) inside the matn gives the next gloss to Ibn ʿAbbās. It adds no chain, so it stays matn, with the يعني glosses."
+    },
+    {
+      "hadith_id": 630705,
+      "segments": [[0, "chain"], [71, "link"], [72, "matn"]]
+    },
+    {
+      "hadith_id": 365170,
+      "segments": [[0, "chain"], [47, "link"], [51, "matn"], [79, "comment"], [80, "chain"], [81, "comment"], [83, "chain"]],
+      "note": "In رواه البخاري في الصحيح عن محمد بن سنان عن فليح (79-88), البخاري and عن محمد بن سنان عن فليح are a chain the entry does not otherwise give, so chain; رواه and في الصحيح are comment."
+    },
+    {
+      "hadith_id": 196142,
+      "segments": [[0, "chain"], [24, "link"], [29, "matn"], [34, "comment"], [35, "chain"], [41, "link"], [43, "matn"], [51, "comment"]],
+      "note": "وذكر عن عائشة ... أقوال الجاهلية (34-50) is the collector's citation of ʿĀʾisha's objection, with no full chain: وذكر is comment, عن عائشة رضي الله تعالى عنها chain, أنها قالت link, and her words matn. It could instead be read as comment throughout. Words 51-121 are a section heading of the Musnad al-Muwaṭṭaʾ (الزهري عن عبيد الله بن عبد الله ... اثني عشر حديثا, then عبيد الله بن عبد الله عن ابن عباس تسعة أحاديث) with death dates and kunyas of narrators; all comment, because the heading names the chains of the next hadiths, not of this one."
+    },
+    {
+      "hadith_id": 702780,
+      "segments": [[0, "chain"], [38, "link"], [46, "matn"]]
+    },
+    {
+      "hadith_id": 517795,
+      "segments": [[0, "chain"], [32, "link"], [34, "matn"]]
+    },
+    {
+      "hadith_id": 671865,
+      "segments": [[0, "chain"], [12, "link"], [16, "matn"]]
+    },
+    {
+      "hadith_id": 87109,
+      "segments": [[0, "chain"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 28764,
+      "segments": [[0, "chain"], [29, "link"], [30, "matn"]]
+    },
+    {
+      "hadith_id": 278038,
+      "segments": [[0, "chain"], [20, "link"], [24, "matn"], [27, "comment"], [40, "chain"]],
+      "note": "In the comment لم يرو هذا الحديث عن مسعر إلا ..., وعمران بن عيينة (40-42) names a transmitter from Misʿar that the entry does not otherwise give, so it is chain; مسعر and عبد الله بن محمد بن المغيرة point back at the entry's own chain and stay comment."
+    },
+    {
+      "hadith_id": 700754,
+      "segments": [[0, "chain"], [46, "link"], [51, "matn"], [60, "comment"]],
+      "note": "ح (1, 6, 10, 15) abbreviates حدثنا here, not a switch between chains. قال: سالم روى، عن أبي الهيثم، عن أبي سعيد (37-45) gives the second chain, through Abū l-Haytham, probably a garbled قال سالم: أو عن أبي الهيثم (Sālim's doubt about the chain), so it is chain. The hadith's words quoted inside al-Kalābādhī's commentary (from 60) stay comment."
+    },
+    {
+      "hadith_id": 711826,
+      "segments": [[0, "chain"], [19, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 333839,
+      "segments": [[0, "chain"], [31, "link"], [36, "matn"], [56, "chain"], [86, "link"], [88, "formula"]],
+      "note": "عن النبي ﷺ (86-87) is labelled link although مثله, not a matn, follows it."
+    },
+    {
+      "hadith_id": 115390,
+      "segments": [[0, "chain"], [34, "link"], [37, "matn"]]
+    },
+    {
+      "hadith_id": 561660,
+      "segments": [[0, "chain"], [42, "link"], [46, "matn"]]
+    },
+    {
+      "hadith_id": 696877,
+      "segments": [[0, "chain"], [19, "link"], [20, "matn"]],
+      "note": "يخطب بمصر (17-18) describes the last narrator ʿAmr as his student heard him, before the link يقول (19), so it is labelled chain."
+    }
+  ]
+}

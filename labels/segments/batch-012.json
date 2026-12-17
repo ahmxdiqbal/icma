@@ -1,0 +1,116 @@
+{
+  "batch": "batch-012",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 679837,
+      "segments": [[0, "chain"], [25, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 572199,
+      "segments": [[0, "chain"], [75, "link"], [78, "matn"], [108, "formula"]]
+    },
+    {
+      "hadith_id": 505914,
+      "segments": [[0, "chain"], [109, "link"], [114, "matn"]],
+      "note": "Rules A and C (2026-11-09): al-Awzāʿī's story of meeting al-Bāqir in Medina, up to al-Bāqir's answer نعم أخبرني أبي عن جدي (31-108), is chain: it only tells how the hadith reached al-Awzāʿī. أنه سمع رسول الله يقول (109-113) is link and the matn starts at للناس (114)."
+    },
+    {
+      "hadith_id": 703672,
+      "segments": [[0, "chain"], [30, "link"], [37, "matn"]],
+      "note": "Rule C (2026-11-09): كان رسول الله ﷺ يقول is treated like سمعت رسول الله ﷺ يقول, so the link runs from 30 through 36, with any setting before the Prophet's first word, and the matn starts at 37."
+    },
+    {
+      "hadith_id": 76357,
+      "segments": [[0, "chain"], [42, "link"], [51, "matn"], [75, "comment"]]
+    },
+    {
+      "hadith_id": 197582,
+      "segments": [[0, "chain"], [32, "link"], [37, "matn"]]
+    },
+    {
+      "hadith_id": 656524,
+      "segments": [[0, "chain"], [121, "link"], [122, "matn"]],
+      "note": "Words 115-120 (وهو قائم عند منبر رسول الله), the scene in which Sulaym heard Abu Hurayra, are labelled chain as a note on the last narrator, and يقول (121) is the link because Abu Hurayra's words open with a story about the Prophet. They could instead start the matn, since في مثل هذا اليوم refers back to that scene."
+    },
+    {
+      "hadith_id": 95464,
+      "segments": [[0, "chain"], [39, "link"], [40, "matn"]],
+      "note": "Words 184-188 (قال الوليد: وذكر أبو الطفيل) introduce a second report through the same chain (al-Walid from Abu al-Tufayl). They stay matn as a narrator's addition the chain passes on, since they add no new chain. Read as a narrator adding a chain inside the matn, they would be chain."
+    },
+    {
+      "hadith_id": 346967,
+      "segments": [[0, "chain"], [164, "link"], [165, "matn"]]
+    },
+    {
+      "hadith_id": 378869,
+      "segments": [[0, "chain"], [71, "link"], [72, "matn"], [95, "formula"]],
+      "note": "Words 95-97 (في حديث ذكره) mark the matn as an excerpt of a longer hadith; labelled formula as a closing formula like وذكر الحديث."
+    },
+    {
+      "hadith_id": 397668,
+      "segments": [[0, "chain"], [55, "link"], [56, "matn"]]
+    },
+    {
+      "hadith_id": 344284,
+      "segments": [[0, "chain"], [34, "link"], [38, "matn"]]
+    },
+    {
+      "hadith_id": 392892,
+      "segments": [[0, "chain"], [17, "link"], [18, "matn"], [56, "chain"], [70, "link"], [72, "formula"], [73, "chain"], [94, "link"], [95, "matn"], [102, "formula"], [108, "matn"], [112, "formula"]],
+      "note": "عن النبي (70-71) before مثله is labelled link although no matn follows it. ولم يشكك (112-113) is labelled formula: it says this chain gives ينافح without the first chain's doubt (يفاخر أو ينافح); it could be read as comment."
+    },
+    {
+      "hadith_id": 104179,
+      "segments": [[0, "chain"], [16, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 379788,
+      "segments": [[0, "chain"], [31, "link"], [34, "matn"]]
+    },
+    {
+      "hadith_id": 27693,
+      "segments": [[0, "chain"], [23, "link"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 295439,
+      "segments": [[0, "chain"], [27, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 322904,
+      "segments": [[0, "chain"], [46, "link"], [47, "matn"]],
+      "note": "The Prophet's قال has an addressee (لعلي رضي الله عنه), so, as with قال لمعاوية, قال رسول الله لعلي (47-53) starts the matn and only قالت (46) is the link. The alternative is link 46-49 with the matn starting at لعلي."
+    },
+    {
+      "hadith_id": 97326,
+      "segments": [[0, "chain"], [28, "link"], [29, "matn"], [49, "comment"]],
+      "note": "Ruling 3 (2026-11-08): قال محمد بن إسحاق: القلة من الجرار التي يستقى فيها (49-58), a gloss by Muhammad b. Ishaq, a narrator in this chain, is comment."
+    },
+    {
+      "hadith_id": 364356,
+      "segments": [[0, "chain"], [32, "link"], [37, "matn"]]
+    },
+    {
+      "hadith_id": 184120,
+      "segments": [[0, "chain"], [19, "link"], [20, "matn"], [77, "comment"], [78, "chain"], [87, "formula"], [88, "comment"], [95, "formula"], [98, "matn"], [123, "comment"]],
+      "note": "Al-Bazzar's version has no chain in the dataset. ورواه البزار وبين الرجل المبهم أبو بكر (88-94) is comment, وقال في آخره (95-97) formula, and the ending quoted for his version (98-122, فقال النبي ... حتى تطلع الشمس) matn. Earlier, Abu Ya'la's cited chain (78-86, أبو يعلى الموصلي ثنا أبو بكر بن أبي شيبة) is chain because it is a dataset chain, with رواه (77) comment and فذكره (87) formula."
+    },
+    {
+      "hadith_id": 7633,
+      "segments": [[0, "chain"], [36, "link"], [40, "matn"], [47, "chain"], [62, "formula"], [66, "matn"]]
+    },
+    {
+      "hadith_id": 167356,
+      "segments": [[0, "chain"], [33, "matn"], [83, "comment"]]
+    },
+    {
+      "hadith_id": 360758,
+      "segments": [[0, "chain"], [32, "link"], [40, "matn"], [71, "formula"]],
+      "note": "Words 71-77 (في حديث طويل تقدم في أبواب الإيمان) are labelled formula as one closing remark marking the matn as an excerpt of a longer hadith; تقدم في أبواب الإيمان is also a cross-reference within the book and could be comment."
+    },
+    {
+      "hadith_id": 567663,
+      "segments": [[0, "chain"], [65, "link"], [66, "matn"], [96, "formula"]]
+    }
+  ]
+}

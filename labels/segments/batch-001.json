@@ -1,0 +1,118 @@
+{
+  "batch": "batch-001",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-10-20",
+  "entries": [
+    {
+      "hadith_id": 403988,
+      "segments": [[0, "chain"], [56, "link"], [59, "matn"], [65, "comment"]],
+      "note": "والرمة العظام (65-66) labelled comment: a gloss on رمة with no قال before it, read as al-Tahawi's own explanation tying the hadith to his chapter on cleaning with bones (the entries around it all say عظم). No other version in the dataset has this gloss; where a narrator glosses the word, the text says so (al-Darimi #674: قال زكريا يعني العظام البالية). If it is a narrator's gloss it would be matn."
+    },
+    {
+      "hadith_id": 307865,
+      "segments": [[0, "chain"], [110, "link"], [114, "matn"]]
+    },
+    {
+      "hadith_id": 367826,
+      "segments": [[0, "chain"], [34, "link"], [35, "matn"], [96, "comment"]],
+      "note": "قال ومنها الذكر بعد الغداة ... غروب الشمس (96-109) labelled comment: it is the author's heading for the next kind of dhikr (al-Bayhaqi quoting al-Halimi), not part of the hadith. Shu'ab #533 has the same pattern, وقال ومنها الذكر عند الشديدة, right after al-Bayhaqi's تفرد به comment, and Shu'ab #536-538 are hadiths on dhikr after the dawn and afternoon prayers. قال أبو بكر رضي الله عنه ذهب الذاكرون ... (85-95) stays matn as a speaker in the story."
+    },
+    {
+      "hadith_id": 267501,
+      "segments": [[0, "chain"], [17, "link"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 652400,
+      "segments": [[0, "chain"], [29, "link"], [32, "matn"]]
+    },
+    {
+      "hadith_id": 311797,
+      "segments": [[0, "chain"], [21, "link"], [22, "matn"]]
+    },
+    {
+      "hadith_id": 247406,
+      "segments": [[0, "chain"], [18, "link"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 91181,
+      "segments": [[0, "chain"], [33, "link"], [36, "matn"], [41, "formula"], [42, "comment"], [43, "chain"]],
+      "note": "In رواه مسلم عن محمد بن عبد الله بن نمير (42-50), رواه is comment and مسلم عن محمد بن عبد الله بن نمير is chain, following the rule for a chain cited inside a comment: Muslim heads the cited chain, as وكيع does in the docs example. If رواه مسلم should stay comment as a unit, the chain starts at عن (44)."
+    },
+    {
+      "hadith_id": 309835,
+      "segments": [[0, "chain"], [71, "link"], [75, "matn"]]
+    },
+    {
+      "hadith_id": 342725,
+      "segments": [[0, "chain"], [67, "link"], [68, "matn"]]
+    },
+    {
+      "hadith_id": 336891,
+      "segments": [[0, "chain"], [55, "link"], [59, "matn"]]
+    },
+    {
+      "hadith_id": 379810,
+      "segments": [[0, "chain"], [18, "link"], [22, "matn"], [31, "comment"]],
+      "note": "قال وسألت أحمد عن حديث (0-4) labelled chain: these words join Hamdan to Ahmad and Ahmad to Jarir, as the dataset chain does, although the entry is a question put to Ahmad. The closing قال ليس يرويه غير قابوس ... غير جرير (31-41) is Ahmad's verdict that only Qabus, and from him only Jarir, narrates it; labelled comment even though Ahmad is in the dataset chain, and its names are left as comment because it judges the chain rather than citing one."
+    },
+    {
+      "hadith_id": 17913,
+      "segments": [[0, "chain"], [12, "link"], [13, "matn"]],
+      "note": "أن (12) is labelled link and the matn starts at ابن عمر (13), where Nāfiʿ's report of what Ibn ʿUmar did begins; a report of what the Companion did is matn (2026-11-09). أن itself is not in the docs' list of link words, and the open convention on a bare أن would put it in the matn."
+    },
+    {
+      "hadith_id": 366495,
+      "segments": [[0, "chain"], [27, "link"], [31, "matn"], [54, "comment"], [55, "chain"], [70, "comment"]]
+    },
+    {
+      "hadith_id": 50428,
+      "segments": [[0, "chain"], [14, "link"], [15, "matn"]]
+    },
+    {
+      "hadith_id": 133756,
+      "segments": [[0, "chain"], [49, "link"], [51, "matn"], [175, "comment"], [176, "chain"], [178, "comment"], [180, "chain"], [184, "comment"], [185, "chain"], [194, "comment"]],
+      "note": "After the matn, رواه (175), في الصحيح (178-179) and ورواه (184) are comment, and the cited chains البخاري ومسلم ... عن قتيبة عن الليث and مسلم عن أبي الطاهر عن ابن وهب عن يونس are chain, following the rule for chains cited inside a comment (see the note on 91181 for the collector's name). Al-Shafi'i's remark (194-215), including the hadith he quotes, المسلمون على شروطهم ..., is comment."
+    },
+    {
+      "hadith_id": 281528,
+      "segments": [[0, "chain"], [39, "link"], [40, "matn"]],
+      "note": "Rule A (2026-11-09): the scene at Ibn ʿUmar's and the man's question on mosquito blood (29-38) are chain; فقال (39) is link and the matn starts at ممن (40), Ibn ʿUmar's first words."
+    },
+    {
+      "hadith_id": 715156,
+      "segments": [[0, "chain"], [41, "link"], [42, "matn"]]
+    },
+    {
+      "hadith_id": 658735,
+      "segments": [[0, "chain"], [33, "link"], [34, "matn"], [114, "comment"]]
+    },
+    {
+      "hadith_id": 537321,
+      "segments": [[0, "chain"], [31, "link"], [35, "matn"]]
+    },
+    {
+      "hadith_id": 87986,
+      "segments": [[0, "chain"], [34, "matn"], [241, "chain"], [254, "formula"]],
+      "note": "Rule B (2026-11-09): the man's words at Ḥudhayfa's and فقال حذيفة, قال قال رجل عند حذيفة ... فقال حذيفة (20-33), are chain; the matn starts at لقد (34)."
+    },
+    {
+      "hadith_id": 65045,
+      "segments": [[0, "chain"], [32, "link"], [33, "matn"], [45, "comment"], [46, "chain"]],
+      "note": "قال بشر بن معاذ عن طلحة رجل من قومه (45-53): the collector notes how Bishr's chain names Talha. قال is comment and the rest is chain, as names in a chain cited inside a comment. It concerns the chain, not the matn wording, so it is not labelled formula."
+    },
+    {
+      "hadith_id": 666632,
+      "segments": [[0, "chain"], [20, "matn"], [27, "comment"], [28, "chain"], [29, "comment"], [31, "chain"]],
+      "note": "No link: the matn starts directly with نهى النبي (20). In وروى بعضهم هذا الحديث عن أشعث بن جابر, بعضهم (an unnamed narrator) and عن أشعث بن جابر are chain, and وروى and هذا الحديث are comment, following the وكيع example in the docs."
+    },
+    {
+      "hadith_id": 659562,
+      "segments": [[0, "chain"], [69, "formula"], [71, "chain"], [89, "link"], [93, "matn"], [127, "formula"], [133, "matn"], [137, "chain"], [150, "formula"]],
+      "note": "قال أبو داود في حديثهما جميعا (127-132) labelled formula, with فاستسعى غير مشقوق عليه (133-136) as the matn it quotes for both chains. Abu Dawud is a narrator in this entry but the collector of the source, and he is stating the wording both chains share. It could also be read as comment (قال أبو داود) followed by formula. The same note in Sunan Abi Dawud #3436 goes on وهذا لفظ علي, which al-Khatib leaves out. The later وقال أبو داود (137) starts a new chain."
+    },
+    {
+      "hadith_id": 406625,
+      "segments": [[0, "chain"], [22, "link"], [26, "matn"], [33, "chain"], [49, "formula"], [52, "chain"], [76, "formula"], [79, "chain"], [100, "formula"], [103, "chain"], [140, "link"], [143, "formula"]],
+      "note": "عن رسول الله (140-142) labelled link although مثله follows instead of a matn."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "batch": "batch-020",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 336306,
+      "segments": [[0, "chain"], [22, "link"], [26, "matn"], [30, "comment"], [64, "chain"], [93, "formula"], [95, "comment"], [109, "chain"], [112, "comment"]],
+      "note": "Words 93-94 حديث التشهد name the hadith of the second chain without giving its words (an elided ذكر حديث التشهد), so they are labelled formula like وذكر الحديث. In al-Hakim's second comment, بدل بن المحبر (109-111) after وقد تابعه is labelled chain: it cites a chain the entry does not otherwise give, as in تابعه سليمان. The other names in both comments (مالك عن نافع، الشافعي، الربيع، النضر عن شعبة، سعيد بن مسعود) point back at the entry's own chains and stay comment."
+    },
+    {
+      "hadith_id": 68353,
+      "segments": [[0, "chain"], [35, "link"], [39, "matn"]]
+    },
+    {
+      "hadith_id": 304192,
+      "segments": [[0, "chain"], [28, "link"], [32, "matn"], [39, "comment"], [48, "chain"], [62, "comment"]],
+      "note": "In Ibn Qani's comment, the other narrators' form of the chain, عن عبد الرحمن بن سالم بن عبد الرحمن بن عويم عن أبيه عن جده (48-61), is labelled chain as a chain the entry does not otherwise give. وقال غير بشر وغير خلف and the quoted عن عويم بن عتبة (65-68) refer to the entry's own chain and stay comment."
+    },
+    {
+      "hadith_id": 349444,
+      "segments": [[0, "chain"], [28, "matn"], [108, "comment"]],
+      "note": "Words 108-150 are Ibn Waddah's own sayings, the collector of al-Bida', introduced by the book's transmitter with حدثني محمد بن وضاح قال. They are labelled comment, like قال شيخنا. The leading حدثني محمد بن وضاح could be read as a chain, but it only carries the collector's own words and the dataset gives no chain for it. There is no link: the matn is Hudhayfa's own words and starts right after قال: قال حذيفة."
+    },
+    {
+      "hadith_id": 501758,
+      "segments": [[0, "chain"], [28, "link"], [29, "matn"], [52, "comment"], [69, "chain"], [109, "link"], [110, "matn"], [115, "formula"]],
+      "note": "In Abu Nu'aym's comment, البخاري ومسلم من حديث أبي حازم عن يزيد بن رومان عن عروة (69-80) is labelled chain, like رواه مسلم عن قتيبة, because it cites al-Bukhari's and Muslim's chains, which the entry does not give; من حديث is read as the transmission words joining them. The earlier part of that chain (أبو حازم عن يزيد عن عروة) is also the entry's own second chain, so a reviewer may prefer comment there. كذا رواه أبو غسان محمد بن مطرف عن أبي حازم عن عروة (52-63) points back at the entry's first chain and stays comment."
+    },
+    {
+      "hadith_id": 426893,
+      "segments": [[0, "chain"], [50, "link"], [59, "matn"], [71, "comment"]]
+    },
+    {
+      "hadith_id": 378790,
+      "segments": [[0, "chain"], [87, "link"], [91, "matn"], [111, "comment"], [124, "chain"], [195, "link"], [199, "matn"], [205, "formula"]],
+      "note": "وهكذا رواه أبو هارون موسى بن النعمان المصري عن عبد الله بن السري (111-123) is labelled comment because the chain it names is the entry's own second chain, which the collector then gives in full from أخبرناه (124)."
+    },
+    {
+      "hadith_id": 18467,
+      "segments": [[0, "chain"], [28, "link"], [31, "matn"], [46, "formula"], [53, "matn"]]
+    },
+    {
+      "hadith_id": 304027,
+      "segments": [[0, "chain"], [31, "matn"]],
+      "note": "قال عمرو بن معدي كرب الزبيدي شعرا means ʿAmr recited poetry, not that he transmitted. Rule B (2026-11-09): Shuraḥbīl names ʿAmr with قال, so قال قال عمرو بن معدي كرب الزبيدي (24-30) is chain, and the matn starts at شعرا (31), the poem ʿAmr recited before his words on the talbiya."
+    },
+    {
+      "hadith_id": 507747,
+      "segments": [[0, "chain"], [26, "link"], [30, "matn"], [50, "comment"]]
+    },
+    {
+      "hadith_id": 312801,
+      "segments": [[0, "chain"], [39, "link"], [43, "matn"]]
+    },
+    {
+      "hadith_id": 224887,
+      "segments": [[0, "link"], [1, "matn"]],
+      "note": "The entry has no chain in its text; it continues the previous entry in the Musannaf. The opening قال is the narrator's lone قال before the story, so it is labelled link."
+    },
+    {
+      "hadith_id": 306679,
+      "segments": [[0, "chain"], [38, "link"], [42, "matn"]]
+    },
+    {
+      "hadith_id": 357287,
+      "segments": [[0, "chain"], [26, "link"], [29, "matn"]]
+    },
+    {
+      "hadith_id": 680117,
+      "segments": [[0, "chain"], [24, "link"], [25, "matn"]]
+    },
+    {
+      "hadith_id": 175197,
+      "segments": [[0, "chain"], [53, "link"], [54, "matn"]]
+    },
+    {
+      "hadith_id": 307621,
+      "segments": [[0, "chain"], [116, "link"], [124, "matn"], [137, "comment"], [138, "chain"], [146, "comment"]]
+    },
+    {
+      "hadith_id": 559844,
+      "segments": [[0, "chain"], [71, "link"], [75, "matn"], [93, "comment"]],
+      "note": "قال ابن يزيد: عن الأعمش (93-97) is the collector's note that his teacher Ibn Yazid named al-A'mash where the other chain has Abu Ishaq. It is about the chain, not the wording, so it is labelled comment rather than formula, and its names point back at the entry's own chain."
+    },
+    {
+      "hadith_id": 96318,
+      "segments": [[0, "chain"], [92, "link"], [96, "matn"]]
+    },
+    {
+      "hadith_id": 713348,
+      "segments": [[0, "chain"], [36, "link"], [42, "matn"]]
+    },
+    {
+      "hadith_id": 317212,
+      "segments": [[0, "chain"], [40, "matn"]]
+    },
+    {
+      "hadith_id": 683658,
+      "segments": [[0, "chain"], [22, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 574425,
+      "segments": [[0, "chain"], [58, "link"], [62, "matn"]]
+    },
+    {
+      "hadith_id": 39033,
+      "segments": [[0, "chain"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 334729,
+      "segments": [[0, "chain"], [36, "link"], [37, "matn"], [46, "formula"], [57, "link"], [58, "matn"]],
+      "note": "هذا آخر حديث عبد الله بن محمد (46-52) is labelled formula: it marks where al-Baghawi's wording ends, so it relates one chain's wording to the other's. The قال at 57, after وقال الحسين في حديثه, is the Companion's lone قال before the story in al-Husayn's version and is labelled link, as at 36."
+    }
+  ]
+}

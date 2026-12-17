@@ -1,0 +1,115 @@
+{
+  "batch": "batch-078",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 561333,
+      "segments": [[0, "chain"], [71, "link"], [75, "matn"]],
+      "note": "Word 36 قال after عن أبي هريرة is followed directly by ح; the matn this chain shares comes only after the later chains, so the dangling قال is labelled chain rather than link."
+    },
+    {
+      "hadith_id": 198398,
+      "segments": [[0, "chain"], [36, "link"], [40, "matn"], [47, "chain"]],
+      "note": "Words 58-64 وقال يزيد: عن محمد بن عبد الرحمن give how Yazid's version of the second chain names Ibn Labiba; labelled chain (a narrator's chain words), not comment."
+    },
+    {
+      "hadith_id": 169683,
+      "segments": [[0, "chain"], [27, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 360170,
+      "segments": [[0, "chain"], [31, "link"], [35, "matn"], [48, "chain"], [63, "formula"]]
+    },
+    {
+      "hadith_id": 161448,
+      "segments": [[0, "chain"], [36, "link"], [37, "matn"]]
+    },
+    {
+      "hadith_id": 193270,
+      "segments": [[0, "chain"], [48, "link"], [49, "matn"]]
+    },
+    {
+      "hadith_id": 338953,
+      "segments": [[0, "chain"], [41, "link"], [42, "matn"]]
+    },
+    {
+      "hadith_id": 144615,
+      "segments": [[0, "chain"], [44, "link"], [51, "matn"], [68, "comment"], [69, "chain"], [70, "comment"], [72, "chain"], [81, "comment"], [82, "chain"]]
+    },
+    {
+      "hadith_id": 653696,
+      "segments": [[0, "chain"], [83, "link"], [87, "matn"]],
+      "note": "Ruling 4 (2026-11-08): Yahya b. Aktham's قال (40) and his story of his night at al-Ma'mun's (41-68), which tells how he received the hadith from al-Ma'mun, are chain, running on into al-Ma'mun's reply فقال: حدثني أبي، عن جدي، عن جرير ... رضي الله عنه (69-82); then the link (83-86) and the Prophet's words (87-89)."
+    },
+    {
+      "hadith_id": 98679,
+      "segments": [[0, "chain"], [58, "link"], [62, "matn"], [73, "formula"], [75, "comment"]]
+    },
+    {
+      "hadith_id": 707442,
+      "segments": [[0, "chain"], [46, "link"], [47, "matn"]]
+    },
+    {
+      "hadith_id": 306575,
+      "segments": [[0, "chain"], [42, "link"], [46, "matn"]],
+      "note": "The matn starts at للأنصار (46): the link يقول: قال رسول الله ﷺ is complete before it, and the addressee is content, as with a closing قال that has an addressee."
+    },
+    {
+      "hadith_id": 329818,
+      "segments": [[0, "chain"], [12, "matn"]]
+    },
+    {
+      "hadith_id": 198670,
+      "segments": [[0, "chain"], [24, "link"], [32, "matn"]],
+      "note": "Rule C (2026-11-09): the setting ذات يوم ونحن عنده (28-31) is link, and the matn starts at طوبى (32)."
+    },
+    {
+      "hadith_id": 355431,
+      "segments": [[0, "chain"], [31, "link"], [35, "matn"]]
+    },
+    {
+      "hadith_id": 67603,
+      "segments": [[0, "chain"], [36, "link"], [37, "matn"]],
+      "note": "Ruling 4 (2026-11-08): Ibn Jurayj's question to Ata, قال: قلت لعطاء: أي حين أحب إليك ... (18-31), and Ata's answer with his chain, فقال: سمعت ابن عباس (32-35), are chain; يقول (36) is the link and the matn starts at أعتم (37)."
+    },
+    {
+      "hadith_id": 539269,
+      "segments": [[0, "chain"], [53, "link"], [54, "matn"]]
+    },
+    {
+      "hadith_id": 310245,
+      "segments": [[0, "chain"], [176, "link"], [180, "matn"], [199, "comment"], [200, "chain"], [201, "comment"], [203, "chain"], [214, "formula"], [215, "comment"]],
+      "note": "Word 214 به, closing the chain cited in أخرجه مسلم ... عن الأعمش به, is labelled formula as in the formula list; the rule that words around a cited chain stay comment would make it comment."
+    },
+    {
+      "hadith_id": 117291,
+      "segments": [[0, "chain"], [31, "link"], [35, "matn"]]
+    },
+    {
+      "hadith_id": 703506,
+      "segments": [[0, "chain"], [38, "matn"]]
+    },
+    {
+      "hadith_id": 334235,
+      "segments": [[0, "chain"], [40, "link"], [41, "matn"], [47, "formula"], [51, "matn"], [54, "formula"], [56, "matn"], [69, "comment"]]
+    },
+    {
+      "hadith_id": 321674,
+      "segments": [[0, "chain"], [75, "link"], [79, "matn"], [85, "chain"], [139, "formula"], [140, "comment"], [141, "chain"], [153, "comment"], [154, "chain"], [165, "formula"], [166, "comment"]],
+      "note": "Word 165 به, closing the chain cited in وأخرجه الترمذي ... عن مالك به, is labelled formula as in the formula list; the rule that words around a cited chain stay comment would make it comment."
+    },
+    {
+      "hadith_id": 333921,
+      "segments": [[0, "chain"], [22, "link"], [25, "matn"], [56, "chain"], [81, "link"], [83, "formula"]],
+      "note": "Words 81-82 عن النبي ﷺ before مثله are labelled link although a formula, not a matn, follows them, since they tie the last narrator to the Prophet."
+    },
+    {
+      "hadith_id": 579523,
+      "segments": [[0, "chain"], [67, "link"], [71, "matn"]]
+    },
+    {
+      "hadith_id": 361783,
+      "segments": [[0, "chain"], [36, "link"], [40, "matn"], [49, "comment"]]
+    }
+  ]
+}

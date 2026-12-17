@@ -1,0 +1,121 @@
+{
+  "batch": "batch-017",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 164517,
+      "segments": [[0, "chain"], [25, "link"], [28, "matn"], [67, "chain"], [91, "link"], [93, "formula"], [94, "comment"]],
+      "note": "عن النبي (91-92) before بنحوه labelled link: it ties the second chain's last narrator to the Prophet, although only a formula follows, not a matn."
+    },
+    {
+      "hadith_id": 563776,
+      "segments": [[0, "chain"], [56, "link"], [59, "matn"], [131, "comment"]],
+      "note": "Words 131-153 (الحكم بن أبي العاص بن أمية ... نفاه رسول الله عن المدينة حياته) are Abu Nuaym's heading for his next entry, on al-Hakam b. Abi al-As, run onto this one; labelled comment. Rule A (2026-11-09): Saʿīd b. Ruzayq's account of sitting with al-Ḥakam b. Ḥazn (40-55) is chain; فأنشأ يحدثنا قال (56-58) is link, and the matn starts at قدمنا (59)."
+    },
+    {
+      "hadith_id": 715041,
+      "segments": [[0, "chain"], [36, "link"], [40, "matn"]]
+    },
+    {
+      "hadith_id": 281003,
+      "segments": [[0, "chain"], [30, "link"], [33, "matn"]]
+    },
+    {
+      "hadith_id": 59431,
+      "segments": [[0, "chain"], [21, "link"], [25, "matn"]]
+    },
+    {
+      "hadith_id": 117340,
+      "segments": [[0, "chain"], [31, "link"], [34, "matn"]]
+    },
+    {
+      "hadith_id": 700141,
+      "segments": [[0, "chain"], [26, "link"], [29, "matn"], [49, "comment"]],
+      "note": "Words 49-159 (يعني إذا لم يكن الصوم ... في شعاع الشمس) are Abu al-Layth al-Samarqandi's own explanation, with a saying of 'some sages' and Q 25:23; labelled comment although they open with يعني and no marker names the author."
+    },
+    {
+      "hadith_id": 311420,
+      "segments": [[0, "chain"], [17, "link"], [20, "matn"]]
+    },
+    {
+      "hadith_id": 303077,
+      "segments": [[0, "chain"], [30, "link"], [33, "matn"]],
+      "note": "أنهما رأيا النبي (30-32) labelled link, by analogy with سمعت رسول الله يقول: a seeing formula that ties the two narrators to the Prophet, so the matn starts at مضطجعا. If seeing formulas belong to the matn, as the bare-أن convention would suggest, the matn starts at 30."
+    },
+    {
+      "hadith_id": 707374,
+      "segments": [[0, "comment"], [9, "chain"], [49, "link"], [50, "matn"]],
+      "note": "Words 0-8 (فإن كانت دروسهم مختلفة قدم من كان السبق له) are al-Khatib's own text, labelled comment. لما (9), which joins his sentence to the chain ('because of what Abu Nuaym told us'), labelled chain, like كما قد حدثنا."
+    },
+    {
+      "hadith_id": 181271,
+      "segments": [[0, "chain"], [18, "link"], [22, "matn"], [40, "comment"], [52, "chain"], [71, "formula"], [73, "matn"], [82, "formula"]],
+      "note": "والسام الموت (38-39) is a gloss with no speaker named, before Ibn Hajar's قلت; kept matn as a narrator's gloss. In Ibn Hajar's comment, البخاري من رواية (52-54) labelled chain with the chain it cites, following the رواه مسلم عن قتيبة convention. ولفظة المتن (71-72) and ولم يذكر أوله ولا آخره (82-86) labelled formula, and the wording quoted for al-Bukhari's chain (73-81) matn. The cited names are garbled in the source: عمرو بن سعيد شعيب بن أبي حسين, probably Umar b. Said b. Abi Husayn."
+    },
+    {
+      "hadith_id": 328735,
+      "segments": [[0, "chain"], [8, "link"], [13, "matn"], [40, "comment"]],
+      "note": "أنه بلغه (8-9) labelled link together with أن رسول الله, by analogy with أنه سمع رسول الله: it is how Qatada ties himself to the Prophet through an unnamed source (the dataset's irsal). It could also be read as chain."
+    },
+    {
+      "hadith_id": 550053,
+      "segments": [[0, "chain"], [20, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 334373,
+      "segments": [[0, "chain"], [27, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 380794,
+      "segments": [[0, "chain"], [5, "link"], [7, "matn"]]
+    },
+    {
+      "hadith_id": 312386,
+      "segments": [[0, "chain"], [29, "comment"], [30, "link"], [31, "matn"], [36, "comment"]],
+      "note": "كذا (29), a sic remark on the chain, labelled comment; قال (30) taken as Ibn Umar's lone قال (link), as the editor's colon after it suggests. If كذا قال is one remark ('so he said'), 30 is comment too and the entry has no link. Ruling 3 (2026-11-08): وزعم أن القزع ... شعرا (36-47), a narrator's explanation of القزع, is comment."
+    },
+    {
+      "hadith_id": 699731,
+      "segments": [[0, "chain"], [42, "link"], [45, "matn"]],
+      "note": "يعني وليقل ذلك (79-81) at the end is a short gloss with no speaker named; kept matn as a narrator's gloss."
+    },
+    {
+      "hadith_id": 698213,
+      "segments": [[0, "chain"], [55, "link"], [60, "matn"]]
+    },
+    {
+      "hadith_id": 53362,
+      "segments": [[0, "chain"], [18, "link"], [19, "matn"], [74, "chain"], [92, "link"], [94, "formula"]],
+      "note": "وكان أبو بكرة خرج إلى النبي حين حاصر الطائف فأسلم (64-73) is an explanation with no speaker named, before the next chain; kept matn as a narrator's note. عن النبي (92-93) before نحوه labelled link although only a formula follows."
+    },
+    {
+      "hadith_id": 715419,
+      "segments": [[0, "comment"], [3, "chain"], [69, "link"], [73, "matn"]],
+      "note": "وأما حديث الصلت (0-2), al-Khatib's own words introducing the chain, labelled comment; the chain starts at فأخبرناه."
+    },
+    {
+      "hadith_id": 26013,
+      "segments": [[0, "chain"], [45, "link"], [46, "matn"]],
+      "note": "Rule A (2026-11-09): ʿUmar's question to Ṣuhayb, قال قال عمر لصهيب ما لي أرى عليك خاتم الذهب (35-44), is chain; قال (45) is link and the matn starts at قد (46), Ṣuhayb's first words."
+    },
+    {
+      "hadith_id": 65008,
+      "segments": [[0, "chain"], [22, "matn"], [32, "formula"], [37, "matn"], [41, "comment"], [48, "chain"], [56, "comment"], [65, "chain"], [76, "formula"], [85, "chain"], [126, "comment"]],
+      "note": "Ibn Khuzayma's comment (41-134) cites several chains. عن ابن شهاب عن حميد بن عبد الرحمن (48-55), the chain he calls correct, labelled chain because the entry does not otherwise give it; لا عن أبي سلمة points back at the entry's own chain and stays comment. الحجاج بن أرطاة عن عمرو بن شعيب عن أبيه عن جده (65-75) is the first naming of the dataset's chains 84709 and 84710, so chain, followed by the formula مثل خبر الزهري. وقال في خبر عمرو بن شعيب (79-84) is followed by no words, only the full chain; labelled formula. Ibn al-Mubarak's statement that al-Hajjaj heard nothing from al-Zuhri (126-134), with its قال, is a note on a narrator and labelled comment; its chain (116-125) is chain."
+    },
+    {
+      "hadith_id": 495421,
+      "segments": [[0, "chain"], [9, "matn"], [26, "comment"]],
+      "note": "Words 26-154 are al-Nahhas's own discussion, which starts with no marker (فيكون في هذا الحديث ...); labelled comment. The saying of Umar and the Prophet's words inside al-Tabari's explanation have no chain and stay comment. وقد روى (0-1) opens the entry's only chain and is labelled chain."
+    },
+    {
+      "hadith_id": 328299,
+      "segments": [[0, "chain"], [10, "link"], [14, "matn"]]
+    },
+    {
+      "hadith_id": 347169,
+      "segments": [[0, "chain"], [75, "matn"], [93, "comment"], [94, "chain"], [116, "formula"], [117, "comment"]],
+      "note": "ثلاثتهم عن حماد بن زيد (111-115) labelled chain with the chains the collector cites (البخاري عن محمد بن الفضل عارم ...), because Hammad is where they join the entry's chain, although Hammad is also in the entry's own chain."
+    }
+  ]
+}

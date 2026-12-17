@@ -1,0 +1,116 @@
+{
+  "batch": "batch-048",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 197528,
+      "segments": [[0, "chain"], [56, "link"], [59, "matn"]],
+      "note": "Rule A (2026-11-09): Abū l-Ḥawrāʾ's question to al-Ḥasan b. ʿAlī (46-55) is chain; his answer opens with the Prophet's words, so by rule C قال حفظت منه (56-58), read like سمعت رسول الله ﷺ يقول, is link and the matn starts at الصدق (59)."
+    },
+    {
+      "hadith_id": 70010,
+      "segments": [[0, "chain"], [36, "link"], [39, "matn"], [53, "comment"]],
+      "note": "53-158 is Ibn Hibban's (Abu Hatim's) comment reconciling the reports of Ibn Umar and Anas. 'في خبر ابن عمر' (59-62) and 'وأخبرنا ابن عمر' (95-97) name another report, not a chain he cites, so they stay comment."
+    },
+    {
+      "hadith_id": 399242,
+      "segments": [[0, "chain"], [58, "link"], [67, "matn"], [122, "comment"], [128, "chain"], [134, "comment"], [135, "chain"], [151, "comment"], [152, "chain"]],
+      "note": "Rule C (2026-11-09): وهو يحدث عن فترة الوحي (62-66) is the setting of the Prophet's words, so the link runs from قال (58) through الوحي (66) and the matn starts at بينا (67)."
+    },
+    {
+      "hadith_id": 462004,
+      "segments": [[0, "chain"], [14, "matn"]]
+    },
+    {
+      "hadith_id": 91903,
+      "segments": [[0, "chain"], [54, "link"], [59, "matn"], [76, "comment"], [77, "chain"]]
+    },
+    {
+      "hadith_id": 611727,
+      "segments": [[0, "chain"], [63, "link"], [66, "matn"]]
+    },
+    {
+      "hadith_id": 187319,
+      "segments": [[0, "matn"], [99, "comment"], [113, "chain"], [116, "formula"], [125, "comment"]],
+      "note": "The entry starts mid-report with 'ويقال' and has no chain of its own, so 0-98 is all matn ('@ 6: 317 @' at 40-41 is a page marker). 110-124: the text has a gap after al-Busiri's 'قلت: في سنده ........'. 'يعقوب بن إبراهيم به' is read as a cited chain (113-115 chain), and 'به دون قوله، وقال لا يبكي عبد إلى آخره' (116-124) as formula, because it says that chain lacks those words; the quoted words are not that chain's wording, so they are not matn."
+    },
+    {
+      "hadith_id": 434202,
+      "segments": [[0, "chain"], [20, "link"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 408171,
+      "segments": [[0, "chain"], [33, "link"], [37, "matn"]]
+    },
+    {
+      "hadith_id": 190010,
+      "segments": [[0, "chain"], [18, "link"], [22, "matn"], [41, "comment"]]
+    },
+    {
+      "hadith_id": 668177,
+      "segments": [[0, "chain"], [14, "link"], [18, "matn"]]
+    },
+    {
+      "hadith_id": 49483,
+      "segments": [[0, "chain"], [14, "link"], [15, "matn"]]
+    },
+    {
+      "hadith_id": 311908,
+      "segments": [[0, "chain"], [19, "link"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 676549,
+      "segments": [[0, "chain"], [29, "link"], [31, "matn"]]
+    },
+    {
+      "hadith_id": 449039,
+      "segments": [[0, "chain"], [13, "matn"]],
+      "note": "13-26 'في هذه الآية: يسألونك عن الأنفال ... سورة الأنفال آية 1' names the verse Ikrima explains. It is part of what the chain passes on and fits no skip rule, so the matn starts at في and the قال at 27 stays inside it."
+    },
+    {
+      "hadith_id": 311555,
+      "segments": [[0, "link"], [2, "matn"], [19, "chain"], [26, "comment"], [39, "chain"], [46, "comment"]],
+      "note": "The entry starts mid-hadith: 'وسمعته يقول' (0-1) is read as the link to the speaker; if it continues a story begun in the previous entry, it is matn. 19-48 is a note on narrators with its own chain: 'أبو أنيسة اسمه يزيد، وهذا يحيى بن يزيد، أخو زيد بن أبي أنيسة' (26-38) and Ibn Ishaq's 'أنا أجمعهما جميعا' (46-48, read as: I name both brothers together in the chain) are comment; their transmission words and names (19-25, 39-45) are chain. If 'أجمعهما' instead means reciting the two surahs together, 46-48 would be matn."
+    },
+    {
+      "hadith_id": 668598,
+      "segments": [[0, "chain"], [17, "link"], [22, "matn"]],
+      "note": "قال سفينة فحد سنتين أبو بكر ... (30-46) is Safīna's own reckoning; he is the Companion, and a Companion's own words stay matn (ruling 3 as limited by Ahmed, 2026-11-08)."
+    },
+    {
+      "hadith_id": 304234,
+      "segments": [[0, "chain"], [25, "link"], [26, "matn"], [77, "chain"], [106, "formula"], [108, "matn"]],
+      "note": "108-115 'وقال عفيف بعد ما أسلم: يعني كنت رابعا' follows 'فذكر نحوه' for Ibn Ishaq's chain and is introduced with قال, so it is labelled that chain's partial wording (matn). It reads as Ibn Qani's summary (يعني) of Afif's later remark, so it could also be taken as comment."
+    },
+    {
+      "hadith_id": 677873,
+      "segments": [[0, "chain"], [11, "link"], [12, "matn"]]
+    },
+    {
+      "hadith_id": 517396,
+      "segments": [[0, "chain"], [32, "link"], [36, "matn"], [125, "comment"]],
+      "note": "32-35 'قال: إن رسول الله ﷺ' is labelled link, treating إنّ after قال like the link 'أن رسول الله ﷺ'; the matn starts at 'لم يشتك'. If إنّ is read as the start of Abu al-Huwayrith's own statement, the link is only قال (32) and the matn starts at 33."
+    },
+    {
+      "hadith_id": 562952,
+      "segments": [[0, "chain"], [36, "link"], [37, "matn"], [59, "chain"]]
+    },
+    {
+      "hadith_id": 387545,
+      "segments": [[0, "chain"], [15, "matn"]]
+    },
+    {
+      "hadith_id": 321740,
+      "segments": [[0, "chain"], [62, "link"], [66, "matn"], [100, "formula"], [102, "matn"], [105, "comment"], [109, "chain"], [115, "comment"]],
+      "note": "100-104 'قال أحدهم: ورفع بها صوته': one of the two joined teachers (Humayd or Yahya al-Sawwaf) adds these words, so 'قال أحدهم' is formula and 'ورفع بها صوته' is matn for one unnamed chain; the shared matn ends at 99."
+    },
+    {
+      "hadith_id": 150957,
+      "segments": [[0, "chain"], [16, "link"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 355411,
+      "segments": [[0, "chain"], [37, "link"], [38, "matn"]]
+    }
+  ]
+}

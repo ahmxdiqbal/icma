@@ -1,0 +1,116 @@
+{
+  "batch": "batch-014",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 407071,
+      "segments": [[0, "chain"], [29, "link"], [30, "matn"]]
+    },
+    {
+      "hadith_id": 197228,
+      "segments": [[0, "chain"], [8, "link"], [11, "matn"]]
+    },
+    {
+      "hadith_id": 596684,
+      "segments": [[0, "chain"], [144, "link"], [147, "matn"]]
+    },
+    {
+      "hadith_id": 392208,
+      "segments": [[0, "chain"], [38, "formula"], [40, "chain"], [53, "link"], [58, "matn"]]
+    },
+    {
+      "hadith_id": 290254,
+      "segments": [[0, "chain"], [28, "link"], [31, "matn"]]
+    },
+    {
+      "hadith_id": 713963,
+      "segments": [[0, "chain"], [35, "link"], [39, "matn"]]
+    },
+    {
+      "hadith_id": 1548,
+      "segments": [[0, "chain"], [10, "link"], [11, "matn"]]
+    },
+    {
+      "hadith_id": 691426,
+      "segments": [[0, "chain"], [34, "link"], [38, "matn"]]
+    },
+    {
+      "hadith_id": 556689,
+      "segments": [[0, "chain"], [25, "matn"], [107, "formula"], [114, "matn"], [443, "formula"], [450, "link"], [453, "matn"], [537, "formula"], [541, "chain"], [562, "link"], [565, "matn"], [620, "chain"], [629, "matn"]],
+      "note": "وهذا الشعر من رواية مصعب دون الزهري (107-113) and هذه رواية مصعب، وأما الزهري فإنه ذكر (443-449) are labelled formula: they are the collector's words on which account holds which words, like وفي رواية فلان, although Musab's chain is not in this entry. The story and poems around them stay matn, including the part the collector calls Musab's account. أن رسول الله (450-452) after that formula is labelled link for al-Zuhri's version. قال ابن إسحاق في روايته عن يعقوب بن عتبة (620-628) is labelled chain, as a narrator adding a chain inside the matn. The gloss وهي قصر بني جديلة اليوم بالمدينة (569-574) stays matn: a Medinan landmark 'today' reads as Ibn Ishaq's, not the Baghdadi collector's."
+    },
+    {
+      "hadith_id": 321563,
+      "segments": [[0, "chain"], [99, "link"], [100, "matn"]]
+    },
+    {
+      "hadith_id": 107325,
+      "segments": [[0, "chain"], [16, "formula"], [18, "chain"], [37, "link"], [40, "matn"]]
+    },
+    {
+      "hadith_id": 354103,
+      "segments": [[0, "chain"], [25, "link"], [28, "chain"], [38, "link"], [42, "matn"]],
+      "note": "The first chain ends with عن النبي ﷺ قال (25-27, labelled link) and no matn follows it. روى حماد بن سلمة عن حبيب بن الشهيد عن الحسن (28-37) reads as a second chain given before any matn, so روى is labelled chain, not comment, and both chains share the matn that follows."
+    },
+    {
+      "hadith_id": 157548,
+      "segments": [[0, "chain"], [28, "link"], [31, "matn"], [55, "chain"], [56, "formula"], [58, "chain"]],
+      "note": "حدثنا بهذه الأحاديث عبد الله بن أحمد عن أبيه عن محمد بن جعفر (55-67) gives the start of the same chain after the matn (al-Baghawi's route to Muhammad b. Jafar); labelled chain, with بهذه الأحاديث (56-57) as formula, like بهذا الحديث."
+    },
+    {
+      "hadith_id": 206995,
+      "segments": [[0, "chain"], [11, "formula"], [17, "chain"], [20, "matn"], [51, "comment"]],
+      "note": "فذكر أحاديث بهذا ثم قال وبإسناده (11-16) ties this hadith to the chain above (the editor skips al-Bazzar's other hadiths with that chain); labelled formula, like بهذا الإسناد, though فذكر أحاديث بهذا could be read as the editor's comment. قال قال أنس (17-19) restates the chain and is labelled chain. The hadith al-Bazzar quotes without a chain inside his comment (لا أحلف على يمين ...، 59-71) stays comment."
+    },
+    {
+      "hadith_id": 575746,
+      "segments": [[0, "chain"], [36, "link"], [37, "matn"]],
+      "note": "The Prophet's قال has an addressee (لأبي بن كعب), so by the addressee rule only the first قال (36) is link and قال رسول الله ﷺ لأبي بن كعب ... (from 37) is matn. The alternative is link 36-39 with the matn starting at لأبي (40)."
+    },
+    {
+      "hadith_id": 524431,
+      "segments": [[0, "chain"], [15, "link"], [16, "matn"], [81, "chain"], [93, "matn"], [118, "chain"], [131, "link"], [135, "matn"]],
+      "note": "فأخبرت (130), Urwa's 'I was told', is labelled chain as the last step of the restated chain, before the link أن رسول الله ﷺ قال (131-134)."
+    },
+    {
+      "hadith_id": 673750,
+      "segments": [[0, "chain"], [20, "matn"]]
+    },
+    {
+      "hadith_id": 672820,
+      "segments": [[0, "chain"], [16, "link"], [19, "matn"], [29, "chain"], [51, "formula"], [53, "comment"]],
+      "note": "ولم يرفعه (53-54) is labelled comment, a note on the chain like لم يذكر; it could also be read as part of the formula مثل ذلك."
+    },
+    {
+      "hadith_id": 12881,
+      "segments": [[0, "chain"], [24, "link"], [25, "matn"], [37, "comment"]],
+      "note": "وفي الباب عن أنس بن مالك رضي الله عنه (38-46) stays comment: it names a Companion who has a hadith on the topic, not a chain of narrators, as with a bare رواه مسلم."
+    },
+    {
+      "hadith_id": 487265,
+      "segments": [[0, "chain"], [22, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 685666,
+      "segments": [[0, "chain"], [26, "link"], [31, "matn"]]
+    },
+    {
+      "hadith_id": 314811,
+      "segments": [[0, "chain"], [32, "link"], [34, "matn"]]
+    },
+    {
+      "hadith_id": 463687,
+      "segments": [[0, "chain"], [37, "link"], [38, "matn"]]
+    },
+    {
+      "hadith_id": 343055,
+      "segments": [[0, "formula"], [1, "chain"], [10, "link"], [13, "matn"], [49, "comment"]],
+      "note": "وبإسناده (0) stands for the collector's chain to Malik given in an earlier entry; labelled formula, like بهذا الإسناد, though it could also be read as chain."
+    },
+    {
+      "hadith_id": 119408,
+      "segments": [[0, "chain"], [48, "matn"], [70, "comment"], [71, "chain"], [79, "comment"], [84, "link"], [85, "matn"]],
+      "note": "في قضية عمر في ثمغ (79-83) is the collector's description of Sakhr's report and is labelled comment, like أول هذا الحديث in the doc's example. In قال فقال النبي ﷺ (84-86) only قال is link: فقال النبي ﷺ continues Ibn Umar's story (its ف points back at it) and is matn, parallel to فقال له النبي ﷺ in the first version."
+    }
+  ]
+}

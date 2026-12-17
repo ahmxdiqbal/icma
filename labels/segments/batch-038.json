@@ -1,0 +1,116 @@
+{
+  "batch": "batch-038",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 158507,
+      "segments": [[0, "chain"], [15, "link"], [18, "matn"]]
+    },
+    {
+      "hadith_id": 697873,
+      "segments": [[0, "chain"], [50, "link"], [54, "matn"]]
+    },
+    {
+      "hadith_id": 362556,
+      "segments": [[0, "chain"], [44, "link"], [47, "matn"]]
+    },
+    {
+      "hadith_id": 359286,
+      "segments": [[0, "chain"], [35, "link"], [36, "matn"]],
+      "note": "Words 227-233 (ولقد حدثني عمر عن رسول الله أن) are Ibn ʿUmar's words inside Yaḥyā b. Yaʿmar's story. ʿUmar, the dataset's last narrator, is named there, and Ibn ʿUmar is himself named inside Yaḥyā's story, so the matn starts at word 36 where Yaḥyā's story starts and these words stay matn rather than chain and link."
+    },
+    {
+      "hadith_id": 20303,
+      "segments": [[0, "chain"], [11, "link"], [12, "matn"], [60, "comment"]],
+      "note": "Words 63-66 (سمعت أحمد بن حنبل) inside Abū Dāwūd's comment are labelled comment, not chain: they carry Aḥmad's answer on how retaliation for a tooth is done, not a chain of this hadith."
+    },
+    {
+      "hadith_id": 192595,
+      "segments": [[0, "chain"], [31, "link"], [35, "matn"]]
+    },
+    {
+      "hadith_id": 390830,
+      "segments": [[0, "chain"], [25, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 683338,
+      "segments": [[0, "chain"], [31, "link"], [41, "matn"]],
+      "note": "Rule C (2026-11-09): the setting and the person spoken to, وهو يوصي رجلا وهو يقول له (35-40), join the link; the matn starts at أقل (41)."
+    },
+    {
+      "hadith_id": 198629,
+      "segments": [[0, "chain"], [47, "link"], [48, "matn"]]
+    },
+    {
+      "hadith_id": 313033,
+      "segments": [[0, "chain"], [49, "matn"]]
+    },
+    {
+      "hadith_id": 303024,
+      "segments": [[0, "chain"], [34, "link"], [38, "matn"]],
+      "note": "Word 37 يدعوا is put in the link, read like يقول in سمعت النبي يقول. It could instead open the matn, since it says the Prophet was supplicating."
+    },
+    {
+      "hadith_id": 15659,
+      "segments": [[0, "chain"], [6, "matn"], [24, "comment"], [35, "chain"]],
+      "note": "The entry opens with Maʿmar's added chain inside the longer hadith (قال معمر فأخبرني أيوب أن عائشة), labelled chain from word 0. Word 6 قالت له starts the matn because له names the Prophet as addressee, as with قال لمعاوية. Words 35-37 عن ابن عباس in al-Tirmidhī's comment (قد روي من غير وجه عن ابن عباس) are labelled chain as a cited chain, though the comment names no particular route."
+    },
+    {
+      "hadith_id": 513999,
+      "segments": [[0, "chain"], [60, "link"], [61, "matn"]]
+    },
+    {
+      "hadith_id": 305161,
+      "segments": [[0, "chain"], [37, "link"], [41, "matn"]]
+    },
+    {
+      "hadith_id": 378811,
+      "segments": [[0, "chain"], [20, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 347543,
+      "segments": [[0, "chain"], [17, "link"], [18, "matn"]]
+    },
+    {
+      "hadith_id": 666463,
+      "segments": [[0, "chain"], [26, "link"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 124208,
+      "segments": [[0, "chain"], [48, "link"], [49, "matn"], [75, "comment"], [76, "chain"], [77, "comment"], [79, "chain"]],
+      "note": "Words 30-35 (قال ليس أبو عبيدة ذكره ولكن) are Abū Isḥāq saying which teacher he heard it from; labelled chain as part of the chain. In the closing comment, البخاري (76) and عن أبي نعيم عن زهير (79-83) are chain and في الصحيح (77-78) is comment, following the رواه مسلم عن قتيبة convention."
+    },
+    {
+      "hadith_id": 668846,
+      "segments": [[0, "chain"], [28, "link"], [30, "matn"]]
+    },
+    {
+      "hadith_id": 398106,
+      "segments": [[0, "chain"], [54, "link"], [58, "matn"], [67, "comment"], [71, "chain"], [81, "formula"], [82, "matn"]],
+      "note": "Word 81 قال after Muslim's cited chain introduces the words that chain gives differently, ولكن اليمين على المدعى عليه (82-86). Labelled formula, like وزاد or غير أن, with the quoted words matn; it could also be read as link. وأحسبه قال (61-62) is a narrator's doubt and stays matn."
+    },
+    {
+      "hadith_id": 709369,
+      "segments": [[0, "chain"], [37, "link"], [41, "matn"], [48, "comment"]],
+      "note": "Words 131-157 (وأنشدني منصور بن محمد الكريزي and the poem) are Ibn Ḥibbān's addition after his comment; labelled comment, not chain, because the name carries a poem, not a chain of this hadith."
+    },
+    {
+      "hadith_id": 192402,
+      "segments": [[0, "chain"], [21, "link"], [24, "comment"], [32, "matn"]],
+      "note": "Words 24-31 (قال أبو بكر سقط من كتابي عن أبيه) sit between the link and the matn and say that عن أبيه was missing from the speaker's copy. Labelled comment, reading Abū Bakr as the collector Ibn Abī Dāwūd. Al-Ḥumaydī (ʿAbd Allāh b. al-Zubayr, in the chain) also has the kunya Abū Bakr; if the note is his, it is a narrator's remark on the chain passed on with the hadith."
+    },
+    {
+      "hadith_id": 3776,
+      "segments": [[0, "chain"], [19, "matn"]],
+      "note": "Words 28-35 (يريد حين قال فداك أبي وأمي وهو يقاتل) explain Saʿd's words. Kept matn as a narrator's gloss passed on with the hadith; it could instead be the collector's comment."
+    },
+    {
+      "hadith_id": 684545,
+      "segments": [[0, "chain"], [23, "link"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 290474,
+      "segments": [[0, "chain"], [40, "link"], [43, "matn"]]
+    }
+  ]
+}

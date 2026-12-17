@@ -1,0 +1,116 @@
+{
+  "batch": "batch-059",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 569691,
+      "segments": [[0, "chain"], [27, "link"], [29, "matn"], [35, "comment"]]
+    },
+    {
+      "hadith_id": 377924,
+      "segments": [[0, "chain"], [106, "link"], [110, "matn"]]
+    },
+    {
+      "hadith_id": 700958,
+      "segments": [[0, "chain"], [65, "link"], [66, "matn"]]
+    },
+    {
+      "hadith_id": 416031,
+      "segments": [[0, "chain"], [44, "link"], [45, "matn"]]
+    },
+    {
+      "hadith_id": 572099,
+      "segments": [[0, "chain"], [64, "link"], [68, "matn"], [80, "formula"]]
+    },
+    {
+      "hadith_id": 271266,
+      "segments": [[0, "chain"], [30, "link"], [31, "matn"], [52, "comment"]]
+    },
+    {
+      "hadith_id": 676019,
+      "segments": [[0, "chain"], [13, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 72428,
+      "segments": [[0, "chain"], [31, "link"], [33, "matn"], [47, "comment"]]
+    },
+    {
+      "hadith_id": 97296,
+      "segments": [[0, "chain"], [41, "link"], [45, "matn"], [73, "formula"], [78, "comment"]],
+      "note": "وفي الباب عن عائشة وأبي سعيد وأبي هريرة وسهل بن سعد وأنس بن مالك (78-91) is labelled comment: it names the Companions of other hadiths on the topic, not a chain of this one. The later names (حديث رباح بن عبد الرحمن عن جدته عن أبيها, the notes on أبو ثفال and رباح, عن أبي بكر بن حويطب, 106-151) point back at the entry's own chain, so they stay comment."
+    },
+    {
+      "hadith_id": 331104,
+      "segments": [[0, "chain"], [8, "matn"], [13, "comment"]]
+    },
+    {
+      "hadith_id": 680276,
+      "segments": [[0, "chain"], [35, "link"], [46, "matn"]],
+      "note": "Ruling 2 (2026-11-08): قال لعبد الله بن عباس رضي الله عنهما (38-45), the person the Prophet speaks to, is link; the matn starts at يا غلام (46)."
+    },
+    {
+      "hadith_id": 704894,
+      "segments": [[0, "chain"], [34, "matn"], [52, "comment"], [60, "chain"], [69, "link"], [70, "matn"], [95, "chain"], [114, "formula"], [115, "comment"]],
+      "note": "Chain 570322 comes in two pieces. Its earlier narrators are cited in al-Bayhaqi's comment (سعيد الجريري عن عبد الله بن بريدة عن عائشة, 60-68) with their own words (70-94); its later narrators follow (أخبرنا أبو طاهر ... حدثنا الجريري, 95-113), closed by فذكره (formula). ورواه (59) is labelled comment as the comment's marker, like روى in the doc's example. قالت لرسول الله (34) stays matn: Aisha, not the Prophet, is the speaker, so ruling 2 does not reach it. Ruling 3 (2026-11-08): قال يزيد: لا أعلمه إلا قال ثلاثا (52-58), Yazid b. Harun's doubt after the hadith, is comment."
+    },
+    {
+      "hadith_id": 662289,
+      "segments": [[0, "chain"], [112, "link"], [113, "matn"], [146, "comment"], [206, "chain"], [217, "comment"], [218, "chain"], [226, "comment"]],
+      "note": "The matn starts at رأيت (113), with only the lone قال (112) as link, as ruling 1 (2026-11-08) settles. In al-Mizzi's closing comment the chains he cites from other collectors are labelled chain, including the connector من حديث: مسلم والنسائي من حديث عبد الله بن جعفر المخرمي عن إسماعيل (206-216) and ابن ماجه من حديث مصعب بن ثابت عنه (218-225). Ruling 3 (2026-11-08): the story of al-Zuhri told after the hadith, قال: فذكر هذا الحديث عند الزهري ... اجعل هذا الحديث فيما لم تسمع (146-204), is comment; al-Mizzi calls it قصة الزهري."
+    },
+    {
+      "hadith_id": 379827,
+      "segments": [[0, "chain"], [16, "link"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 559030,
+      "segments": [[0, "chain"], [35, "link"], [38, "matn"], [55, "chain"], [91, "formula"]],
+      "note": "In عن النبي ﷺ أنه قال ذات يوم (35-40), قال is followed by a time phrase, not an addressee. I treated it like a closing قال with an addressee, so قال stays in the matn and the link is عن النبي ﷺ أنه (35-37). If only an addressee keeps قال, the link runs through قال (38) and the matn starts at ذات (39)."
+    },
+    {
+      "hadith_id": 65333,
+      "segments": [[0, "chain"], [18, "link"], [22, "matn"], [146, "comment"]]
+    },
+    {
+      "hadith_id": 169633,
+      "segments": [[0, "chain"], [4, "link"], [8, "matn"]]
+    },
+    {
+      "hadith_id": 132890,
+      "segments": [[0, "chain"], [67, "link"], [72, "matn"], [101, "comment"], [102, "chain"], [107, "comment"], [108, "chain"]],
+      "note": "بما (0) opens the entry in the middle of the collector's sentence ('by what X told us'); labelled chain as a joining word. In the closing comment, في الصحيح (103-104) is labelled chain as a description inside the cited chain البخاري في الصحيح عن مسدد, as من أصل كتابه is inside a chain."
+    },
+    {
+      "hadith_id": 369102,
+      "segments": [[0, "chain"], [37, "link"], [40, "matn"], [53, "formula"], [55, "matn"], [57, "comment"], [58, "chain"]],
+      "note": "وقال غيره: من عقلها (53-56) is read as a note on another narrator's wording (من عقلها for في عقلها), so وقال غيره is formula and من عقلها matn. If a narrator in the chain said it, all four words would stay matn. In رواه البخاري ومسلم في الصحيح عن أبي كريب عن أبي أسامة, في الصحيح (60-61) is labelled chain as a description inside the cited chain."
+    },
+    {
+      "hadith_id": 261225,
+      "segments": [[0, "chain"], [16, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 413217,
+      "segments": [[0, "chain"], [22, "link"], [23, "matn"], [63, "comment"], [87, "chain"], [122, "matn"]],
+      "note": "فوجدنا الليث بن سعد قد رواه عن ابن أبي مليكة (70-79) stays comment, because the entry gives that chain in full right after (كما حدثنا الربيع ...). Rule A (2026-11-09): Yaʿlā's question to Umm Salama, أنه سأل أم سلمة عن قراءة رسول الله ﷺ (114-121), is chain. Her answer is reported, not quoted, so the matn starts at فنعتت (122)."
+    },
+    {
+      "hadith_id": 7805,
+      "segments": [[0, "chain"], [28, "link"], [32, "matn"]]
+    },
+    {
+      "hadith_id": 273115,
+      "segments": [[0, "chain"], [33, "link"], [34, "matn"], [49, "comment"]]
+    },
+    {
+      "hadith_id": 404584,
+      "segments": [[0, "chain"], [38, "link"], [39, "matn"]],
+      "note": "فإذا (0) opens the entry in the middle of al-Tahawi's sentence ('and we found that ...'); labelled chain as a joining word. Rule A (2026-11-09): Saʿd b. Hishām's visit to ʿĀʾisha and his question (25-37) are chain; قالت (38) is link, and the matn starts at كان (39)."
+    },
+    {
+      "hadith_id": 35237,
+      "segments": [[0, "chain"], [23, "link"], [25, "matn"]],
+      "note": "أخبره أنه (23-24) after Abu Ayyub is labelled link (his report verb plus the opener of the reported clause, like أنه قال), so the matn starts at صلى (25). Read strictly, the rules skip only أخبره, which would start the matn at أنه (24)."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "batch": "batch-073",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 542073,
+      "segments": [[0, "chain"], [19, "link"], [23, "matn"]],
+      "note": "Words 29-34 فتركوا أمره فلم يفلحوا ولم ينجحوا have no marker and read as al-Hasan's own remark after the Prophet's words, so they stay in the matn rather than being al-Baladhuri's comment."
+    },
+    {
+      "hadith_id": 492069,
+      "segments": [[0, "chain"], [26, "matn"], [91, "formula"], [96, "matn"], [102, "comment"]],
+      "note": "Words 21-25 في مجلس سعيد بن المسيب are labelled chain: they say where Abu Umama told al-Zuhri, not part of the story (Uqayl's addition at 96-101 refers back to that scene). The formula 91-95 وزاد عقيل في حديثه قال includes the introducing قال, as with إلا أنه قال."
+    },
+    {
+      "hadith_id": 204460,
+      "segments": [[0, "chain"], [17, "link"], [18, "matn"], [24, "formula"]]
+    },
+    {
+      "hadith_id": 208042,
+      "segments": [[0, "chain"], [8, "comment"], [9, "chain"], [17, "link"], [18, "matn"], [138, "comment"]],
+      "note": "Word 8 ثقة, set between dashes after al-Bazzar's teacher, is a grading inserted into the chain, so it is comment; the chain resumes at 9."
+    },
+    {
+      "hadith_id": 302516,
+      "segments": [[0, "chain"], [26, "link"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 374656,
+      "segments": [[0, "chain"], [56, "link"], [60, "matn"], [91, "formula"], [94, "comment"], [95, "chain"], [96, "comment"], [98, "chain"], [102, "comment"], [103, "chain"], [104, "comment"], [107, "chain"]]
+    },
+    {
+      "hadith_id": 147308,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"], [70, "comment"]]
+    },
+    {
+      "hadith_id": 149262,
+      "segments": [[0, "chain"], [15, "link"], [18, "matn"]]
+    },
+    {
+      "hadith_id": 419812,
+      "segments": [[0, "chain"], [37, "link"], [41, "matn"]]
+    },
+    {
+      "hadith_id": 286772,
+      "segments": [[0, "chain"], [48, "link"], [49, "matn"]],
+      "note": "Rule A (2026-11-09): ʿUmar's question to the people at Minā and al-Ḍaḥḥāk standing up (28-47) are chain; فقال (48) is link, and the matn starts at al-Ḍaḥḥāk's own words ادخل (49)."
+    },
+    {
+      "hadith_id": 193137,
+      "segments": [[0, "chain"], [28, "link"], [32, "matn"]]
+    },
+    {
+      "hadith_id": 393895,
+      "segments": [[0, "chain"], [17, "link"], [18, "matn"], [59, "chain"], [79, "link"], [82, "formula"]],
+      "note": "قال ابن عباس فصام رسول الله ﷺ في السفر وأفطر ... (44-58) is Ibn ʿAbbās's own conclusion; he is the Companion, and a Companion's own words stay matn (ruling 3 as limited by Ahmed, 2026-11-08)."
+    },
+    {
+      "hadith_id": 89196,
+      "segments": [[0, "chain"], [32, "link"], [33, "matn"]],
+      "note": "فلم أزل أحب الدباء بعد يومئذ (68-73) is Anas's own words; he is the Companion, and a Companion's own words stay matn (ruling 3 as limited by Ahmed, 2026-11-08)."
+    },
+    {
+      "hadith_id": 85754,
+      "segments": [[0, "chain"], [41, "link"], [42, "matn"], [66, "formula"], [72, "matn"], [93, "formula"]]
+    },
+    {
+      "hadith_id": 281119,
+      "segments": [[0, "chain"], [24, "matn"]],
+      "note": "Words 22-23 قال سمعته stay chain: Ziyad says he heard Jarir. The matn starts at 24 with يوم توفي المغيرة بن شعبة يقول, the setting of Jarir's speech, which Bukhari's version also gives after the chain. It could instead be read as chain through 28 with يقول (29) as link."
+    },
+    {
+      "hadith_id": 564194,
+      "segments": [[0, "chain"], [41, "link"], [42, "matn"], [114, "comment"], [128, "chain"], [167, "link"], [168, "matn"], [170, "formula"], [175, "matn"], [178, "chain"], [212, "link"], [213, "matn"], [219, "formula"], [228, "comment"], [229, "chain"], [235, "formula"], [239, "comment"], [248, "chain"], [285, "link"], [287, "formula"], [288, "comment"], [302, "chain"], [360, "link"], [361, "matn"], [370, "formula"], [372, "comment"], [386, "chain"], [437, "link"], [438, "matn"], [447, "formula"], [455, "matn"], [458, "comment"], [459, "chain"], [463, "comment"], [465, "chain"], [476, "comment"], [477, "chain"], [489, "comment"], [490, "chain"]],
+      "note": "Comments that name chains the entry gives in full right after stay comment, names included: 114-127 (Abu Bahr and Sila, with نحوه kept in the comment rather than formula because the names it follows are comment), 239-246 (Isma'il b. Ayyash), 288-301 (Ibn Ishaq and Yahya b. Wadih), 372-385 (Ibn Maghra). Chains named only in comments are chain: 229-234, 459-462 with 465-475, 477-488, 490-501. Word 247 '25' is an editor's number, put with the comment before it. 219-227 فذكر نحوه ولم يذكر الضب ولا الثعلب ولا الذئب and 447-451 فذكر الضب والأرنب والضبع والذئب are formula: the collector says what the version covers without giving its words. chain-wording.md lists لم يذكر among comment markers, but here it is about this chain's wording, so formula. 452-454 وقال في الضب is formula introducing the words at 455-457."
+    },
+    {
+      "hadith_id": 681216,
+      "segments": [[0, "chain"], [23, "link"], [25, "matn"], [37, "chain"], [57, "link"], [59, "matn"]],
+      "note": "Words 59-60 فعل ذلك point back to the first matn; they stay matn because they are the words given for the second chain, not a formula such as مثله."
+    },
+    {
+      "hadith_id": 303452,
+      "segments": [[0, "chain"], [20, "link"], [21, "matn"], [60, "chain"], [86, "link"], [88, "formula"], [90, "matn"]]
+    },
+    {
+      "hadith_id": 205353,
+      "segments": [[0, "chain"], [17, "link"], [21, "matn"], [40, "chain"], [46, "formula"], [51, "matn"]]
+    },
+    {
+      "hadith_id": 9465,
+      "segments": [[0, "chain"], [27, "link"], [31, "matn"], [77, "chain"], [99, "link"], [103, "formula"], [112, "matn"]]
+    },
+    {
+      "hadith_id": 655519,
+      "segments": [[0, "chain"], [51, "link"], [56, "matn"], [69, "comment"], [70, "chain"], [75, "formula"]],
+      "note": "Word 75 هكذا, after the cited chain مسلم عن أحمد بن حنبل, is labelled formula because it says Muslim's version is the same; it could also be read as part of the comment."
+    },
+    {
+      "hadith_id": 110802,
+      "segments": [[0, "chain"], [17, "link"], [18, "matn"]]
+    },
+    {
+      "hadith_id": 57414,
+      "segments": [[0, "chain"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 22433,
+      "segments": [[0, "chain"], [40, "matn"], [69, "chain"], [92, "link"], [94, "formula"]],
+      "note": "Rule A and B (2026-11-09): the gathering with Saʿīd b. al-ʿĀṣ, his question and فقال حذيفة (23-39) are chain, and the matn starts at Ḥudhayfa's أنا (40); the prayer he then leads stays matn."
+    },
+    {
+      "hadith_id": 691487,
+      "segments": [[0, "chain"], [20, "link"], [23, "matn"]]
+    }
+  ]
+}

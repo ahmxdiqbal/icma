@@ -1,0 +1,115 @@
+{
+  "batch": "batch-060",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 387141,
+      "segments": [[0, "chain"], [21, "link"], [26, "matn"]]
+    },
+    {
+      "hadith_id": 663387,
+      "segments": [[0, "chain"], [76, "link"], [77, "matn"], [183, "comment"], [184, "chain"], [191, "formula"], [192, "comment"], [196, "chain"], [202, "comment"], [214, "chain"]],
+      "note": "نحوه (191) after Abū Dāwūd's cited chain is labelled formula although it sits inside al-Mizzī's comment, because it says how that chain's wording relates to this one. The closing عن مسدد (214-215) is labelled chain as the cited route to Musaddad; the words before it (في ترجمة حميد الشامي من وجه آخر) stay comment."
+    },
+    {
+      "hadith_id": 424842,
+      "segments": [[0, "chain"], [34, "link"], [35, "matn"]],
+      "note": "قال ابن عباس فما يسرني بهما الدنيا وما فيها (54-64) is Ibn ʿAbbās's own remark; he is the Companion, and a Companion's own words stay matn (ruling 3 as limited by Ahmed, 2026-11-08)."
+    },
+    {
+      "hadith_id": 675405,
+      "segments": [[0, "chain"], [15, "link"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 321751,
+      "segments": [[0, "chain"], [67, "matn"], [95, "comment"], [99, "chain"], [106, "comment"]]
+    },
+    {
+      "hadith_id": 201043,
+      "segments": [[0, "chain"], [13, "matn"]]
+    },
+    {
+      "hadith_id": 655517,
+      "segments": [[0, "chain"], [15, "link"], [16, "matn"]],
+      "note": "وحديث يرويه (0-1) opens a chain the author gives without his own route to Saʿd, probably inside a list of hadiths. Labelled chain as the chain's opening words; comment would also be defensible if the list is read as the author's own remark."
+    },
+    {
+      "hadith_id": 688104,
+      "segments": [[0, "chain"], [18, "link"], [22, "matn"]]
+    },
+    {
+      "hadith_id": 620923,
+      "segments": [[0, "chain"], [33, "link"], [38, "matn"], [56, "comment"]],
+      "note": "From كذا قال في هذا الحديث (56) to the end is the collector's remark that ʿAlī's rule did not last six years, labelled comment. The dashed gloss يعني سفينة القائل لسعيد بن جمهان (45-50) stays matn under the يعني rule, and so does فذكر خلافة علي ستا (52-55), a summary of the count Safīna gave."
+    },
+    {
+      "hadith_id": 1918,
+      "segments": [[0, "chain"], [13, "link"], [14, "matn"]]
+    },
+    {
+      "hadith_id": 90171,
+      "segments": [[0, "chain"], [71, "link"], [73, "matn"], [100, "comment"], [101, "chain"], [109, "comment"], [111, "chain"]]
+    },
+    {
+      "hadith_id": 495296,
+      "segments": [[0, "chain"], [22, "link"], [26, "matn"], [54, "comment"]],
+      "note": "The matn ends at الناس (53). From فقيل (54) to the end is al-Naḥḥās's own explanation, which starts with no marker such as قال أبو جعفر, so it is labelled comment. The hadiths he quotes inside it without chains (ليس الغني عن كثرة العرض at 97, إنما المحروب at 112, the رقوب hadith at 122, the Salama b. Ṣakhr hadith at 364) serve his argument and stay comment."
+    },
+    {
+      "hadith_id": 196308,
+      "segments": [[0, "chain"], [24, "link"], [26, "matn"], [51, "chain"], [66, "formula"], [68, "matn"], [71, "comment"]]
+    },
+    {
+      "hadith_id": 333662,
+      "segments": [[0, "chain"], [21, "link"], [25, "matn"]]
+    },
+    {
+      "hadith_id": 317586,
+      "segments": [[0, "chain"], [51, "link"], [55, "matn"]]
+    },
+    {
+      "hadith_id": 148568,
+      "segments": [[0, "chain"], [14, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 267569,
+      "segments": [[0, "chain"], [11, "link"], [16, "matn"]]
+    },
+    {
+      "hadith_id": 670787,
+      "segments": [[0, "chain"], [17, "link"], [18, "matn"], [89, "chain"], [100, "link"], [102, "formula"], [103, "chain"], [122, "link"], [124, "formula"]],
+      "note": "عن النبي (100-101 and 122-123) before بمثله is labelled link, since it ties ʿĀʾisha to the Prophet even though a formula, not a matn, follows."
+    },
+    {
+      "hadith_id": 156052,
+      "segments": [[0, "chain"], [13, "link"], [16, "matn"]]
+    },
+    {
+      "hadith_id": 410631,
+      "segments": [[0, "chain"], [33, "link"], [37, "matn"], [47, "chain"], [79, "link"], [82, "matn"], [85, "formula"]]
+    },
+    {
+      "hadith_id": 660873,
+      "segments": [[0, "chain"], [46, "link"], [47, "matn"], [75, "comment"], [90, "chain"], [91, "comment"], [96, "chain"]],
+      "note": "Rule A (2026-11-09): Saḥḥāma's قدم علينا أنس بن مالك واسط (39-45) is chain; فحدثنا (46) is link, and the matn starts at أن (47)."
+    },
+    {
+      "hadith_id": 313236,
+      "segments": [[0, "chain"], [26, "link"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 200727,
+      "segments": [[0, "chain"], [17, "link"], [19, "formula"], [22, "matn"], [26, "formula"], [28, "matn"]],
+      "note": "قال أبو عمران (19-21) and وقال ثابت (26-27) are labelled formula: Ḥammād gives the wording of each of his two joined teachers (four men in Abū ʿImrān's, two in Thābit's) before the text they share from فيعرضون (29). The dataset gives one chain with Thābit and Abū ʿImrān in a row, although both are teachers of Ḥammād."
+    },
+    {
+      "hadith_id": 360729,
+      "segments": [[0, "chain"], [42, "link"], [50, "matn"]]
+    },
+    {
+      "hadith_id": 314447,
+      "segments": [[0, "chain"], [31, "link"], [33, "matn"], [50, "formula"]],
+      "note": "هذا (49) ends the quoted verse سبحان الذي سخر لنا هذا, so it stays matn; الحديث بطوله (50-51) is the closing formula."
+    }
+  ]
+}

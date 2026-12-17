@@ -1,0 +1,120 @@
+{
+  "batch": "batch-011",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 191881,
+      "segments": [[0, "chain"], [24, "link"], [27, "matn"], [36, "comment"]],
+      "note": "Ruling 3 (2026-11-08): قال الزهري: والعوالي من المدينة ... وأحسبه قال: أربعة (36-47), al-Zuhri's note on how far al-Awali lies, with its doubt, is comment."
+    },
+    {
+      "hadith_id": 334773,
+      "segments": [[0, "comment"], [3, "link"], [7, "matn"], [21, "chain"], [55, "formula"], [58, "matn"], [59, "comment"], [61, "chain"], [91, "formula"]],
+      "note": "The entry opens with the author's frame and gives the chain only after the matn. وقال أبو سليمان (0-2) names the collector al-Khattabi introducing his discussion, so comment; في حديث النبي ﷺ قال (3-6) attributes the matn to the Prophet, so link, though no chain precedes it. After the chain, إلا أنه قال (55-57) is formula, الضريد (58) is this chain's own word, matn, and وهو وهم (59-60) is the collector's judgement, comment."
+    },
+    {
+      "hadith_id": 317389,
+      "segments": [[0, "chain"], [39, "matn"]]
+    },
+    {
+      "hadith_id": 87063,
+      "segments": [[0, "chain"], [28, "link"], [31, "matn"]]
+    },
+    {
+      "hadith_id": 197218,
+      "segments": [[0, "chain"], [10, "link"], [14, "matn"]]
+    },
+    {
+      "hadith_id": 73722,
+      "segments": [[0, "chain"], [35, "link"], [43, "matn"], [54, "comment"]]
+    },
+    {
+      "hadith_id": 158627,
+      "segments": [[0, "chain"], [1, "link"], [4, "matn"]],
+      "note": "وبإسناده (0) stands in for the previous entry's whole chain and says nothing about wording, since a full matn of its own follows. It is the entry's only chain material, so it is labelled chain. The spec lists بهذا الإسناد and به as formula, so formula is the alternative reading."
+    },
+    {
+      "hadith_id": 700962,
+      "segments": [[0, "chain"], [31, "matn"]],
+      "note": "Rule B (2026-11-09): قال قال لي أبو هريرة (26-30) is chain; the matn starts at ممن (31), Abū Hurayra's first words, and the exchange that follows stays matn."
+    },
+    {
+      "hadith_id": 344560,
+      "segments": [[0, "chain"], [2, "comment"], [3, "chain"], [20, "link"], [21, "matn"], [41, "comment"], [48, "matn"]],
+      "note": "في الصحيح (2) is Ibn Hajar's note on where Muslim gives the chain, a source, so comment between قال مسلم and حدثنا. يقول (20) after سمعت أبا برزة is labelled link as a lone قال. Ruling 3 (2026-11-08): Shu'ba's framing قال شعبة: ثم لقيته مرة أخرى فقال (41-47) is comment, and the other wording he reports, أو ثلث الليل (48-50), stays matn."
+    },
+    {
+      "hadith_id": 359402,
+      "segments": [[0, "chain"], [36, "matn"], [91, "comment"], [92, "chain"], [95, "comment"], [96, "chain"], [104, "comment"], [105, "chain"], [116, "formula"], [120, "matn"], [129, "comment"], [139, "chain"], [141, "comment"], [146, "chain"], [148, "comment"], [156, "chain"], [159, "comment"], [162, "chain"], [169, "formula"], [172, "comment"], [174, "chain"], [186, "formula"], [187, "comment"]],
+      "note": "Long collector's comment from رواه (91). Cited chains are labelled chain, including جماعة عن عفان (92-94), where جماعة stands for unnamed narrators. The source asides فيما أرى في كتاب الصلاة (141-145) and في كتاب الزكاة (159-161) sit inside cited chains and are labelled comment. فقال (120) after وزاد فيه is read as the Bedouin's verb, matching فقال in the matn (67), so matn; it could instead be the collector's introducer, which would make it formula. The bare name محمد بن إسحاق (136-138) points back at a chain already cited, so comment. مرسلا (187) is a note on the chain, comment. The Companions named at the end (طلحة، أنس) refer to other hadiths with no chain, so comment."
+    },
+    {
+      "hadith_id": 530784,
+      "segments": [[0, "chain"], [14, "link"], [15, "matn"]]
+    },
+    {
+      "hadith_id": 711089,
+      "segments": [[0, "chain"], [20, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 209341,
+      "segments": [[0, "chain"], [26, "link"], [31, "matn"]],
+      "note": "أن رسول الله ﷺ قال له (26-30) is followed by a colon in the source, so the addressee rule (which keeps قال with an addressee only when no colon follows) does not apply; labelled link, and the matn starts at يا عقبة (31)."
+    },
+    {
+      "hadith_id": 518115,
+      "segments": [[0, "chain"], [37, "link"], [38, "matn"]]
+    },
+    {
+      "hadith_id": 159727,
+      "segments": [[0, "chain"], [16, "matn"]],
+      "note": "The chain ends at جابر بن عبد الله (15). يسأل عن المهل (16-18) is the scene in which Abu al-Zubayr heard Jabir, so the matn starts there. Jabir's فقال سمعته ... يقول and the later narrator's aside ثم انتهى أراه يريد النبي ﷺ (19-26) then stay in the matn. They could be read as a link, but that would put a link inside the matn."
+    },
+    {
+      "hadith_id": 265809,
+      "segments": [[0, "chain"], [10, "link"], [11, "matn"]]
+    },
+    {
+      "hadith_id": 97382,
+      "segments": [[0, "chain"], [24, "matn"], [40, "comment"], [57, "chain"], [74, "link"], [77, "formula"]],
+      "note": "عن رسول الله ﷺ (74-76) is labelled link although a formula (بهذا الحديث) follows instead of a matn. Ruling 3 (2026-11-08): قال سعيد: وكان يفسر مقسم ... فنصف دينار (40-56), Miqsam's explanation passed on by Sa'id, is comment."
+    },
+    {
+      "hadith_id": 49183,
+      "segments": [[0, "chain"], [13, "link"], [17, "matn"], [33, "formula"], [36, "matn"]],
+      "note": "عبد الوهاب is one of the two joined teachers, so قال عبد الوهاب (33-35) is labelled formula and شك هشام (36-37) is his chain's own words, matn. The shared matn ends at 32 because Azhar's chain does not carry the remark."
+    },
+    {
+      "hadith_id": 129500,
+      "segments": [[0, "chain"], [51, "matn"], [80, "comment"], [81, "chain"], [83, "comment"], [85, "chain"]],
+      "note": "In رواه البخاري ومسلم في الصحيحين عن أبي موسى عن محمد بن أبي عدي, the source words في الصحيحين (83-84) sit inside the cited chain and are labelled comment. Rules A and B (2026-11-09): the scene at Ibn ʿAbbās's, where people said ك ف ر is written between the Dajjāl's eyes, through فقال ابن عباس رضي الله عنه (30-50), is chain; the matn starts at لم (51)."
+    },
+    {
+      "hadith_id": 363460,
+      "segments": [[0, "chain"], [42, "link"], [46, "matn"]]
+    },
+    {
+      "hadith_id": 318783,
+      "segments": [[0, "chain"], [40, "link"], [44, "matn"]]
+    },
+    {
+      "hadith_id": 532743,
+      "segments": [[0, "chain"], [14, "link"], [16, "matn"], [33, "chain"], [68, "link"], [70, "formula"], [71, "chain"], [92, "link"], [94, "chain"], [129, "link"], [131, "formula"]],
+      "note": "The page markers 18 (1, 5) take the chain label of the words around them. عن النبي ﷺ (68-69, 92-93) and سمعت النبي ﷺ (129-130) are labelled link although a formula or a new chain follows instead of a matn."
+    },
+    {
+      "hadith_id": 94045,
+      "segments": [[0, "chain"], [67, "link"], [68, "matn"]]
+    },
+    {
+      "hadith_id": 201082,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"]],
+      "note": "شك عبيد الله (13-15) is the collector's note that his teacher was unsure of the narrator's name. It is kept as chain, as a note inside the chain, but it could be read as comment."
+    },
+    {
+      "hadith_id": 424158,
+      "segments": [[0, "chain"], [3, "matn"]],
+      "note": "The entry continues an earlier one and gives no chain of its own. وقال ابن عباس (0-2) is the only attribution and is labelled chain. The matn starts at قد كان عمر يقول بعض ذلك (3), since Umar, the last narrator, is named in Ibn Abbas's account. ثم حدث ابن عباس فقال (9-13) is the earlier narrator's frame and stays in the matn."
+    }
+  ]
+}

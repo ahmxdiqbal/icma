@@ -1,0 +1,114 @@
+{
+  "batch": "batch-075",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 358067,
+      "segments": [[0, "chain"], [58, "link"], [59, "matn"]]
+    },
+    {
+      "hadith_id": 487811,
+      "segments": [[0, "chain"], [16, "link"], [20, "matn"]]
+    },
+    {
+      "hadith_id": 154990,
+      "segments": [[0, "chain"], [39, "link"], [48, "matn"]],
+      "note": "Rule A (2026-11-09): Shurayḥ's question to ʿĀʾisha, her sending him to ʿAlī and his question to ʿAlī (17-38) are chain. By rule C, ʿAlī's words open with the Prophet speaking (كان رسول الله ﷺ يقول), so the link runs from فقال through يقول (39-47) and the matn starts at يوم (48)."
+    },
+    {
+      "hadith_id": 390309,
+      "segments": [[0, "chain"], [20, "link"], [24, "matn"], [39, "chain"], [55, "link"], [58, "formula"], [62, "matn"]],
+      "note": "Words 20-23 (قال سمعت رسول الله) are labelled link and the matn starts at يمد (24), treating سمعت رسول الله ﷺ like the listed link سمعت رسول الله ﷺ يقول although an action, not speech, follows. The alternative is link on قال (20) alone and matn from سمعت (21)."
+    },
+    {
+      "hadith_id": 285581,
+      "segments": [[0, "chain"], [35, "link"], [39, "matn"]]
+    },
+    {
+      "hadith_id": 318277,
+      "segments": [[0, "chain"], [83, "link"], [87, "matn"]]
+    },
+    {
+      "hadith_id": 490253,
+      "segments": [[0, "chain"], [34, "link"], [38, "matn"]]
+    },
+    {
+      "hadith_id": 16141,
+      "segments": [[0, "chain"], [30, "link"], [31, "matn"], [117, "comment"]]
+    },
+    {
+      "hadith_id": 557160,
+      "segments": [[0, "matn"]],
+      "note": "The text gives no chain (the dataset's chains end in irsal at Umar b. Abd al-Aziz), so every word is matn. The gloss جز الراس واللحيه (2-4) reads as the speaker's own explanation of المثله, not the collector's, and فان رسول الله نهي عن المثله (5-10) is the speaker's citation inside his own words, so it is not split off as a link."
+    },
+    {
+      "hadith_id": 319364,
+      "segments": [[0, "chain"], [91, "link"], [95, "matn"], [107, "comment"]]
+    },
+    {
+      "hadith_id": 319047,
+      "segments": [[0, "chain"], [14, "link"], [15, "matn"]]
+    },
+    {
+      "hadith_id": 309012,
+      "segments": [[0, "chain"], [136, "link"], [137, "matn"], [186, "comment"], [190, "chain"], [192, "comment"], [194, "chain"], [199, "comment"], [205, "chain"], [206, "comment"], [214, "chain"], [218, "comment"], [220, "chain"], [221, "comment"], [225, "chain"], [232, "comment"], [233, "chain"], [244, "comment"]],
+      "note": "Words 1-6 (اعلي من هذه الروايه بثلاث درجات) are the collector's remark on how high the chain is; labelled chain with the other descriptions of transmission inside the chain (في كتابه الينا، قراءه عليه، اجازه منهما), with comment as the alternative. In the closing comment the cited chains the entry does not otherwise give are chain: الامام احمد (190-191) with عن حجاج بن محمد هذا (194-198); مسلم (205) with عن سريج بن يونس (214-217), taking مسلم as chain although his sentence is وانفرد مسلم باخراجه دون البخاري; النسائي (220) with كلاهما عن هارون بن عبد الله الحمال (225-231); and النسائي ويوسف بن سعيد بن مسلم ثلاثتهم عن حجاج بن محمد (233-243). The source words (في مسنده، في التوبه من صحيحه، في التفسير من سننه) stay comment, and so does وزاد (232), because it adds a teacher, not wording."
+    },
+    {
+      "hadith_id": 154732,
+      "segments": [[0, "chain"], [25, "link"], [26, "matn"]],
+      "note": "قال زيد (33-34) and وقال ابن عباس (40-42) are not split off as one teacher's partial wording although Zayd and Ibn Abbas are the two joined last narrators: they are the people of the story (their disagreement, the Ansar, Umm Sulaym), so 26-98 is all the shared matn."
+    },
+    {
+      "hadith_id": 6605,
+      "segments": [[0, "chain"], [12, "link"], [13, "matn"]]
+    },
+    {
+      "hadith_id": 494027,
+      "segments": [[0, "chain"], [24, "link"], [26, "matn"]]
+    },
+    {
+      "hadith_id": 667420,
+      "segments": [[0, "chain"], [11, "link"], [15, "matn"]]
+    },
+    {
+      "hadith_id": 421521,
+      "segments": [[0, "chain"], [38, "link"], [46, "matn"]]
+    },
+    {
+      "hadith_id": 314325,
+      "segments": [[0, "chain"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 145680,
+      "segments": [[0, "chain"], [38, "link"], [42, "matn"], [57, "comment"], [78, "chain"], [108, "formula"], [116, "comment"], [118, "chain"], [124, "comment"]],
+      "note": "Ibn Khuzayma's judgement هذا خطا ... من قول ابن عباس (57-69) and قاله ابو بكر محمد بن اسحاق بن خزيمه (70-77) are comment although Ibn Khuzayma is a narrator in the second chain: it is a grading, not part of the hadith. The second chain starts at فيما (78), read like كما قد حدثنا. فذكر الحديث وذكر عقيبه كلام ابن خزيمه هذا (108-115) is formula because it says what that chain gave (the hadith, then Ibn Khuzayma's remark); comment is the alternative for وذكر عقيبه ... هذا (110-115). In وقد رواه سعيد بن منصور وغيره عن سفيان موقوفا the cited chain (118-123) is chain and موقوفا is comment."
+    },
+    {
+      "hadith_id": 92905,
+      "segments": [[0, "chain"], [56, "link"], [60, "matn"]]
+    },
+    {
+      "hadith_id": 26703,
+      "segments": [[0, "chain"], [17, "link"], [18, "matn"]]
+    },
+    {
+      "hadith_id": 81089,
+      "segments": [[0, "chain"], [34, "link"], [42, "matn"], [55, "comment"]]
+    },
+    {
+      "hadith_id": 366532,
+      "segments": [[0, "chain"], [32, "link"], [33, "matn"], [92, "chain"], [118, "formula"], [121, "comment"], [122, "chain"], [123, "comment"], [125, "chain"]],
+      "note": "ثم تكلم ابو الزبير بشيء لم افهمه فسالت ياسين الزيات عما قال فقال اعملوا فكل ميسر (76-91) is Zuhayr's remark passed on with the hadith and stays matn. It names Yasin al-Zayyat as the source of the last words, but as narrative with no transmission words, so no chain starts there."
+    },
+    {
+      "hadith_id": 665433,
+      "segments": [[0, "chain"], [87, "link"], [88, "matn"], [138, "comment"]],
+      "note": "Rule A (2026-11-09): Shurayḥ's question to ʿĀʾisha (76-86) is chain; فقالت (87) is link, and the matn starts at لم (88). In the source note اخرجاه من حديث مالك بن مغول نحوه وهذا اتم (138-146), نحوه stays comment, not formula: no chain is cited there (مالك بن مغول points back at the entry's own chain), so it ties no chain of the entry to another chain's wording."
+    },
+    {
+      "hadith_id": 707667,
+      "segments": [[0, "chain"], [16, "link"], [20, "matn"]]
+    }
+  ]
+}

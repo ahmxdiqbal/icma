@@ -1,0 +1,113 @@
+{
+  "batch": "batch-009",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 387573,
+      "segments": [[0, "chain"], [17, "link"], [18, "matn"], [27, "chain"], [41, "link"], [43, "formula"]]
+    },
+    {
+      "hadith_id": 82744,
+      "segments": [[0, "chain"], [34, "link"], [35, "matn"], [98, "chain"], [162, "formula"], [164, "chain"], [177, "formula"]]
+    },
+    {
+      "hadith_id": 384095,
+      "segments": [[0, "chain"], [28, "link"], [29, "matn"], [58, "chain"], [78, "link"], [80, "formula"]]
+    },
+    {
+      "hadith_id": 558946,
+      "segments": [[0, "chain"], [41, "link"], [44, "matn"]]
+    },
+    {
+      "hadith_id": 68453,
+      "segments": [[0, "chain"], [29, "link"], [33, "matn"]]
+    },
+    {
+      "hadith_id": 366609,
+      "segments": [[0, "chain"], [32, "link"], [35, "matn"], [64, "comment"], [76, "chain"]],
+      "note": "In al-Bayhaqi's comment, نافع عن ابن عمر (76-79) is labelled chain: a chain he cites that the entry does not otherwise give. صالح بن كيسان (70-72) stays comment because it points back at the entry's own chain."
+    },
+    {
+      "hadith_id": 691453,
+      "segments": [[0, "chain"], [17, "matn"]],
+      "note": "The matn starts at ذكر (17): Ibn Mas'ud 'mentioned' Surat al-Mulk and then قال: هي المانعة. ذكر could instead be read as a link verb, like a lone قال, putting the start at تبارك (18)."
+    },
+    {
+      "hadith_id": 318468,
+      "segments": [[0, "chain"], [32, "link"], [36, "matn"]]
+    },
+    {
+      "hadith_id": 42133,
+      "segments": [[0, "chain"], [37, "link"], [38, "matn"]],
+      "note": "Rule A (2026-11-09): Mujāhid's visit to Ibn ʿUmar with ʿUrwa and their question (10-36) are chain; فقال (37) is link, and the matn starts at Ibn ʿUmar's بدعة (38). ʿĀʾisha's reply stays matn, inside the dialogue."
+    },
+    {
+      "hadith_id": 419267,
+      "segments": [[0, "chain"], [30, "matn"]]
+    },
+    {
+      "hadith_id": 423997,
+      "segments": [[0, "chain"], [35, "link"], [43, "matn"]]
+    },
+    {
+      "hadith_id": 413123,
+      "segments": [[0, "chain"], [25, "matn"], [70, "chain"], [111, "link"], [114, "formula"]]
+    },
+    {
+      "hadith_id": 197303,
+      "segments": [[0, "chain"], [57, "link"], [58, "matn"], [66, "formula"]],
+      "note": "وذكر خطبة النبي ﷺ بطولها، وذكر ذلك فيها (66-72) is labelled formula: the collector says the chain goes on with the whole sermon, and that the saying this entry is cited for is in it. The second half could be read as comment."
+    },
+    {
+      "hadith_id": 198747,
+      "segments": [[0, "chain"], [11, "link"], [14, "matn"]]
+    },
+    {
+      "hadith_id": 311976,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 403430,
+      "segments": [[0, "chain"], [21, "link"], [25, "matn"]]
+    },
+    {
+      "hadith_id": 167141,
+      "segments": [[0, "chain"], [18, "matn"], [96, "chain"], [124, "link"], [126, "formula"], [127, "comment"]]
+    },
+    {
+      "hadith_id": 707040,
+      "segments": [[0, "chain"], [30, "link"], [31, "matn"], [97, "comment"]]
+    },
+    {
+      "hadith_id": 703775,
+      "segments": [[0, "chain"], [44, "matn"]]
+    },
+    {
+      "hadith_id": 367478,
+      "segments": [[0, "chain"], [76, "link"], [79, "matn"], [103, "comment"], [104, "chain"]]
+    },
+    {
+      "hadith_id": 357620,
+      "segments": [[0, "comment"], [9, "chain"], [48, "link"], [49, "matn"], [97, "comment"], [160, "chain"], [248, "formula"], [253, "chain"], [266, "link"], [267, "matn"], [275, "chain"], [330, "link"], [331, "matn"], [339, "formula"], [342, "comment"], [351, "chain"], [389, "link"], [391, "formula"]],
+      "note": "The three ورواه ... عن إسماعيل headings (0-8, 97-159, 342-350) are al-Daraqutni naming the students whose chains he gives in full right after, so they are labelled comment as names pointing at the entry's own chains. حديث بعضهم نحو حديث بعض (248-252) is a formula in the middle of a chain; the chain resumes at كلهم (253)."
+    },
+    {
+      "hadith_id": 666619,
+      "segments": [[0, "chain"], [22, "matn"]]
+    },
+    {
+      "hadith_id": 16532,
+      "segments": [[0, "chain"], [19, "link"], [20, "matn"], [27, "formula"], [29, "matn"], [34, "formula"], [36, "matn"], [43, "formula"], [45, "matn"], [47, "formula"], [49, "matn"]]
+    },
+    {
+      "hadith_id": 308225,
+      "segments": [[0, "chain"], [92, "link"], [95, "matn"], [115, "comment"], [180, "chain"], [214, "formula"], [215, "comment"]],
+      "note": "عاليا بثلاث درجات (1-3), Ibn Jama'a's remark that his chain is three steps shorter, is labelled chain with the transmission phrase it qualifies; it could be read as comment, like ووقع لنا عاليا (215-217). In the comment, ابن ماجه and the chain he is cited with (180-213) are chain and the closing به (214) is formula; the names after تفرد به (137-150) stay comment because they point back at the entry's own chain."
+    },
+    {
+      "hadith_id": 311014,
+      "segments": [[0, "chain"], [11, "link"], [19, "matn"]],
+      "note": "Rule C (2026-11-09): the setting وهو مستقبل المشرق (15-17) and يقول (18) join the link, which runs from أنه (11); the matn starts at ألا (19), although the Prophet facing east is what gives ها هنا its meaning."
+    }
+  ]
+}

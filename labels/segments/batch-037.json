@@ -1,0 +1,117 @@
+{
+  "batch": "batch-037",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 368658,
+      "segments": [[0, "chain"], [57, "link"], [77, "matn"]],
+      "note": "على المنبر (55-56) is labelled chain as a note on the last narrator. Rule C (2026-11-09): the link runs from يقول (57) to the Prophet's first word, so it takes the setting في هذا اليوم عام الأول, Abū Bakr's weeping and his second ثم قال سمعت رسول الله ﷺ يقول (62-76); the matn starts at لم (77)."
+    },
+    {
+      "hadith_id": 690920,
+      "segments": [[0, "chain"], [13, "link"], [14, "matn"]]
+    },
+    {
+      "hadith_id": 366314,
+      "segments": [[0, "chain"], [30, "link"], [34, "matn"]]
+    },
+    {
+      "hadith_id": 544986,
+      "segments": [[0, "chain"], [18, "matn"], [49, "chain"]],
+      "note": "A bare أنه (18) opens Mahmud's story, so the matn starts there; وذكر محمود ... خمس سنين (35-48) stays matn as a narrator's remark. The second chain (49-73) gets no words: the entry stops after وكان قد أدرك النبي ﷺ (66-73), labelled chain as a note on Sahl b. Sa'd. Sahl's words are missing, perhaps in the next entry."
+    },
+    {
+      "hadith_id": 700420,
+      "segments": [[0, "chain"], [34, "link"], [38, "matn"]]
+    },
+    {
+      "hadith_id": 367383,
+      "segments": [[0, "chain"], [43, "matn"]]
+    },
+    {
+      "hadith_id": 398920,
+      "segments": [[0, "chain"], [45, "link"], [46, "matn"], [163, "comment"], [179, "chain"], [184, "comment"], [187, "formula"], [188, "matn"], [197, "comment"]],
+      "note": "Sufyan's chain in the comment (179-183) is not in the dataset; هذا الحديث الأخير (184-186) is comment, وقال (187) formula, and the variant wording given for Sufyan (188-196) matn. The glosses وأراد بالشجاع الحية and والتلمظ ... (197-209) read as the collector's, so comment."
+    },
+    {
+      "hadith_id": 308377,
+      "segments": [[0, "chain"], [115, "link"], [119, "matn"], [140, "comment"], [141, "chain"], [143, "comment"], [147, "chain"], [151, "comment"], [156, "chain"], [157, "comment"], [161, "chain"], [162, "comment"], [166, "chain"], [175, "comment"]]
+    },
+    {
+      "hadith_id": 360330,
+      "segments": [[0, "chain"], [50, "link"], [53, "matn"], [70, "comment"], [71, "chain"], [76, "formula"], [78, "matn"]],
+      "note": "In the comment رواه حاتم وأبو ضمرة عن موسى وقال فيه ..., وقال فيه (76-77) is labelled formula and the words it quotes (78-81) matn, as for وقال فلان في حديثه."
+    },
+    {
+      "hadith_id": 91951,
+      "segments": [[0, "chain"], [82, "link"], [83, "matn"], [145, "formula"], [147, "comment"], [148, "chain"]]
+    },
+    {
+      "hadith_id": 308453,
+      "segments": [[0, "chain"], [39, "link"], [42, "matn"]],
+      "note": "The opening به (0) points back to the previous entry's chain down to Ibn Abi Thabit. It stands in for chain links, not for wording, so it is labelled chain rather than formula."
+    },
+    {
+      "hadith_id": 367266,
+      "segments": [[0, "chain"], [21, "formula"], [23, "chain"], [50, "link"], [51, "matn"], [67, "chain"], [80, "formula"], [85, "matn"]]
+    },
+    {
+      "hadith_id": 28914,
+      "segments": [[0, "chain"], [33, "link"], [37, "matn"], [44, "formula"], [48, "matn"]]
+    },
+    {
+      "hadith_id": 661137,
+      "segments": [[0, "chain"], [60, "link"], [64, "matn"], [69, "comment"]]
+    },
+    {
+      "hadith_id": 117863,
+      "segments": [[0, "chain"], [36, "link"], [38, "matn"], [60, "chain"], [82, "formula"], [83, "comment"]],
+      "note": "غير مرفوع (83-84) after نحوه is labelled comment: it says the chain stops at ʿUmar instead of describing the wording."
+    },
+    {
+      "hadith_id": 391723,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"], [37, "chain"], [59, "link"], [61, "formula"]],
+      "note": "عن النبي ﷺ (59-60) is labelled link although a formula (مثل ذلك) follows instead of a matn."
+    },
+    {
+      "hadith_id": 340321,
+      "segments": [[0, "chain"], [38, "link"], [39, "matn"], [151, "chain"], [180, "formula"]]
+    },
+    {
+      "hadith_id": 390394,
+      "segments": [[0, "chain"], [20, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 364412,
+      "segments": [[0, "chain"], [38, "link"], [42, "matn"]]
+    },
+    {
+      "hadith_id": 559067,
+      "segments": [[0, "chain"], [45, "link"], [48, "matn"]]
+    },
+    {
+      "hadith_id": 37588,
+      "segments": [[0, "chain"], [16, "matn"]]
+    },
+    {
+      "hadith_id": 664943,
+      "segments": [[0, "chain"], [74, "link"], [75, "matn"], [230, "comment"]],
+      "note": "Ruling 3 (2026-11-08): قال الحسن ففعل رحمه الله (230-234), al-Ḥasan's own remark after Qays's account ends, is comment."
+    },
+    {
+      "hadith_id": 413401,
+      "segments": [[0, "chain"], [18, "link"], [23, "matn"]],
+      "note": "Ruling 2 (2026-11-08): قال لنسائه (21-22) is link, as the people the Prophet speaks to, and the matn starts at هذه (23)."
+    },
+    {
+      "hadith_id": 110724,
+      "segments": [[0, "chain"], [17, "link"], [18, "matn"], [35, "chain"], [53, "link"], [55, "formula"]],
+      "note": "عن النبي ﷺ (53-54) is labelled link although a formula (مثل ذلك) follows instead of a matn."
+    },
+    {
+      "hadith_id": 518584,
+      "segments": [[0, "chain"], [42, "link"], [44, "matn"]],
+      "note": "قال: وأحسبه قال في المغرب والعشاء مثل ذلك (81-88) is a narrator's remark passed on with the hadith, so matn; its مثل ذلك belongs to the narrator, not to a collector's formula."
+    }
+  ]
+}

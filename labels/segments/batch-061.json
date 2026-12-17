@@ -1,0 +1,116 @@
+{
+  "batch": "batch-061",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 542,
+      "segments": [[0, "chain"], [18, "link"], [22, "matn"], [27, "chain"], [44, "formula"], [45, "chain"], [62, "link"], [64, "formula"]]
+    },
+    {
+      "hadith_id": 413540,
+      "segments": [[0, "chain"], [22, "link"], [24, "matn"]],
+      "note": "وذكر ما قد (0-2) is al-Ṭaḥāwī's lead-in to the chain, read like كما قد حدثنا, so it is labelled chain. comment would also be defensible."
+    },
+    {
+      "hadith_id": 351236,
+      "segments": [[0, "chain"], [21, "link"], [23, "matn"]],
+      "note": "In أن النبي ﷺ قال يوم فتح مكة: the colon comes after the time phrase, so قال (23) stays in the matn, by analogy with قال لمعاوية; the link is أن النبي ﷺ (21-22)."
+    },
+    {
+      "hadith_id": 360901,
+      "segments": [[0, "chain"], [44, "link"], [55, "matn"], [69, "comment"], [72, "chain"], [76, "comment"]],
+      "note": "Ruling 2 (2026-11-08): قال لرجل من أسلم (51-54), the person the Prophet speaks to, is link; the matn starts at لو (55)."
+    },
+    {
+      "hadith_id": 564550,
+      "segments": [[0, "chain"], [34, "link"], [35, "matn"]]
+    },
+    {
+      "hadith_id": 51830,
+      "segments": [[0, "chain"], [20, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 197606,
+      "segments": [[0, "chain"], [37, "link"], [41, "matn"]]
+    },
+    {
+      "hadith_id": 315762,
+      "segments": [[0, "chain"], [41, "link"], [58, "matn"]],
+      "note": "Rule C (2026-11-09): the link runs from عن النبي (41) to the Prophet's first word, so the verse he explains, في قوله عز وجل ... قال (43-57), joins it; the matn starts at اللمة (58)."
+    },
+    {
+      "hadith_id": 494712,
+      "segments": [[0, "chain"], [21, "matn"], [58, "chain"], [77, "formula"], [78, "chain"], [111, "formula"], [115, "matn"], [118, "chain"], [147, "formula"]]
+    },
+    {
+      "hadith_id": 328714,
+      "segments": [[0, "chain"], [13, "link"], [16, "matn"]]
+    },
+    {
+      "hadith_id": 191687,
+      "segments": [[0, "matn"]],
+      "note": "The text has no chain words although the dataset lists two chains; it reads as the tail of a longer matn. All words are matn: وكان النبي ﷺ opens a story, so it is not a link."
+    },
+    {
+      "hadith_id": 321613,
+      "segments": [[0, "chain"], [60, "link"], [64, "matn"], [79, "comment"], [80, "chain"], [90, "formula"], [91, "comment"], [95, "chain"], [110, "formula"]],
+      "note": "باسنادهم المتقدم الي (23-25) stands in for the narrators between the collector's four teachers and Bibi bint ʿAbd al-Ṣamad, and the chain goes on to its own matn, so it is labelled chain, not formula. In the closing comment the cited chains through al-Bukhārī and Muslim are chain and each closing به (90, 110) is formula."
+    },
+    {
+      "hadith_id": 52073,
+      "segments": [[0, "chain"], [18, "comment"], [22, "chain"], [27, "link"], [32, "matn"]],
+      "note": "لم يذكر أيوب النبي ﷺ (18-21) is a remark on the first chain (Ayyūb did not name the Prophet) placed between the two joined chains. It is labelled comment, so وهشام عن محمد عن سلمان (22-26) starts a new chain segment."
+    },
+    {
+      "hadith_id": 548486,
+      "segments": [[0, "chain"], [46, "link"], [47, "matn"]]
+    },
+    {
+      "hadith_id": 197232,
+      "segments": [[0, "chain"], [9, "link"], [12, "matn"]]
+    },
+    {
+      "hadith_id": 161322,
+      "segments": [[0, "chain"], [16, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 359972,
+      "segments": [[0, "chain"], [30, "link"], [31, "matn"]]
+    },
+    {
+      "hadith_id": 395846,
+      "segments": [[0, "chain"], [52, "link"], [53, "matn"], [86, "comment"], [92, "chain"], [102, "formula"], [103, "matn"], [143, "comment"], [144, "chain"], [146, "link"], [147, "matn"]],
+      "note": "قال (102) after Muslim's cited chain introduces the words given for that chain, which start partway through the hadith, so it is labelled formula (the قال of the partial-wording rule) rather than link. In ويروى عن عائشة قالت (143-146), ويروى is comment, عن عائشة chain and قالت link; the words quoted after it are matn, as for any chain the collector cites with words."
+    },
+    {
+      "hadith_id": 114982,
+      "segments": [[0, "chain"], [77, "link"], [82, "matn"], [92, "formula"]],
+      "note": "وكانت ممن بايع النبي ﷺ تحت الشجرة (32-37) is a note on Umm Farwa that ends at ح rather than at the link; it is labelled chain as a note on the last narrator."
+    },
+    {
+      "hadith_id": 236331,
+      "segments": [[0, "chain"], [14, "link"], [15, "matn"], [27, "chain"], [39, "link"], [41, "formula"], [42, "comment"]]
+    },
+    {
+      "hadith_id": 704863,
+      "segments": [[0, "chain"], [45, "link"], [47, "matn"]]
+    },
+    {
+      "hadith_id": 514129,
+      "segments": [[0, "chain"], [44, "link"], [48, "matn"]]
+    },
+    {
+      "hadith_id": 261745,
+      "segments": [[0, "chain"], [15, "link"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 576691,
+      "segments": [[0, "chain"], [93, "comment"], [96, "chain"], [113, "comment"], [116, "chain"], [118, "link"], [121, "matn"], [177, "formula"], [180, "matn"]],
+      "note": "زاد ابن حمدان (93-95) and زاد ابن المقرئ (113-115) are the collector's notes on which of his teachers added a name (ابن عمرو, ابن مالك). They are labelled comment so that ابن حمدان and ابن المقرئ are not read as links in the chain at that point; the added names and قالا القواريري stay chain. وفي حديث القواريري (177-179) is formula and ثم أخذ (180-181) is the matn given for that chain."
+    },
+    {
+      "hadith_id": 134198,
+      "segments": [[0, "chain"], [40, "link"], [41, "matn"]]
+    }
+  ]
+}

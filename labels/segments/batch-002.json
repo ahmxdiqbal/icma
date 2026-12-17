@@ -1,0 +1,119 @@
+{
+  "batch": "batch-002",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-10-20",
+  "entries": [
+    {
+      "hadith_id": 118436,
+      "segments": [[0, "chain"], [51, "matn"]],
+      "note": "Rule A (2026-11-09): the shaykh's account of Ibn ʿAbbās in Basra writing to Abū Mūsā, through فكتب إليه أبو موسى (25-50), is chain; the matn starts at إني (51)."
+    },
+    {
+      "hadith_id": 366240,
+      "segments": [[0, "chain"], [34, "link"], [40, "matn"], [88, "comment"], [89, "chain"], [90, "comment"], [92, "chain"], [94, "comment"], [97, "chain"], [100, "formula"], [103, "matn"], [105, "comment"], [111, "formula"], [113, "chain"], [121, "matn"]],
+      "note": "Bayhaqi's comment (88-125) cites other chains. Following the rule for chains in a comment, the names and transmission words of each cited chain are chain: مسلم (89) as the first person of Muslim's chain, عن قتيبه (92-93), جرير عن عماره (97-99) and ابي صالح وهمام بن منبه عن ابي هريره (113-120). الا انه قال (100-102) and وفي حديث (111-112) are formula, and the words each gives for its chain (103-104, 121-125) are matn. عبد الواحد in the grading remark (105-110) stays comment because it points back at the entry's own chain. Labelling مسلم as comment, as in a bare رواه مسلم, would also be defensible."
+    },
+    {
+      "hadith_id": 203704,
+      "segments": [[0, "chain"], [24, "link"], [26, "matn"], [56, "comment"], [61, "chain"], [69, "comment"], [71, "chain"], [76, "formula"], [80, "comment"]],
+      "note": "قال وقد روي هذا الحديث ... (56-79) is al-Shafi'i's own comment. غير سفيان بن عيينه (61-64) is labelled chain because it stands for the unnamed narrator at the head of the cited chain, though Sufyan himself is not in that chain. بهذه القصه او معناها (76-79) is labelled formula, like بمعناه. اخرج الحديثين من كتاب الرهون والاجارات (80-85) is a later editor's note on where the two hadiths come from."
+    },
+    {
+      "hadith_id": 658969,
+      "segments": [[0, "chain"], [44, "link"], [45, "matn"]],
+      "note": "قال محمد هي اخت ابن شداد لامه (65-71) stays matn. محمد is Muhammad b. Abd al-Rahman b. Abi Layla, a narrator in the chain, and his remark about the last narrator is passed on with the hadith."
+    },
+    {
+      "hadith_id": 171835,
+      "segments": [[0, "chain"], [15, "matn"]]
+    },
+    {
+      "hadith_id": 333598,
+      "segments": [[0, "chain"], [32, "link"], [33, "matn"], [129, "chain"], [175, "link"]],
+      "note": "The entry ends with two chains joined at Hisham al-Dastuwai (129-176) and no matn after them. The closing عن النبي (175-176) is labelled link although no matn follows."
+    },
+    {
+      "hadith_id": 676411,
+      "segments": [[0, "chain"], [22, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 89757,
+      "segments": [[0, "chain"], [68, "link"], [71, "matn"], [77, "formula"], [80, "matn"], [81, "comment"], [82, "chain"]],
+      "note": "قال ابو الوليد (77-79) is formula and السلاح (80) is matn: the collector gives Abu al-Walid's word in place of السيف, and Abu al-Walid is the narrator shared by the first two chains joined by ح. In رواه مسلم عن ابي بكر وابن نمير عن مصعب, رواه (81) is comment and the cited chain from مسلم (82-89) is chain."
+    },
+    {
+      "hadith_id": 472150,
+      "segments": [[0, "chain"], [13, "link"], [14, "matn"]]
+    },
+    {
+      "hadith_id": 311463,
+      "segments": [[0, "chain"], [9, "link"], [14, "matn"]],
+      "note": "بلغنا (10) is labelled link with the words around it (9-13): it is how al-Zuhri ties himself to the Prophet without naming a narrator."
+    },
+    {
+      "hadith_id": 359080,
+      "segments": [[0, "chain"], [34, "link"], [37, "matn"], [53, "formula"]]
+    },
+    {
+      "hadith_id": 478683,
+      "segments": [[0, "chain"], [23, "link"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 98656,
+      "segments": [[0, "chain"], [22, "link"], [23, "matn"], [49, "comment"]],
+      "note": "وفي الباب عن انس وعائشه (49-53) is labelled comment. It names other hadiths on the same topic, not chains of this hadith, so عن انس وعائشه is not chain."
+    },
+    {
+      "hadith_id": 146601,
+      "segments": [[0, "chain"], [16, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 490047,
+      "segments": [[0, "chain"], [15, "matn"]],
+      "note": "قال انس فاخبرني ابو طلحه انه (90-95) stays matn. Anas names Abu Talha as his source for the end of the story; this does not add a chain for the whole hadith, and the dataset chain ends at Anas. ان (15) stays in the matn because no link to the Prophet follows it."
+    },
+    {
+      "hadith_id": 70892,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 98612,
+      "segments": [[0, "chain"], [25, "link"], [29, "matn"], [44, "comment"]]
+    },
+    {
+      "hadith_id": 519067,
+      "segments": [[0, "chain"], [34, "link"], [35, "matn"]]
+    },
+    {
+      "hadith_id": 359427,
+      "segments": [[0, "chain"], [69, "link"], [70, "matn"], [124, "comment"], [139, "chain"], [140, "comment"], [150, "chain"], [165, "comment"], [199, "chain"], [202, "link"], [204, "formula"], [206, "matn"], [208, "comment"]],
+      "note": "Ibn Manda's comment runs from 124 to the end, with cited chains inside it. قوله ثم فسرها ... مقرونا (124-149) discusses which chains carry the words ثم فسرها; it is labelled comment because no formula fits a discussion this long. Names in it that point back at the entry's own chains (عباد، ابو عيسي، قتيبه، محمد بن يعقوب، مسدد عن حماد) stay comment; السراج (139) is chain because it heads a chain not given in the entry. The chain for Qutayba's praise of Abbad (150-164) is chain and the praise itself (165-197) is comment. In رواه ابو سعيد الخدري عن النبي وزاد فيه وصوم رمضان, ابو سعيد الخدري is chain, عن النبي is link, وزاد فيه is formula and وصوم رمضان is matn."
+    },
+    {
+      "hadith_id": 487719,
+      "segments": [[0, "chain"], [10, "link"], [14, "matn"]]
+    },
+    {
+      "hadith_id": 372453,
+      "segments": [[0, "chain"], [55, "formula"], [57, "chain"], [60, "link"], [64, "matn"]],
+      "note": "فذكر الحديث (55-56) is a formula where Bayhaqī skips part of the story. Rules A, B and C (2026-11-09): Ibn al-Daylamī's visit, قال دخلت على عبد الله بن عمرو بن العاص (46-54), and قال عبد الله (57-59) are chain; سمعت رسول الله يقول (60-63) is link and the matn starts at من (64)."
+    },
+    {
+      "hadith_id": 708229,
+      "segments": [[0, "chain"], [50, "link"], [55, "matn"]]
+    },
+    {
+      "hadith_id": 199709,
+      "segments": [[0, "chain"], [36, "link"], [37, "matn"]],
+      "note": "Rule A (2026-11-09): Sulaym's account of ʿAmr b. ʿAbasa with Shuraḥbīl b. al-Simṭ, who asks him for a hadith (12-35), is chain; قال (36) is link and the matn starts at نعم (37), ʿAmr's first words. The exchange after the hadith stays matn."
+    },
+    {
+      "hadith_id": 659247,
+      "segments": [[0, "chain"], [28, "link"], [33, "matn"]]
+    },
+    {
+      "hadith_id": 307860,
+      "segments": [[0, "chain"], [100, "link"], [104, "matn"], [115, "comment"], [119, "chain"], [142, "comment"]],
+      "note": "وفي وليد هذا يجتمعان (30-33) is a note on two narrators set inside the chain; it is labelled chain so the chain stays one segment. قال ابو الفضل (115-118) starts a comment: Abu al-Fadl is a narrator in the chain, but his words are a later scholar's note on Muslim's chains, not a remark passed on with the hadith. The cited chains from مسلم to عبيد الله (119-141) are chain, and فكان شيخنا سمعه من مسلم (142-146) is comment."
+    }
+  ]
+}

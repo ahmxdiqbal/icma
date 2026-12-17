@@ -1,0 +1,31 @@
+{
+  "batch": "batch-019",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {"hadith_id": 700930, "segments": [[0, "chain"], [45, "link"], [49, "matn"]]},
+    {"hadith_id": 390929, "segments": [[0, "chain"], [28, "link"], [32, "matn"]]},
+    {"hadith_id": 407267, "segments": [[0, "chain"], [22, "link"], [27, "matn"]]},
+    {"hadith_id": 85484, "segments": [[0, "chain"], [27, "matn"]]},
+    {"hadith_id": 40376, "segments": [[0, "chain"], [17, "link"], [20, "matn"]]},
+    {"hadith_id": 668871, "segments": [[0, "chain"], [30, "link"], [31, "matn"]]},
+    {"hadith_id": 530076, "segments": [[0, "chain"], [28, "link"], [31, "matn"]]},
+    {"hadith_id": 574525, "segments": [[0, "chain"], [46, "link"], [47, "matn"]]},
+    {"hadith_id": 703622, "segments": [[0, "chain"], [34, "link"], [35, "matn"], [64, "chain"], [100, "link"], [103, "matn"], [108, "formula"]]},
+    {"hadith_id": 334612, "segments": [[0, "chain"], [24, "link"], [27, "matn"], [68, "chain"], [100, "link"], [104, "formula"]]},
+    {"hadith_id": 705854, "segments": [[0, "chain"], [44, "link"], [48, "matn"]]},
+    {"hadith_id": 517864, "segments": [[0, "chain"], [106, "link"], [107, "matn"]]},
+    {"hadith_id": 310217, "segments": [[0, "chain"], [143, "link"], [147, "matn"], [159, "comment"]]},
+    {"hadith_id": 697114, "segments": [[0, "chain"], [28, "link"], [29, "matn"]]},
+    {"hadith_id": 294087, "segments": [[0, "chain"], [24, "link"], [25, "matn"]]},
+    {"hadith_id": 201201, "segments": [[0, "chain"], [18, "link"], [22, "matn"]]},
+    {"hadith_id": 82761, "segments": [[0, "chain"], [21, "link"], [22, "matn"], [143, "chain"], [158, "formula"]]},
+    {"hadith_id": 133053, "segments": [[0, "comment"], [3, "chain"], [45, "link"], [46, "matn"], [119, "comment"]], "note": "Words 0-2 وفي مثل ذلك are al-Bayhaqi's own words tying this entry to the topic before it, ahead of his chain. No rule covers collector's words before a chain, so they are labelled comment."},
+    {"hadith_id": 135377, "segments": [[0, "chain"], [49, "link"], [52, "matn"]]},
+    {"hadith_id": 207595, "segments": [[0, "chain"], [26, "link"], [30, "matn"], [39, "comment"]]},
+    {"hadith_id": 397431, "segments": [[0, "chain"], [39, "link"], [42, "matn"], [53, "comment"]]},
+    {"hadith_id": 402795, "segments": [[0, "chain"], [32, "link"], [33, "matn"], [59, "comment"], [70, "chain"], [74, "comment"], [84, "matn"], [153, "comment"]], "note": "From 59 قال أبو بكر the text is Ibn al-Mundhir's survey of views on the eclipse prayer. In وقد روينا عن العلاء بن زياد, words 70-73 عن العلاء بن زياد are labelled chain as a source he cites with a transmission word, and al-Ala's quoted words 84-152 (يقوم فيكبر ... حتى ينجلي) matn, as the words given for that cited chain (like تابعه in docs/chain-wording.md). 74-83 أنه قال غير ذلك كله قال العلاء في صلاة الكسوف are the collector's framing, so comment. If al-Ala's ruling is read as part of the collector's survey instead, 59-295 would all be comment. The views of al-Hasan al-Basri, Ishaq b. Rahawayh and 'another of our companions' have no transmission words and stay comment."},
+    {"hadith_id": 394143, "segments": [[0, "chain"], [44, "link"], [46, "matn"]]},
+    {"hadith_id": 201696, "segments": [[0, "chain"], [9, "link"], [10, "matn"], [16, "comment"]], "note": "Words 16-39 (قال: فسألت زيدا ... عن تفسير ذلك، قال: هو أن يتزوج الرجل ...) are the book's transmitter asking the collector Zayd b. Ali to explain الشغار, and Zayd's answer. Labelled comment as the collector's explanation. If Zayd's gloss is read as passed on with the hadith, 16-39 would be matn."},
+    {"hadith_id": 17421, "segments": [[0, "chain"], [33, "link"], [36, "matn"], [47, "comment"], [50, "formula"], [54, "link"], [57, "matn"], [62, "formula"], [67, "chain"], [70, "link"], [71, "matn"], [75, "formula"]], "note": "Words 47-79: Abu Dawud gives each of his two teachers' openings. قال أبو داود (47-49) is labelled comment; قال أحمد بن صالح (50-53), فذكر مثله قال ابن السرح (62-66) and ولم يذكر سبحة الضحى بمعناه (75-79) formula. Inside the quoted openings, إن رسول الله (54-56) is link, إن أم هانئ (67-69) chain and قالت (70) link, and the rest matn. قال أبو داود could also be formula, since everything after it is about wording."}
+  ]
+}

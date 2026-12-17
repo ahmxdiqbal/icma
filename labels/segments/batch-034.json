@@ -1,0 +1,114 @@
+{
+  "batch": "batch-034",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 146840,
+      "segments": [[0, "chain"], [8, "link"], [12, "matn"]]
+    },
+    {
+      "hadith_id": 561992,
+      "segments": [[0, "chain"], [26, "link"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 390330,
+      "segments": [[0, "chain"], [18, "link"], [19, "matn"], [31, "formula"], [33, "matn"]]
+    },
+    {
+      "hadith_id": 699548,
+      "segments": [[0, "chain"], [32, "link"], [33, "matn"]]
+    },
+    {
+      "hadith_id": 561652,
+      "segments": [[0, "chain"], [33, "link"], [36, "matn"], [40, "chain"], [49, "formula"]]
+    },
+    {
+      "hadith_id": 102470,
+      "segments": [[0, "chain"], [27, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 311707,
+      "segments": [[0, "chain"], [22, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 308632,
+      "segments": [[0, "chain"], [57, "link"], [58, "matn"]]
+    },
+    {
+      "hadith_id": 28733,
+      "segments": [[0, "chain"], [26, "link"], [30, "matn"]]
+    },
+    {
+      "hadith_id": 690687,
+      "segments": [[0, "chain"], [17, "link"], [19, "matn"], [43, "chain"], [63, "formula"]]
+    },
+    {
+      "hadith_id": 533167,
+      "segments": [[0, "chain"], [16, "link"], [20, "matn"], [25, "chain"], [50, "comment"]],
+      "note": "Words 16-19 'ان النبي قال لها' are link: the text has a colon after لها, and docs/chain-wording.md keeps an addressed قال in the matn only when no colon follows. Words 48-49 'عن النبي' close al-Bukhari's second chain with no matn after it, so they are labelled chain, not link."
+    },
+    {
+      "hadith_id": 317776,
+      "segments": [[0, "chain"], [41, "link"], [45, "matn"]]
+    },
+    {
+      "hadith_id": 408432,
+      "segments": [[0, "chain"], [21, "link"], [26, "matn"]]
+    },
+    {
+      "hadith_id": 128979,
+      "segments": [[0, "chain"], [41, "link"], [44, "matn"], [90, "comment"], [91, "chain"], [100, "comment"], [101, "chain"]],
+      "note": "In al-Bayhaqi's closing comment, اخرجه (90) and واخرجه (100) are comment, and 'البخاري من حديث عيسى بن يونس عن عبيد الله' (91-99) and 'مسلم من حديث عبد الله بن نمير عن عبيد الله' (101-110) are chain, treating من حديث as a transmission phrase like عن."
+    },
+    {
+      "hadith_id": 27745,
+      "segments": [[0, "chain"], [19, "link"], [20, "matn"]]
+    },
+    {
+      "hadith_id": 320900,
+      "segments": [[0, "chain"], [32, "link"], [36, "matn"]],
+      "note": "'قال حسبته قال' (26-28) is a narrator's doubt inside the chain and stays chain. Ibn Umar's verb علمهم (32) is labelled link together with 'ان رسول الله', like the first قال in 'قال: قال رسول الله'. The closing 'وزاد فيهن' (106-107) is the Prophet adding words to his prayer, so it stays matn, not formula."
+    },
+    {
+      "hadith_id": 154962,
+      "segments": [[0, "chain"], [22, "link"], [26, "matn"], [44, "chain"], [105, "matn"]],
+      "note": "Sufyan's account after the matn (44-104, 'قال سفيان هذا الحديث حدثناه عبد الكريم الجزري عن عبده عن عاصم ... فمره يقفه علي عمر ولا يذكر فيه عن ابيه واكثر ذلك كان يحدثه عن عبد الله بن عامر عن ابيه عن عمر عن النبي') is labelled chain throughout, by the rule that a narrator who speaks again to add a chain starts a chain at قال; the story of asking Abda and Asim is entirely about transmission. His second remark (105-128, 'قال سفيان وربما سكتنا عن هذه الكلمه يزيدان في الاجل ...') is a narrator's remark on the wording, labelled matn like 'قال الحسن: فلا ادري ...'. It belongs to all three chains through Sufyan, but it comes after the chain block, so the rules may attach it to the last chain named there. 'يعني القدريه' is a gloss inside it and stays matn."
+    },
+    {
+      "hadith_id": 144681,
+      "segments": [[0, "chain"], [9, "formula"], [10, "link"], [11, "matn"], [24, "chain"], [44, "formula"], [49, "comment"], [50, "chain"], [79, "formula"], [82, "chain"], [98, "formula"]],
+      "note": "The entry opens with al-Bayhaqi quoting al-Bukhari's chain ('قال البخاري وقال الليث حدثني يونس عن ابن شهاب', 0-8), labelled chain because the words that follow are given for it; none of the dataset's three chains runs through al-Bukhari. وزاد (9) is formula and the قال (10) before the Companion's words is link. In 'واستشهد البخاري بروايه ابن اسحاق' (49-53), واستشهد is comment and the rest is chain as a cited chain the entry does not otherwise give, so it merges with the next chain (54-78). 'في كتاب الاكليل' (59-61) and the garbled 'قيبه' (86, probably عقيبه, 'right after it') are kept in chain."
+    },
+    {
+      "hadith_id": 538256,
+      "segments": [[0, "chain"], [15, "link"], [16, "matn"]]
+    },
+    {
+      "hadith_id": 493926,
+      "segments": [[0, "chain"], [29, "link"], [34, "matn"], [62, "formula"], [64, "link"], [71, "matn"]],
+      "note": "Ruling 2 (2026-11-08): after the formula 'وزاد سليمان' (62-63), 'ان النبي قال لعلي رضي الله عنه' (64-70) is link, since the person the Prophet speaks to belongs to it, and the matn starts at 'ان الله' (71). 'قال علي رضي الله عنه فما زلت قاضيا بعد' (53-61) is ʿAlī's own remark; he is the Companion, and a Companion's own words stay matn (ruling 3 as limited by Ahmed, 2026-11-08)."
+    },
+    {
+      "hadith_id": 692789,
+      "segments": [[0, "chain"], [20, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 49845,
+      "segments": [[0, "chain"], [13, "link"], [16, "matn"], [23, "formula"], [26, "matn"]],
+      "note": "'فكان قتاده يقول' (23-25) is labelled formula: Qatada is one of Shu'ba's three joined teachers, so the words after it belong to his chain alone, as with 'وقال فلان في حديثه'. They are Shu'ba's words, not the collector's, so formula is the closest label rather than an exact fit. 'كفضل احداهما علي الاخري' may be Qatada's own explanation rather than Anas's words; either way it is matn."
+    },
+    {
+      "hadith_id": 161789,
+      "segments": [[0, "chain"], [11, "link"], [12, "matn"]],
+      "note": "Rule A (2026-11-09): Zirr's visit to Ṣafwān b. ʿAssāl (6-10) is chain; فقال (11) is link and the matn starts at Ṣafwān's first words, ما جاء بك (12)."
+    },
+    {
+      "hadith_id": 383811,
+      "segments": [[0, "chain"], [7, "link"], [8, "matn"]]
+    },
+    {
+      "hadith_id": 349180,
+      "segments": [[0, "chain"], [20, "link"], [22, "matn"]]
+    }
+  ]
+}

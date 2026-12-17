@@ -1,0 +1,116 @@
+{
+  "batch": "batch-030",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 408151,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"], [202, "chain"], [221, "formula"]]
+    },
+    {
+      "hadith_id": 318673,
+      "segments": [[0, "chain"], [22, "link"], [26, "matn"]],
+      "note": "وبه (0) opens the entry and stands for the chain of the entry before it (\"and by the same chain\"), so it is labelled chain. It says nothing about wording, so it is not treated as the formula به that follows a chain."
+    },
+    {
+      "hadith_id": 517824,
+      "segments": [[0, "chain"], [4, "formula"], [7, "chain"], [34, "link"], [35, "matn"]],
+      "note": "وأبسط من هذا (4-6), \"and more detailed than this\", is al-Ṣābūnī comparing this version with the report given before it in the book, so it is labelled formula; the report it compares with is not in this entry. ما ذكره (7-8) opens the chain to Ibn Isḥāq. Ḥassān b. Thābit's poem (155-265) is kept in the matn as part of Ibn Isḥāq's narrative; no marker sets it apart as the collector's addition."
+    },
+    {
+      "hadith_id": 561830,
+      "segments": [[0, "chain"], [37, "link"], [40, "matn"]]
+    },
+    {
+      "hadith_id": 90647,
+      "segments": [[0, "chain"], [24, "link"], [25, "matn"], [28, "chain"], [89, "link"], [90, "matn"], [111, "comment"], [117, "formula"], [127, "comment"], [128, "chain"]],
+      "note": "The source text looks damaged at words 25-31. صليت خلف أبي (25-27) is the start of Bakr's version (Abū Rāfiʿ prayed behind Abū Hurayra), labelled matn. يونس ثنا أبو داود (28-31) reads as the chain Yūnus b. Ḥabīb ← Abū Dāwūd al-Ṭayālisī ← Shuʿba, one of the teachers behind قالوا ثنا شعبة, so it is labelled chain from يونس, although the dataset lists no chain for it. لفظهم واحد إلا أن غندرا انفرد بقول شعبة في آخره (117-126) is labelled formula. Ruling 3 (2026-11-08): قال شعبة قلت النبي قال نعم (111-116), Shuʿba asking his teacher whom خليلي means, is comment."
+    },
+    {
+      "hadith_id": 691600,
+      "segments": [[0, "chain"], [37, "link"], [38, "matn"]],
+      "note": "Rule A (2026-11-09): the visit of Abū Salama and ʿAṭāʾ to Abū Saʿīd and their question (24-36) are chain; فقال (37) is link and the matn starts at his first words, لا (38)."
+    },
+    {
+      "hadith_id": 653308,
+      "segments": [[0, "chain"], [62, "link"], [69, "matn"]],
+      "note": "The entry opens with al-Rāfiʿī's sentence on his subject: سمع أبا الحسن علي بن الحسن ... في المدينة الكبيرة بقزوين سنة ثمان وستين وأربع مائة حديثه عن أبي حاتم (0-26). It serves as the start of the chain, so the whole sentence, including the place and year of the hearing, is labelled chain."
+    },
+    {
+      "hadith_id": 537716,
+      "segments": [[0, "chain"], [19, "link"], [20, "matn"], [62, "formula"], [67, "matn"]]
+    },
+    {
+      "hadith_id": 709288,
+      "segments": [[0, "chain"], [41, "link"], [42, "matn"]],
+      "note": "Rule A (2026-11-09): Ṭaysala's account of being with Ibn ʿUmar at ʿArafa and the Iraqi's question to him (16-40) are chain; قال (41) is link and the matn starts at المنافق (42)."
+    },
+    {
+      "hadith_id": 198123,
+      "segments": [[0, "chain"], [37, "link"], [41, "matn"], [48, "chain"], [92, "link"], [96, "formula"]]
+    },
+    {
+      "hadith_id": 328220,
+      "segments": [[0, "chain"], [17, "link"], [24, "matn"], [32, "formula"], [34, "matn"], [39, "comment"]],
+      "note": "يقول لم يرفعه حتى يكون أعلى من جسده ولكن يكون بين ذلك (39-50) has no قال أبو عبيد marker, but it is Abū ʿUbayd's gloss on لم يشخص and لم يصوبه, as usual in a gharīb book, so it is labelled comment. وبعضهم يرويه (32-33) is labelled formula, and the other version's words after it (34-38) matn."
+    },
+    {
+      "hadith_id": 704813,
+      "segments": [[0, "chain"], [48, "link"], [49, "matn"]]
+    },
+    {
+      "hadith_id": 140759,
+      "segments": [[0, "chain"], [39, "link"], [42, "matn"]]
+    },
+    {
+      "hadith_id": 342951,
+      "segments": [[0, "chain"], [48, "link"], [49, "matn"], [61, "comment"], [78, "chain"], [112, "formula"]],
+      "note": "Ruling 3 (2026-11-08): قال سفيان وفيها نزلت ... (61-77), Sufyān b. ʿUyayna's remark naming the verse revealed about this, is comment. The first chain in the text skips from أبو علي محمد بن أحمد straight to هشام بن عروة, leaving out Sufyān and the narrators between them; the dataset's chain includes them."
+    },
+    {
+      "hadith_id": 13687,
+      "segments": [[0, "chain"], [21, "matn"], [85, "comment"]],
+      "note": "In وفي الباب عن أبي بن كعب وعبد الله بن عمرو ... (116-135) the names are Companions who narrate other hadiths on the topic, not chains of this hadith, so they stay comment. وحديث يزيد مولى المنبعث عن زيد بن خالد (98-105) points back at the entry's own chain and stays comment."
+    },
+    {
+      "hadith_id": 199177,
+      "segments": [[0, "chain"], [50, "link"], [54, "matn"], [70, "formula"]]
+    },
+    {
+      "hadith_id": 673123,
+      "segments": [[0, "chain"], [25, "link"], [26, "matn"], [57, "chain"], [73, "link"], [74, "matn"], [78, "formula"], [89, "chain"], [106, "formula"], [114, "matn"], [117, "formula"]],
+      "note": "إلا أنه لم يرفعه مالك (84-88) and غير مرفوع أيضا (108-110) say these versions do not end with Ḥafṣa's أشهد أني سمعتها من رسول الله ﷺ. That is a difference in wording as well as in attribution, so both are labelled formula, not comment. In إلا أنه قال قالت صلاة العصر بغير واو, the quoted words قالت صلاة العصر (114-116) are matn and بغير واو (117-118), which explains the difference, is formula. قالت (114) is kept in the matn because it repeats the قالت inside the story at 48."
+    },
+    {
+      "hadith_id": 334633,
+      "segments": [[0, "chain"], [41, "link"], [42, "matn"]]
+    },
+    {
+      "hadith_id": 686640,
+      "segments": [[0, "chain"], [19, "link"], [22, "matn"]]
+    },
+    {
+      "hadith_id": 42926,
+      "segments": [[0, "chain"], [19, "link"], [20, "matn"]]
+    },
+    {
+      "hadith_id": 687097,
+      "segments": [[0, "chain"], [18, "link"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 703626,
+      "segments": [[0, "chain"], [44, "link"], [47, "matn"]]
+    },
+    {
+      "hadith_id": 308610,
+      "segments": [[0, "chain"], [129, "link"], [130, "matn"]]
+    },
+    {
+      "hadith_id": 668112,
+      "segments": [[0, "chain"], [16, "link"], [20, "matn"]]
+    },
+    {
+      "hadith_id": 347592,
+      "segments": [[0, "chain"], [20, "link"], [21, "matn"], [52, "chain"], [73, "matn"], [86, "comment"]]
+    }
+  ]
+}

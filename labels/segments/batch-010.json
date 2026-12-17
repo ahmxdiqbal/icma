@@ -1,0 +1,117 @@
+{
+  "batch": "batch-010",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 316472,
+      "segments": [[0, "chain"], [76, "matn"], [134, "chain"], [157, "comment"], [165, "chain"]],
+      "note": "In the chain cited at 165-184, 165 جماعة (unnamed transmitters) and 170 بإسناده (standing for the omitted narrators) are labelled chain; its closing قالا: أتينا العرباض بن سارية (180-184), apparently quoted to show the dual قالا against the single قال at 43, is chain as the same visit. Rules A and B (2026-11-09): the visit to al-ʿIrbāḍ, the note on him with its verse, and the visitors' greeting, through قال العرباض (43-75), are chain; the matn starts at صلى (76)."
+    },
+    {
+      "hadith_id": 547119,
+      "segments": [[0, "chain"], [20, "link"], [21, "matn"], [76, "chain"], [98, "matn"], [105, "formula"]]
+    },
+    {
+      "hadith_id": 382987,
+      "segments": [[0, "chain"], [22, "link"], [26, "matn"]]
+    },
+    {
+      "hadith_id": 87289,
+      "segments": [[0, "chain"], [35, "link"], [39, "matn"]]
+    },
+    {
+      "hadith_id": 272389,
+      "segments": [[0, "chain"], [27, "matn"], [62, "comment"]],
+      "note": "Word 0 وبه (by the chain given before this entry) labelled chain, since it stands for narrators' names. Words 27-30 أنه كان صاحب الذراع read as the opening of Abu Rafi's own account, so the matn starts there and not at the قال that follows."
+    },
+    {
+      "hadith_id": 425682,
+      "segments": [[0, "comment"], [12, "chain"], [21, "link"], [25, "matn"], [38, "comment"], [42, "chain"], [96, "link"]],
+      "note": "Words 56-58 قال أبو عمر name the collector introducing his own chain (حدثناه سعيد ...), so labelled chain; comment is the alternative, since a comment comes just before. Words 96-97 عن النبي ﷺ end that chain with no matn after it (حدثناه points back to the matn at 25-37); labelled link. Words 42-55 list transmitters from Yahya. Hisham's chain is given later in the entry, but those of Umar b. Rashid, Muawiya b. Sallam and وغيرهم are not, so the whole list is chain."
+    },
+    {
+      "hadith_id": 300790,
+      "segments": [[0, "chain"], [34, "link"], [35, "matn"]]
+    },
+    {
+      "hadith_id": 367261,
+      "segments": [[0, "chain"], [27, "link"], [28, "matn"], [46, "chain"], [113, "link"], [114, "matn"], [118, "formula"], [122, "matn"], [127, "formula"]]
+    },
+    {
+      "hadith_id": 397842,
+      "segments": [[0, "chain"], [37, "link"], [40, "matn"], [52, "comment"], [58, "chain"]]
+    },
+    {
+      "hadith_id": 328260,
+      "segments": [[0, "chain"], [13, "link"], [19, "matn"], [46, "comment"]]
+    },
+    {
+      "hadith_id": 198943,
+      "segments": [[0, "chain"], [126, "link"], [127, "matn"], [149, "formula"], [159, "comment"], [161, "chain"], [166, "comment"], [167, "chain"], [175, "comment"], [176, "chain"], [207, "comment"], [208, "chain"], [210, "comment"], [213, "chain"], [215, "comment"], [216, "chain"], [217, "comment"], [220, "chain"], [229, "comment"], [236, "chain"]],
+      "note": "Words 159-237 are the collector's comment on the name of Abu Hanifa's teacher. Cited transmitters and their chains are chain (161-165, 167-174, 176-206, 208-209, 213-214, 216, 220-228, 236-237); the words around them are comment. A verb after a name that introduces his chain (فقال 168, فقالوا كلهم 201-202) is chain; a verb before a name (ورواه, وقال, قال) is comment, like روى in the rule's example. The reading of 210-214 (مثل قول زفر عن عثمان) is unclear; عن عثمان is taken as part of Abu Yusuf's chain. محمد بن الحسن at 230-232 points back at the entry's own chains, so comment."
+    },
+    {
+      "hadith_id": 113421,
+      "segments": [[0, "chain"], [22, "link"], [26, "matn"]]
+    },
+    {
+      "hadith_id": 312620,
+      "segments": [[0, "chain"], [21, "link"], [22, "matn"]]
+    },
+    {
+      "hadith_id": 15864,
+      "segments": [[0, "chain"], [30, "link"], [31, "matn"], [81, "comment"]]
+    },
+    {
+      "hadith_id": 663318,
+      "segments": [[0, "chain"], [60, "link"], [70, "matn"], [86, "comment"], [87, "chain"], [91, "comment"]],
+      "note": "Ruling 2 (2026-11-08): قال لابن صياد (67-69), the Prophet speaking to Ibn Sayyad, joins the link يحدث عن النبي ﷺ (60-66); the matn starts at إني (70)."
+    },
+    {
+      "hadith_id": 571766,
+      "segments": [[0, "chain"], [49, "link"], [53, "matn"]]
+    },
+    {
+      "hadith_id": 487810,
+      "segments": [[0, "chain"], [10, "link"], [14, "matn"]],
+      "note": "Words 34-35 يعني الآخر gloss العاقب. Kept matn under the convention for يعني glosses inside a matn, but it may be the tafsir author's gloss rather than a narrator's, which would make it comment."
+    },
+    {
+      "hadith_id": 574417,
+      "segments": [[0, "chain"], [68, "link"], [72, "matn"]],
+      "note": "Words 4-7 من حفظه وأنا سألته (al-Khatib's remark that Abu Nuaym gave it from memory when asked) labelled chain as part of the transmission statement, not comment."
+    },
+    {
+      "hadith_id": 411611,
+      "segments": [[0, "chain"], [26, "link"], [27, "matn"]],
+      "note": "Word 0 ووجدنا (al-Tahawi's 'we found that Yunus had told us') labelled chain as part of the transmission statement; no rule covers it."
+    },
+    {
+      "hadith_id": 612476,
+      "segments": [[0, "chain"], [62, "link"], [66, "matn"], [100, "comment"], [108, "chain"]]
+    },
+    {
+      "hadith_id": 659797,
+      "segments": [[0, "chain"], [64, "link"], [65, "matn"]]
+    },
+    {
+      "hadith_id": 709637,
+      "segments": [[0, "chain"], [14, "link"], [19, "matn"]],
+      "note": "Word 2 بسنده (standing for the omitted narrators between al-Karukhi and Muhammad b. Kab) labelled chain, not formula: it says nothing about wording."
+    },
+    {
+      "hadith_id": 313230,
+      "segments": [[0, "chain"], [17, "link"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 95026,
+      "segments": [[0, "chain"], [93, "matn"], [106, "comment"], [110, "chain"]],
+      "note": "Word 93: the text has a single قال, in قال قائل ('someone said'), so the matn starts there with no link; Anas's own قال seems to be missing from the text."
+    },
+    {
+      "hadith_id": 660483,
+      "segments": [[0, "chain"], [34, "link"], [38, "matn"], [58, "comment"], [72, "chain"], [79, "comment"]],
+      "note": "Words 0-5 وبه إلى عبد الرحمن بن أحمد (by the chain given before, up to this narrator) labelled chain, since وبه stands for narrators' names."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "batch": "batch-071",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 333716,
+      "segments": [[0, "chain"], [22, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 620021,
+      "segments": [[0, "chain"], [87, "link"], [99, "matn"], [113, "comment"]],
+      "note": "قال أبو الفتح: تفرد به عبد الرزاق وحده and قال الخطيب: ولم يروه عن عبد الرزاق غير أحمد ... (113-140): both men are narrators in this chain, but their remarks are critics' notes on the chain (تفرد به, لم يروه ... غير), so they are comment, not narrators' remarks kept in the matn. Rule C (2026-11-09): the setting وهو آخذ بضبع علي يوم الحديبية وهو يقول (91-98) is link, and the matn starts at هذا (99)."
+    },
+    {
+      "hadith_id": 29847,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 311049,
+      "segments": [[0, "chain"], [12, "link"], [16, "matn"]]
+    },
+    {
+      "hadith_id": 392564,
+      "segments": [[0, "chain"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 14875,
+      "segments": [[0, "chain"], [30, "link"], [33, "matn"], [66, "comment"], [83, "chain"], [86, "comment"], [88, "chain"], [93, "comment"], [94, "chain"], [101, "link"]],
+      "note": "In al-Tirmidhi's comment the cited chain يحيى بن أيوب ... عن يزيد بن أبي حبيب ... عن عمر بن سعد بن أبي وقاص is not otherwise in the entry, so it is chain. هذا الحديث (86-87) and وقال (93) are al-Tirmidhi's words describing that chain, so comment; وقال could also be read as a transmission word. The closing عن النبي ﷺ (101-102) has no matn after it; it is link because it ties the cited chain to the Prophet."
+    },
+    {
+      "hadith_id": 691500,
+      "segments": [[0, "chain"], [22, "link"], [23, "matn"], [88, "chain"], [106, "link"], [111, "matn"], [137, "formula"]]
+    },
+    {
+      "hadith_id": 342974,
+      "segments": [[0, "chain"], [73, "link"], [74, "matn"]]
+    },
+    {
+      "hadith_id": 72871,
+      "segments": [[0, "chain"], [35, "link"], [40, "matn"]]
+    },
+    {
+      "hadith_id": 296416,
+      "segments": [[0, "chain"], [48, "link"], [59, "matn"]],
+      "note": "Rule C (2026-11-09): the setting في صلاته على رجل من المسلمين (53-58) is link, and the matn starts at اللهم (59)."
+    },
+    {
+      "hadith_id": 309854,
+      "segments": [[0, "chain"], [46, "link"], [49, "matn"]]
+    },
+    {
+      "hadith_id": 683526,
+      "segments": [[0, "chain"], [23, "link"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 114438,
+      "segments": [[0, "chain"], [23, "link"], [27, "matn"], [41, "comment"], [42, "chain"], [51, "comment"]]
+    },
+    {
+      "hadith_id": 381200,
+      "segments": [[0, "chain"], [22, "link"], [28, "matn"]],
+      "note": "أنه بلغه (22-23), the last narrator's statement that the hadith reached him, is labelled link together with أن رسول الله ﷺ قال, as the words tying him to the Prophet. chain would also fit, as أنه سمع is chain between two narrators."
+    },
+    {
+      "hadith_id": 416826,
+      "segments": [[0, "chain"], [22, "link"], [23, "matn"], [35, "chain"], [55, "formula"], [56, "comment"], [70, "chain"], [71, "comment"], [72, "chain"]],
+      "note": "وأكده الشافعي برواية إبراهيم بن أبي يحيى عن داود بن الحصين عن أبيه عن جابر (69-83): al-Shafi'i heads this cited chain, which the entry does not otherwise give, so الشافعي (70) is chain, as مسلم is in رواه مسلم عن قتيبة; برواية (71) is comment, like روى."
+    },
+    {
+      "hadith_id": 568502,
+      "segments": [[0, "chain"], [58, "link"], [60, "matn"]]
+    },
+    {
+      "hadith_id": 347212,
+      "segments": [[0, "chain"], [9, "link"], [13, "matn"]]
+    },
+    {
+      "hadith_id": 708760,
+      "segments": [[0, "chain"], [56, "link"], [64, "matn"], [138, "comment"], [142, "matn"]],
+      "note": "قال: لا أعلمه إلا مرفوعا إلى النبي ﷺ، قال (56-63) is a narrator's hedge that the hadith goes back to the Prophet, standing where the link stands, so it is link. Ibn ʿAbbās's own addition وقال ابن عباس ... (118-137) stays matn: he is the Companion, and a Companion's own words stay matn (ruling 3 as limited by Ahmed, 2026-11-08). ʿAṭāʾ's doubt قال عطاء: وأحسبه قال (138-141) is comment under ruling 3, and the words it reports, ومن الشيطان والسلطان والحية والعقرب (142-146), stay matn."
+    },
+    {
+      "hadith_id": 522618,
+      "segments": [[0, "chain"], [15, "link"], [16, "matn"]]
+    },
+    {
+      "hadith_id": 701122,
+      "segments": [[0, "chain"], [25, "link"], [29, "matn"]]
+    },
+    {
+      "hadith_id": 317665,
+      "segments": [[0, "chain"], [44, "link"], [47, "matn"], [53, "chain"], [73, "link"], [75, "formula"]]
+    },
+    {
+      "hadith_id": 366119,
+      "segments": [[0, "chain"], [52, "link"], [56, "matn"]]
+    },
+    {
+      "hadith_id": 380232,
+      "segments": [[0, "chain"], [44, "link"], [48, "matn"]]
+    },
+    {
+      "hadith_id": 572094,
+      "segments": [[0, "chain"], [73, "formula"], [75, "chain"], [113, "link"], [114, "matn"], [143, "chain"], [153, "comment"]],
+      "note": "After the matn, قال أبو 26 (143-145; the name is lost to a footnote number, and from the chain it is Abu al-Mufaddal al-Shaybani) adds a chain to Abu al-Azhar's own story of how Abd al-Razzaq told him this hadith on the road; the words through سمعت أبا الأزهر (143-152) are chain. Ruling 3 (2026-11-08): Abu al-Azhar's story, from his يقول (153) through فحدثني بهذا الحديث (178), is a narrator's own remark on how he received the hadith, told after the hadith ends, so comment."
+    },
+    {
+      "hadith_id": 321725,
+      "segments": [[0, "chain"], [99, "link"], [103, "matn"], [107, "comment"], [111, "chain"], [112, "comment"], [114, "chain"], [128, "comment"], [143, "chain"], [170, "comment"]],
+      "note": "زاد ابن عبد الدائم، وأنبا أبو عبد الله بن المبارك الزبيدي (46-56) adds a second teacher to the chain, not extra wording, so it is chain, not formula. وأخرجه البخاري وأبو داود والنسائي من حديث مالك (134-141) summarizes the chains given in full right after it (143-169), so it stays comment and only the full chains are chain. In أخرجه مسلم في البيوع عن يحيى ... ثلاثتهم عن الليث (110-127), مسلم and the cited chain are chain and في البيوع is comment."
+    }
+  ]
+}

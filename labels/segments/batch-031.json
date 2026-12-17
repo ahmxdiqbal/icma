@@ -1,0 +1,121 @@
+{
+  "batch": "batch-031",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 360397,
+      "segments": [[0, "chain"], [39, "link"], [48, "matn"], [67, "comment"], [68, "chain"]],
+      "note": "67-74 'رواه عقيل ومعمر بن راشد وابن اخي الزهري' names other students of al-Zuhri who narrated this hadith, so رواه is comment and the three names are chain (cited chains with no transmission words). Unlike a bare 'رواه مسلم', these are narrators, not collections."
+    },
+    {
+      "hadith_id": 320923,
+      "segments": [[0, "chain"], [14, "link"], [18, "matn"], [39, "chain"], [45, "link"]],
+      "note": "39-49: Ibn al-Samit speaks after the matn to add the second chain through Rafi (chain 331717), so chain starts at قال (39). 'قال وانا سمعته من النبي' (45-49) is labelled link as Rafi's tie to the Prophet, although no matn follows it."
+    },
+    {
+      "hadith_id": 267086,
+      "segments": [[0, "chain"], [4, "link"], [9, "matn"]],
+      "note": "4-8 'لا اعلمه الا رفعه قال' is Mamar's hedged statement that Zayd raised the hadith to the Prophet. Labelled link because it is the only tie to the Prophet; it could instead be read as the collector's comment on the chain."
+    },
+    {
+      "hadith_id": 661589,
+      "segments": [[0, "chain"], [43, "link"], [47, "matn"], [53, "comment"]]
+    },
+    {
+      "hadith_id": 164878,
+      "segments": [[0, "chain"], [38, "link"], [42, "matn"], [86, "comment"]],
+      "note": "72-75 'قال يقولون قد بليت' glosses ارمت between the question and the Prophet's answer. Read as a narrator's gloss passed on with the hadith and kept matn."
+    },
+    {
+      "hadith_id": 16318,
+      "segments": [[0, "chain"], [21, "link"], [24, "matn"], [68, "comment"]]
+    },
+    {
+      "hadith_id": 167274,
+      "segments": [[0, "chain"], [27, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 357891,
+      "segments": [[0, "chain"], [39, "link"], [40, "matn"], [273, "formula"], [282, "comment"]],
+      "note": "273-281 'قال ابن منيع وهذا لفظ حديث خلف بن الوليد' is labelled formula as a whole, including 'قال ابن منيع' that introduces it. Ibn Mani is the teacher Abd Allah (al-Baghawi) who joined the two chains."
+    },
+    {
+      "hadith_id": 387898,
+      "segments": [[0, "chain"], [12, "link"], [16, "matn"], [24, "chain"], [47, "link"], [49, "formula"]]
+    },
+    {
+      "hadith_id": 333661,
+      "segments": [[0, "chain"], [49, "link"], [54, "matn"], [115, "comment"], [140, "chain"], [181, "link"], [186, "formula"], [188, "chain"], [209, "link"], [214, "matn"], [233, "formula"]],
+      "note": "Ruling 4 (2026-11-08): al-Shaʿbī's story of the man on the Kufa pulpit, with Nuʿaym's question من هو يا عامر and the answer هو النعمان بن بشير الانصاري (16-48), tells how al-Shaʿbī received the hadith from al-Nuʿmān, so it is chain, and the link is قال سمعت رسول الله يقول (49-53). Ruling 3 (2026-11-08): Nuʿaym b. Abī Hind's remark after the hadith, with يعني بني اميه and قال وهذا في زمان بني اميه (115-139), is comment."
+    },
+    {
+      "hadith_id": 357909,
+      "segments": [[0, "chain"], [34, "link"], [35, "matn"], [51, "comment"]],
+      "note": "35: 'رايت النبي' is not among the listed link forms, so the matn starts at رايت and only the lone قال (34) is link. If 'رأيت رسول الله' should count as a link like 'سمعت رسول الله يقول', the link would run to النبي (36)."
+    },
+    {
+      "hadith_id": 693586,
+      "segments": [[0, "chain"], [24, "link"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 709293,
+      "segments": [[0, "chain"], [16, "link"], [19, "matn"], [33, "comment"]],
+      "note": "128-133 'وانشدني محمد بن عبد الله البغدادي' is Ibn Hibban's source for a poem, not a hadith chain, so it stays comment with the poem."
+    },
+    {
+      "hadith_id": 356180,
+      "segments": [[0, "chain"], [21, "link"], [22, "matn"]]
+    },
+    {
+      "hadith_id": 84756,
+      "segments": [[0, "chain"], [19, "link"], [25, "matn"], [40, "chain"], [55, "link"], [59, "formula"]],
+      "note": "Ruling 2 (2026-11-08): قال لرجل من اصحابه (21-24) and قال لرجل (57-58) are link, as the person the Prophet speaks to; the first matn starts at هل (25), and the second chain's link runs straight into فذكر مثله."
+    },
+    {
+      "hadith_id": 532952,
+      "segments": [[0, "chain"], [3, "link"], [6, "matn"], [16, "chain"], [38, "comment"]],
+      "note": "Al-Bukhari gives the Companion, link and matn first and the chain after them: 'قاله لنا قبيصة ...' (16-28) is the matn's own chain (458232) and 'وقال حماد ...' (29-37) the second chain; both labelled chain, 'والاول اصح' comment."
+    },
+    {
+      "hadith_id": 657377,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"]],
+      "note": "141-145 'وتوفي في حياة رسول الله' may be Ibn al-Athir's own summary rather than Muhammad b. Ibrahim's words; with no marker it is kept matn."
+    },
+    {
+      "hadith_id": 521292,
+      "segments": [[0, "chain"], [20, "link"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 711828,
+      "segments": [[0, "chain"], [21, "link"], [22, "matn"]],
+      "note": "Abu Burda and Abu Musa are named inside Muhammad b. Wasi's story ('دخلت علي بلال بن ابي برده فقلت له يا بلال ان اباك حدثني عن ابيه عن النبي قال'), so by the story rule the matn starts at دخلت (22) and those chain words stay matn; the lone قال (21) is link."
+    },
+    {
+      "hadith_id": 16735,
+      "segments": [[0, "chain"], [28, "matn"], [62, "chain"], [85, "formula"], [90, "matn"], [92, "formula"]],
+      "note": "23-27 'ان عليا رضي الله عنه' is labelled chain as Abu Salih's tie to Ali, the last narrator, like 'أن النبي' before an action; the matn starts at مر (28). If Ali counts as a character in Abu Salih's story, the matn would start at ان (23). 89-94: قال (formula) introduces Ahmad b. Salih's words 'فلما خرج' (matn, 90-91); 'مكان فلما برز' (92-94) says which words they replace and is labelled formula although it quotes the other chain's words."
+    },
+    {
+      "hadith_id": 559016,
+      "segments": [[0, "chain"], [1, "link"], [4, "matn"]],
+      "note": "0 'وباسناده' stands for the chain of the collection's previous entry. Labelled chain because this entry gives its own link and matn for it, unlike 'بهذا الإسناد' after a chain, which is formula."
+    },
+    {
+      "hadith_id": 252057,
+      "segments": [[0, "chain"], [22, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 639358,
+      "segments": [[0, "chain"], [46, "link"], [50, "matn"]]
+    },
+    {
+      "hadith_id": 703083,
+      "segments": [[0, "chain"], [60, "link"], [61, "matn"]]
+    },
+    {
+      "hadith_id": 334649,
+      "segments": [[0, "chain"], [31, "link"], [32, "matn"]],
+      "note": "32: 'رايت رسول الله' is not among the listed link forms, so the matn starts at رايت and only the lone قال (31) is link, as in 357909."
+    }
+  ]
+}

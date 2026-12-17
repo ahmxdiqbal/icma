@@ -1,0 +1,118 @@
+{
+  "batch": "batch-003",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-10-20",
+  "entries": [
+    {
+      "hadith_id": 281723,
+      "segments": [[0, "chain"], [22, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 307183,
+      "segments": [[0, "chain"], [50, "link"], [52, "matn"], [99, "comment"]]
+    },
+    {
+      "hadith_id": 317902,
+      "segments": [[0, "chain"], [45, "link"], [49, "matn"]]
+    },
+    {
+      "hadith_id": 311264,
+      "segments": [[0, "chain"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 338711,
+      "segments": [[0, "chain"], [57, "link"], [66, "matn"]]
+    },
+    {
+      "hadith_id": 426813,
+      "segments": [[0, "chain"], [71, "matn"], [108, "comment"], [120, "chain"]],
+      "note": "Words 120-124 (أبي الأشهب جعفر بن حيان) are labelled chain: the source note أخرجه البخاري ومسلم ... من حديث names the narrator whose chain the two collections use. من حديث stays comment. Rules A and B (2026-11-09): al-Ḥasan's account of ʿUbayd Allāh b. Ziyād visiting Maʿqil in his last illness, through فقال معقل (55-70), is chain; the matn starts at إني (71)."
+    },
+    {
+      "hadith_id": 201375,
+      "segments": [[0, "chain"], [9, "link"], [13, "matn"]],
+      "note": "Ruling 2 (2026-11-08): قال له (11-12), the Prophet speaking to Ali, joins the link أن النبي ﷺ (9-10); the matn starts at يا (13)."
+    },
+    {
+      "hadith_id": 714595,
+      "segments": [[0, "chain"], [40, "link"], [41, "matn"], [67, "comment"], [68, "chain"], [73, "link"], [75, "formula"], [77, "matn"]],
+      "note": "Words 73-74 (عن النبي) in al-Bayhaqi's comment are labelled link although a formula (وزاد فيه), not a matn, follows them."
+    },
+    {
+      "hadith_id": 193413,
+      "segments": [[0, "chain"], [27, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 385692,
+      "segments": [[0, "chain"], [24, "link"], [27, "matn"], [59, "comment"], [63, "chain"], [69, "link"], [71, "comment"]],
+      "note": "Words 57-58 (يعني الحبل) are kept in the matn as a gloss passed on with the hadith; it may instead be al-Shafi'i's own. In his closing argument, عن علي رضي الله تعالى عنه (63-68) is labelled chain and عن النبي (69-70) link, as a chain cited in a comment; وما روينا نحن عن النبي (71-75) stays comment because it names no narrator."
+    },
+    {
+      "hadith_id": 107457,
+      "segments": [[0, "chain"], [34, "matn"]]
+    },
+    {
+      "hadith_id": 83499,
+      "segments": [[0, "chain"], [21, "link"], [25, "matn"], [45, "chain"], [61, "formula"], [65, "matn"], [68, "chain"], [88, "link"], [90, "formula"], [93, "matn"]],
+      "note": "The words فوضعت في يدي after مثله إلى قوله (65-67) and after بمثله إلى قوله (93-95) are labelled matn, as words the collector quotes for those chains. عن النبي (88-89) before بمثله is labelled link although a formula follows it."
+    },
+    {
+      "hadith_id": 340394,
+      "segments": [[0, "chain"], [43, "link"], [47, "matn"]]
+    },
+    {
+      "hadith_id": 331183,
+      "segments": [[0, "comment"], [5, "chain"], [27, "link"], [28, "matn"], [92, "comment"]],
+      "note": "Words 0-4 (وقال في حديث النبي الذي) are the book's lead-in to the author's discussion, with no narrator or transmission word, so they are comment; the chain starts at حدثناه (5)."
+    },
+    {
+      "hadith_id": 27687,
+      "segments": [[0, "chain"], [22, "link"], [26, "matn"], [71, "formula"], [75, "matn"]],
+      "note": "Words 67-70 (حتى ذكر الدجاجة والبيضة) are kept in the matn: they sum up the rest of the list for both chains, before Sahl's addition, and say nothing about how one chain's wording relates to another's."
+    },
+    {
+      "hadith_id": 15464,
+      "segments": [[0, "chain"], [17, "link"], [18, "matn"], [66, "comment"], [70, "chain"], [73, "comment"], [75, "chain"], [82, "formula"], [83, "comment"]],
+      "note": "In al-Tirmidhi's comment, عن ابن عباس (86-88) after ولم يذكر فيه, and نوح in حديث نوح (95-96), stay comment: they describe a version rather than cite a chain. سورة الحجر آية 24 (62-65) is labelled matn because it is attached to the verse."
+    },
+    {
+      "hadith_id": 315281,
+      "segments": [[0, "chain"], [19, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 161843,
+      "segments": [[0, "chain"], [16, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 27873,
+      "segments": [[0, "chain"], [27, "link"], [29, "matn"]]
+    },
+    {
+      "hadith_id": 688320,
+      "segments": [[0, "chain"], [16, "link"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 521199,
+      "segments": [[0, "chain"], [25, "link"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 655396,
+      "segments": [[0, "chain"], [16, "link"], [17, "matn"], [20, "comment"], [24, "matn"]],
+      "note": "Words 20-23 (كذا قال عطاء الخراساني) interrupt the story and are labelled comment, read as the collector's remark on the wording. If a narrator such as Damra said it, they belong to the matn."
+    },
+    {
+      "hadith_id": 567473,
+      "segments": [[0, "chain"], [37, "link"], [41, "matn"], [73, "comment"], [74, "chain"], [90, "formula"]],
+      "note": "The link is قال سمعت رسول الله (37-40); the matn starts at خطبنا (41) because خطبنا بالنباوة من الطائف فقال sets the scene. In the closing comment, في آخرين (84-85) is kept inside the cited chain."
+    },
+    {
+      "hadith_id": 243646,
+      "segments": [[0, "chain"], [29, "link"], [30, "matn"], [63, "comment"]],
+      "note": "Ruling 3 (2026-11-08): قال حميد: فسألت زينب ... ورمت ببعرة من ورائها (63-89), Humayd's question and Zaynab's explanation of throwing the dung, is comment."
+    },
+    {
+      "hadith_id": 164696,
+      "segments": [[0, "chain"], [27, "link"], [30, "matn"], [42, "chain"], [58, "comment"], [65, "chain"], [69, "link"], [71, "comment"], [72, "chain"], [77, "comment"]],
+      "note": "In al-Bazzar's closing comment, the cited chain pieces عن سماك عن النعمان (65-68) and حسين بن علي عن زائدة (72-76) are chain and عن النبي (69-70) is link; ولم يسنده، ولا نعلم أسند هذا الحديث، إلا and وغيره يرويه موقوفا are comment."
+    }
+  ]
+}

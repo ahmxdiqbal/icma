@@ -1,0 +1,117 @@
+{
+  "batch": "batch-006",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 379929,
+      "segments": [[0, "chain"], [23, "link"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 374245,
+      "segments": [[0, "chain"], [39, "link"], [43, "matn"]],
+      "note": "كان يقول علي المنبر (43-46) starts the matn: علي المنبر gives the setting of the saying, so it is treated like a قال with an addressee, and only عن رسول الله انه (39-42) is link."
+    },
+    {
+      "hadith_id": 351965,
+      "segments": [[0, "chain"], [21, "link"], [25, "matn"], [90, "chain"], [108, "matn"], [111, "formula"], [112, "comment"], [114, "formula"], [118, "chain"], [146, "link"], [149, "matn"], [152, "formula"], [160, "chain"], [177, "link"], [179, "formula"], [183, "matn"]],
+      "note": "قال قال ابو هريره (101-104) is chain: Rawh's chain stops at Abu Hurayra, so no word ties it to the Prophet. ولم يرفعه (112-113) is comment, the collector's note on that chain; المعني واحد ولفظهما مختلف (114-117) is formula, since it says how the two wordings relate. وقال محمد بن يحيي (152-155) is labelled formula together with the formula it introduces (وساق الحديث نحو حديثهم), because the teacher, not the collector, gives it. عن النبي (177-178) is link although a formula, not a matn, follows."
+    },
+    {
+      "hadith_id": 515544,
+      "segments": [[0, "chain"], [34, "link"], [35, "matn"]],
+      "note": "في ذكر مغازي رسول الله (29-33) is chain, as a note on the narrator that ends where his قال begins; it could also be read as the collector's comment on where Ibn Ishaq said this."
+    },
+    {
+      "hadith_id": 308745,
+      "segments": [[0, "chain"], [74, "link"], [77, "matn"]]
+    },
+    {
+      "hadith_id": 176541,
+      "segments": [[0, "chain"], [19, "link"], [23, "matn"], [28, "formula"], [30, "matn"]],
+      "note": "قال معلي (28-29) is formula and يعني الشباب (30-31) is matn: the gloss is given only for Mu'alla, one of the two joined teachers, so it is his chain's partial wording (chain-wording.md, Partial wordings). Read as a narrator's remark passed on with the hadith, all of 28-31 would be matn."
+    },
+    {
+      "hadith_id": 597087,
+      "segments": [[0, "chain"], [77, "link"], [81, "matn"], [100, "comment"], [106, "chain"], [116, "comment"]]
+    },
+    {
+      "hadith_id": 359676,
+      "segments": [[0, "chain"], [37, "link"], [41, "matn"]]
+    },
+    {
+      "hadith_id": 194060,
+      "segments": [[0, "chain"], [40, "link"], [44, "matn"]]
+    },
+    {
+      "hadith_id": 243484,
+      "segments": [[0, "chain"], [24, "link"], [27, "matn"], [31, "chain"], [42, "link"], [43, "matn"]]
+    },
+    {
+      "hadith_id": 492162,
+      "segments": [[0, "chain"], [10, "link"], [11, "matn"], [77, "comment"]],
+      "note": "يقول (10) is Abu Nadra's speech verb before his story, labelled link; the matn starts at كان (11) because Jabir, the last narrator, is named inside Abu Nadra's story. Ruling 3 (2026-11-08): قال شعبة ... غير قتادة (77-90), Shu'ba's note that of the three who told him the hadith only Qatada had رجمته بالحجارة, is comment."
+    },
+    {
+      "hadith_id": 351132,
+      "segments": [[0, "chain"], [20, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 515562,
+      "segments": [[0, "chain"], [77, "link"], [78, "matn"], [106, "chain"], [133, "formula"], [137, "comment"]],
+      "note": "في مغازي رسول الله (73-76) is chain, a note on Musa b. Uqba that ends where his قال begins. قالا وقد قالا في قصه الخندق انها كانت بعد احد بسنتين (137-147) is comment: it reads as the collector's remark that Musa b. Uqba and Urwa said in their Khandaq account that it came two years after Uhud. The first قالا looks corrupt (perhaps for قلت)."
+    },
+    {
+      "hadith_id": 664179,
+      "segments": [[0, "chain"], [98, "matn"], [133, "formula"], [135, "comment"], [136, "chain"], [142, "comment"], [146, "chain"], [156, "comment"], [163, "chain"], [170, "comment"], [171, "chain"], [172, "formula"]],
+      "note": "The matn starts at ان (98) because Aisha, the last narrator, is named inside Abbad's story. In the collector's comment, ايضا (170) is comment between the cited chain's words, and اتم من هذا (172-174) is formula because it says how the cited version's wording relates to this one."
+    },
+    {
+      "hadith_id": 418026,
+      "segments": [[0, "chain"], [108, "link"], [111, "matn"]]
+    },
+    {
+      "hadith_id": 202356,
+      "segments": [[0, "chain"], [15, "link"], [16, "matn"], [68, "comment"]],
+      "note": "قال (15) is link and في حجه الوداع (16-18) starts the matn as the setting of the story. قال الربيع قال ابو عبيده ... اليوم (68-79) is comment: قال الربيع is the collector's marker, and Abu Ubayda's legal remark comes in the collector's comment, not inside the transmitted text."
+    },
+    {
+      "hadith_id": 312012,
+      "segments": [[0, "chain"], [20, "link"], [22, "matn"]]
+    },
+    {
+      "hadith_id": 413421,
+      "segments": [[0, "chain"], [29, "matn"]],
+      "note": "The matn starts at انه (29), a bare أنه that opens the narrator's own story; قال لابيه has an addressee, so no word is link."
+    },
+    {
+      "hadith_id": 550106,
+      "segments": [[0, "chain"], [19, "link"], [20, "matn"], [74, "chain"], [87, "formula"]]
+    },
+    {
+      "hadith_id": 160806,
+      "segments": [[0, "chain"], [18, "formula"], [24, "link"], [25, "matn"]],
+      "note": "وذكر حجه النبي وامره اياهم بالاحلال (18-23) is formula: a transmitter's summary of the part he leaves out, like وذكر الحديث, not the narrator's words. وانه (24) is the link to the Prophet; قال لهم (25-26) stays in the matn because it has an addressee."
+    },
+    {
+      "hadith_id": 203324,
+      "segments": [[0, "chain"], [17, "link"], [19, "matn"]],
+      "note": "قال في كنز وجده رجل في خربه جاهليه (19-26) starts the matn: it names the case the ruling answers, so it is treated like a قال with an addressee, and only ان النبي (17-18) is link."
+    },
+    {
+      "hadith_id": 52644,
+      "segments": [[0, "chain"], [25, "link"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 342536,
+      "segments": [[0, "chain"], [78, "link"], [82, "matn"]]
+    },
+    {
+      "hadith_id": 175763,
+      "segments": [[0, "chain"], [15, "link"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 536664,
+      "segments": [[0, "chain"], [25, "link"], [29, "matn"]]
+    }
+  ]
+}

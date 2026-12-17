@@ -1,0 +1,117 @@
+{
+  "batch": "batch-049",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 538903,
+      "segments": [[0, "chain"], [24, "link"], [27, "matn"], [36, "chain"], [64, "link"], [69, "formula"]]
+    },
+    {
+      "hadith_id": 39517,
+      "segments": [[0, "chain"], [18, "link"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 170861,
+      "segments": [[0, "chain"], [33, "link"], [34, "matn"]]
+    },
+    {
+      "hadith_id": 191790,
+      "segments": [[0, "chain"], [20, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 118897,
+      "segments": [[0, "chain"], [36, "link"], [39, "matn"], [42, "comment"]]
+    },
+    {
+      "hadith_id": 705121,
+      "segments": [[0, "chain"], [31, "link"], [35, "matn"], [61, "comment"], [62, "chain"], [68, "link"], [70, "formula"]],
+      "note": "Words 61-75 are Ibn Abd al-Barr citing a chain the dataset does not list: وروى (61) comment, يزيد بن الاخنس وكانت له صحبه (62-67) chain with the note on the narrator, عن النبي (68-69) link, and مثل حديث ابن عمر هذا سواء (70-75) formula pointing at the entry's matn. Keeping 68-75 all comment would also be defensible."
+    },
+    {
+      "hadith_id": 334831,
+      "segments": [[0, "comment"], [3, "link"], [7, "matn"], [18, "chain"], [46, "comment"]],
+      "note": "Gharib book layout: the matn comes before its chain. وقال ابو سليمان (0-2) is the collector naming himself, comment. في حديث النبي انه (3-6) is labelled link because it attributes what follows to the Prophet, by analogy with عن النبي ﷺ انه, though the words are the collector's heading and could be read as comment. قوله ... منه (46-55) is the collector's explanation, comment."
+    },
+    {
+      "hadith_id": 537568,
+      "segments": [[0, "chain"], [26, "link"], [30, "matn"], [33, "comment"]],
+      "note": "ويقال انما سمي الحجاز ... (33 to the end), the explanation of the name Hijaz with the poetry citations, reads as al-Fakihi's own gloss, so comment."
+    },
+    {
+      "hadith_id": 528595,
+      "segments": [[0, "chain"], [27, "matn"]],
+      "note": "The last narrator Jahima is named inside Muawiya's story, so the matn starts at the bare ان (27). وكمثل هذا القول (61-63) is the narrator saying the same answer came in each sitting, not a formula about another chain, so matn."
+    },
+    {
+      "hadith_id": 364174,
+      "segments": [[0, "chain"], [31, "link"], [35, "matn"], [48, "chain"], [80, "link"], [81, "matn"]]
+    },
+    {
+      "hadith_id": 363627,
+      "segments": [[0, "chain"], [42, "link"], [48, "matn"]],
+      "note": "اخبرنا (43) is vocalised as passive (أُخْبِرْنَا, we were told) with no narrator named, so قال اخبرنا ان رسول الله قال (42-47) is all link, as with انه بلغه ان رسول الله in 328354."
+    },
+    {
+      "hadith_id": 678906,
+      "segments": [[0, "chain"], [16, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 664108,
+      "segments": [[0, "chain"], [83, "link"], [89, "formula"], [91, "chain"], [98, "link"], [106, "matn"], [124, "formula"], [126, "matn"], [135, "comment"], [136, "chain"], [163, "formula"], [164, "matn"], [193, "chain"], [216, "formula"], [226, "matn"], [235, "comment"], [240, "chain"], [263, "formula"], [264, "comment"]],
+      "note": "In مثل حديث الزهري عن ابي سلمه عن ابي هريره (89-97) only مثل حديث is formula; the named chain is labelled chain because its link and matn follow at once (98-123) and the dataset lists the Abu Salama to Abu Hurayra chains. زاد فيه (124-125) gives the Nawfal chain's addition. Al-Mizzi's citations of al-Bukhari (136-234) and Muslim (240-263) are labelled chain, with ولفظه, مثل حديث ابي هريره هذا الا ان ابا بكر يزيد and نحوه as formula."
+    },
+    {
+      "hadith_id": 656559,
+      "segments": [[0, "chain"], [55, "link"], [63, "matn"]]
+    },
+    {
+      "hadith_id": 166394,
+      "segments": [[0, "chain"], [28, "link"], [29, "matn"], [54, "comment"]]
+    },
+    {
+      "hadith_id": 28791,
+      "segments": [[0, "chain"], [27, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 113707,
+      "segments": [[0, "chain"], [26, "link"], [27, "matn"]],
+      "note": "فذكر التشهد في الصلاه والتشهد في الحاجه (36-42) shortens the matn inside it and is followed by more matn; it says nothing about another chain's wording, so it stays matn instead of formula."
+    },
+    {
+      "hadith_id": 319008,
+      "segments": [[0, "chain"], [30, "link"], [37, "matn"]]
+    },
+    {
+      "hadith_id": 567382,
+      "segments": [[0, "chain"], [26, "link"], [28, "matn"], [46, "comment"], [47, "chain"], [53, "comment"], [58, "chain"], [70, "formula"], [71, "matn"], [73, "comment"], [82, "chain"], [107, "matn"], [113, "formula"]],
+      "note": "انه حدثه (26-27) is Kathir's lone verb before his story, labelled link like a lone قال. In Abu Nuaym's comment, وقال (70) introduces the different wording يوم حنين (71-72) of the cited Ali b. Abd al-Aziz chain, so formula then matn. قال حدثني ابناء قريظه (103-106) is labelled chain: the sons of Qurayza are Kathir's unnamed informants, though the dataset ends the chain at Kathir."
+    },
+    {
+      "hadith_id": 6983,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"], [56, "chain"], [67, "link"]],
+      "note": "Rule A (2026-11-09): Safwan's account of the man who asked Ibn Umar about the najwa (11-22) is chain; قال (23) is link, and the matn starts at يدنو (24). The suspended chain of Adam (56-68) has no matn after it; its closing سمعت النبي (67-68) is labelled link."
+    },
+    {
+      "hadith_id": 332794,
+      "segments": [[0, "chain"], [113, "link"], [117, "matn"]],
+      "note": "Ruling 4 (2026-11-08): Abu Asim's story about al-Mamun (24-92), which ends with al-Mamun giving his chain حدثنا الحمادان ... عن انس بن مالك (93-112), is chain from Abu Asim's قال (24) to the link (113-116). قال ابراهيم العسكر جناح (82-85), the narrator Ibrahim b. Yunus glossing a word inside the story, stays chain with the story around it."
+    },
+    {
+      "hadith_id": 489878,
+      "segments": [[0, "chain"], [30, "matn"], [134, "formula"]],
+      "note": "In ان الزبير بن العوام انه خاصم the doubled ان marks al-Zubayr as the narrator, so the matn starts at the bare انه (30). واحدهما يزيد علي صاحبه في القصه (134-139) compares the wordings of Yunus and al-Layth, so formula, whether Ibn Wahb or the collector said it."
+    },
+    {
+      "hadith_id": 8493,
+      "segments": [[0, "chain"], [17, "link"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 328354,
+      "segments": [[0, "chain"], [10, "link"], [15, "matn"]]
+    },
+    {
+      "hadith_id": 670310,
+      "segments": [[0, "chain"], [17, "link"], [20, "matn"]]
+    }
+  ]
+}

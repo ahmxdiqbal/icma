@@ -1,0 +1,114 @@
+{
+  "batch": "batch-005",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 423979,
+      "segments": [[0, "chain"], [48, "link"], [55, "matn"]],
+      "note": "Words 0-2 (الطبراني في الدعاء) open the chain with the collector's citation of al-Tabarani's book al-Du'a (the dataset marks a ta'liq here). Labelled chain as the start of the chain; في الدعاء could instead be comment, as a source note."
+    },
+    {
+      "hadith_id": 97863,
+      "segments": [[0, "chain"], [40, "link"], [41, "matn"], [90, "comment"]],
+      "note": "Words 13-39 are Ayyub's account of how the hadith reached him: Abu Qilaba told it to him, then pointed him to the man who had told it to Abu Qilaba, who said 'a relative of mine called Anas b. Malik told me'. Labelled chain because the words describe the passing on of the hadith, not its story. The dataset chain leaves out this unnamed man."
+    },
+    {
+      "hadith_id": 493225,
+      "segments": [[0, "chain"], [21, "link"], [23, "matn"], [34, "chain"], [51, "formula"]]
+    },
+    {
+      "hadith_id": 703790,
+      "segments": [[0, "chain"], [34, "link"], [37, "matn"]]
+    },
+    {
+      "hadith_id": 93580,
+      "segments": [[0, "chain"], [47, "link"], [48, "matn"], [78, "comment"], [79, "chain"], [82, "comment"], [84, "chain"]],
+      "note": "Words 38-41 (قال كثير: وحفظي سلمة) are the narrator Kathir b. Hisham's remark on the name of 'Abd Allah b. Salama (or Maslama), three steps earlier in the chain. Labelled chain, not comment, because a narrator says it and it describes a narrator."
+    },
+    {
+      "hadith_id": 700991,
+      "segments": [[0, "chain"], [27, "link"], [28, "matn"]],
+      "note": "The last narrator, Umm Habiba, is named inside Abu Umama's story of 'Anbasa's death, so the matn starts at لما (28) and the nested report حدثتني أنها سمعت رسول الله ﷺ ... يقول (111-120) stays matn. 'Anbasa, who passes the hadith from Umm Habiba to Abu Umama, is not in the dataset chain."
+    },
+    {
+      "hadith_id": 107237,
+      "segments": [[0, "chain"], [17, "link"], [18, "matn"]]
+    },
+    {
+      "hadith_id": 314206,
+      "segments": [[0, "chain"], [56, "formula"], [60, "link"], [61, "matn"]]
+    },
+    {
+      "hadith_id": 96975,
+      "segments": [[0, "chain"], [41, "link"], [45, "matn"], [54, "comment"], [55, "chain"], [71, "comment"], [72, "chain"], [78, "comment"], [93, "chain"], [97, "matn"]],
+      "note": "Words 86-87 (ولا تحفلوا) quote the matn inside the collector's comment to say which part he wants, so they stay comment. Words 97-119 are the matn the collector gives for the chain طاوس عن ابن عباس that he cites from the two Sahihs, so matn, including Tawus's question to Ibn 'Abbas and the answer."
+    },
+    {
+      "hadith_id": 367162,
+      "segments": [[0, "chain"], [45, "link"], [46, "matn"], [96, "comment"], [97, "chain"], [105, "comment"], [106, "chain"]]
+    },
+    {
+      "hadith_id": 490318,
+      "segments": [[0, "chain"], [38, "link"], [39, "matn"]]
+    },
+    {
+      "hadith_id": 305909,
+      "segments": [[0, "chain"], [52, "link"], [56, "matn"]]
+    },
+    {
+      "hadith_id": 387503,
+      "segments": [[0, "chain"], [19, "link"], [22, "matn"]]
+    },
+    {
+      "hadith_id": 557860,
+      "segments": [[0, "chain"], [31, "link"], [35, "matn"]]
+    },
+    {
+      "hadith_id": 653917,
+      "segments": [[0, "chain"], [45, "link"], [49, "matn"]]
+    },
+    {
+      "hadith_id": 493062,
+      "segments": [[0, "chain"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 425579,
+      "segments": [[0, "chain"], [59, "matn"]]
+    },
+    {
+      "hadith_id": 659937,
+      "segments": [[0, "chain"], [43, "link"], [46, "matn"]]
+    },
+    {
+      "hadith_id": 118632,
+      "segments": [[0, "chain"], [35, "link"], [40, "matn"]]
+    },
+    {
+      "hadith_id": 196402,
+      "segments": [[0, "chain"], [1, "link"], [4, "matn"]],
+      "note": "Word 0 (وبه) stands for the whole chain given before this entry ('and with the same chain'). Labelled chain, not formula, because it points at the chain and says nothing about the wording."
+    },
+    {
+      "hadith_id": 191433,
+      "segments": [[0, "chain"], [20, "link"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 665432,
+      "segments": [[0, "chain"], [61, "link"], [62, "matn"], [107, "comment"], [108, "chain"], [118, "comment"]],
+      "note": "Words 93-94 (وليس بالبقيع) gloss the place name النقيع inside the story. Labelled matn as a narrator's gloss passed on with the story; it should be comment if it is al-Mizzi's own remark."
+    },
+    {
+      "hadith_id": 355927,
+      "segments": [[0, "chain"], [42, "link"], [44, "matn"]]
+    },
+    {
+      "hadith_id": 326982,
+      "segments": [[0, "chain"], [43, "matn"]]
+    },
+    {
+      "hadith_id": 328241,
+      "segments": [[0, "chain"], [14, "link"], [21, "matn"], [37, "comment"]],
+      "note": "Words 37-42 (الخشاش: الهوام ودواب الأرض وما أشبهها) explain a rare word of the matn. In a book on rare words this reads as Abu 'Ubayd's own gloss, so comment."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "batch": "batch-029",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 355132,
+      "segments": [[0, "chain"], [31, "link"], [32, "matn"]]
+    },
+    {
+      "hadith_id": 4999,
+      "segments": [[0, "chain"], [15, "link"], [16, "matn"]]
+    },
+    {
+      "hadith_id": 368876,
+      "segments": [[0, "chain"], [37, "link"], [41, "matn"], [57, "comment"]]
+    },
+    {
+      "hadith_id": 14921,
+      "segments": [[0, "chain"], [21, "link"], [37, "matn"], [82, "comment"]],
+      "note": "Words 108-122 (وقد روى صفوان بن عمرو عن عبد الله بن بسر صاحب النبي ﷺ غير هذا الحديث) name a teacher and student for other hadiths, not a chain of this one, so they stay comment. If every chain the collector names in a comment should be chain, 110-117 (صفوان بن عمرو عن عبد الله بن بسر) would be chain. Rule C (2026-11-09): the verse the Prophet explains, في قوله ويسقى من ماء صديد يتجرعه with the editor's verse reference (23-35), stands before his first word, so the link runs from عن النبي ﷺ (21) through قال (36), and the matn starts at يقرب (37)."
+    },
+    {
+      "hadith_id": 664589,
+      "segments": [[0, "chain"], [115, "link"], [116, "matn"], [126, "comment"]]
+    },
+    {
+      "hadith_id": 392665,
+      "segments": [[0, "chain"], [19, "matn"], [126, "chain"], [145, "matn"], [149, "formula"], [155, "matn"]],
+      "note": "ʿUmar is the last narrator of both chains, so قال قال عمر بن الخطاب (14-18 and 140-144) is chain, and there is no link: his report does not open with words tying it to the Prophet. الآية (125), meaning the rest of the verse, is kept in the matn; it abbreviates the Quran quotation, not another chain's wording."
+    },
+    {
+      "hadith_id": 601614,
+      "segments": [[0, "chain"], [53, "link"], [56, "matn"]]
+    },
+    {
+      "hadith_id": 3897,
+      "segments": [[0, "chain"], [83, "matn"], [85, "chain"], [90, "matn"], [92, "formula"]],
+      "note": "Words 76-93 are al-Bukhari's note on two wordings. قال عبد العزيز بن صهيب عن أنس (76-82) is the dataset's chain 4822, so chain, and its words من عرينة (83-84) are matn. وقال أبو قلابة عن أنس (85-89) names the entry's own main chains again to give their wording من عكل (90-91); I labelled it chain to match, but under the convention that names pointing back at the entry's own chains stay comment it would be comment, or formula like وفي رواية فلان. ذكر القصة (92-93) is a closing formula. Ruling 4 (2026-11-08): Abū Rajāʾ's story of ʿUmar b. ʿAbd al-ʿAzīz's council (30-75), which ends with Abū Qilāba answering ʿAnbasa's question with إياي حدثه أنس بن مالك, tells how the hadith was received from Abū Qilāba, so it is chain; the entry gives no link and no whole matn."
+    },
+    {
+      "hadith_id": 202027,
+      "segments": [[0, "chain"], [6, "link"], [12, "matn"]],
+      "note": "بلغني (7) says Jabir b. Zayd heard it without naming from whom. I kept it in the link (6-11, قال بلغني عن رسول الله ﷺ أنه) because those words tie him to the Prophet; it could be read as chain instead."
+    },
+    {
+      "hadith_id": 537597,
+      "segments": [[0, "chain"], [24, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 155276,
+      "segments": [[0, "chain"], [18, "link"], [22, "matn"], [27, "comment"]],
+      "note": "The link is قالت سمعت رسول الله (18-21) and the matn starts at يقرأ (22), because يقرأ reports what the Prophet did, where يقول would only introduce his words. Words 27-49 (فقيل لسفيان ... عن ابن عباس عن أمه) are an exchange about the chain (Tammām b. ʿAbbās or Ibn ʿAbbās) that al-Ḥumaydī reports. I labelled them comment as a note on narrators; since Sufyān is a narrator in the chain, the rule that narrators' remarks stay in the matn could make them matn."
+    },
+    {
+      "hadith_id": 356137,
+      "segments": [[0, "chain"], [27, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 63656,
+      "segments": [[0, "chain"], [35, "link"], [36, "matn"], [74, "formula"]]
+    },
+    {
+      "hadith_id": 313843,
+      "segments": [[0, "chain"], [25, "link"], [29, "matn"]]
+    },
+    {
+      "hadith_id": 375325,
+      "segments": [[0, "chain"], [51, "link"], [55, "matn"]]
+    },
+    {
+      "hadith_id": 26167,
+      "segments": [[0, "chain"], [12, "link"], [13, "matn"]]
+    },
+    {
+      "hadith_id": 366049,
+      "segments": [[0, "chain"], [34, "link"], [38, "matn"], [60, "chain"], [81, "formula"], [84, "matn"], [101, "comment"], [111, "chain"], [119, "comment"], [120, "chain"]],
+      "note": "Words 60-83: Abū Ḥāzim, a narrator in the chain, speaks again to add a second chain (al-Nuʿmān b. Abī ʿAyyāsh from Abū Saʿīd al-Khudrī) that the dataset does not list. Following the rule for a narrator who adds a chain, 60-80 are chain, وهو يزيد منها (81-83) is formula like وزاد, and the added words 84-100 are matn. Words 101-109 (قال أبو سعيد الدارمي: تأويله عندنا في أهل الردة): al-Dārimī is a narrator in the chain, so the rule on narrators' remarks could make this matn; I labelled it comment because it is an interpretation the collector quotes, not part of the hadith as narrated. In the closing source note, في الصحيح (112-113) and من وجهين آخرين (121-123) are kept inside the cited chains as descriptions of them."
+    },
+    {
+      "hadith_id": 398408,
+      "segments": [[0, "chain"], [32, "link"], [33, "matn"], [65, "chain"], [71, "link"], [72, "matn"], [93, "comment"], [99, "chain"]]
+    },
+    {
+      "hadith_id": 320784,
+      "segments": [[0, "chain"], [31, "matn"], [75, "chain"], [77, "formula"], [79, "chain"], [91, "link"], [92, "matn"]],
+      "note": "Words 75-96: Yaḥyā al-Qaṭṭān, a narrator in the chain, adds Fuḍayl b. ʿIyāḍ's chain, which the dataset does not list. قال يحيى (75-76) is chain under the rule for a narrator who adds a chain, وزاد فيه (77-78) is formula, Fuḍayl's chain (79-90) is chain, the lone قال (91) is link, and the added words (92-96) are matn."
+    },
+    {
+      "hadith_id": 307738,
+      "segments": [[0, "chain"], [80, "link"], [83, "matn"], [113, "comment"]]
+    },
+    {
+      "hadith_id": 416395,
+      "segments": [[0, "chain"], [44, "matn"], [81, "comment"]]
+    },
+    {
+      "hadith_id": 255625,
+      "segments": [[0, "chain"], [15, "matn"]]
+    },
+    {
+      "hadith_id": 428673,
+      "segments": [[0, "chain"], [20, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 577180,
+      "segments": [[0, "chain"], [127, "link"], [132, "matn"]]
+    },
+    {
+      "hadith_id": 198118,
+      "segments": [[0, "chain"], [61, "link"], [65, "matn"], [82, "chain"], [130, "formula"], [133, "matn"]]
+    }
+  ]
+}

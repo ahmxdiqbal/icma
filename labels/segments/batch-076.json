@@ -1,0 +1,113 @@
+{
+  "batch": "batch-076",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 713626,
+      "segments": [[0, "chain"], [22, "link"], [23, "matn"], [66, "chain"], [98, "link"], [99, "matn"], [111, "formula"]],
+      "note": "Word 98 يذكر (in سمع أبا هريرة يذكر أن أبا بكر قال للنبي) is Abu Hurayra's verb of telling before his story, so it is labelled link like a lone قال; the matn starts at أن (99)."
+    },
+    {
+      "hadith_id": 492231,
+      "segments": [[0, "chain"], [18, "link"], [19, "matn"], [60, "chain"], [69, "formula"], [72, "comment"], [76, "formula"], [77, "matn"], [82, "chain"], [88, "link"], [89, "matn"], [90, "chain"], [102, "link"], [104, "formula"], [114, "matn"], [117, "comment"]],
+      "note": "Words 72-75 ولم يذكر ابن عباس say this chain leaves out Ibn Abbas, so they are comment, not formula (they are about the chain, not its wording). Word 76 قال introduces this chain's own words after مثل هذا الحديث, so it is formula like إلا أنه قال; word 88 قال comes straight after the chain with no formula, so it is link like a lone قال. Words 104-108 في امرأة ثابت بن قيس are the collector naming the case that مثل ذلك points at, labelled formula with it. Word 116 ابيقال is أبي and قال run together; labelled matn to finish the name جميلة ابنة أبي, so the comment starts at أبو عبيد (117)."
+    },
+    {
+      "hadith_id": 88098,
+      "segments": [[0, "chain"], [21, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 372126,
+      "segments": [[0, "chain"], [40, "link"], [43, "matn"], [50, "comment"], [51, "chain"], [52, "comment"], [54, "chain"]]
+    },
+    {
+      "hadith_id": 424912,
+      "segments": [[0, "chain"], [24, "link"], [25, "matn"]]
+    },
+    {
+      "hadith_id": 320019,
+      "segments": [[0, "chain"], [54, "link"], [57, "matn"]]
+    },
+    {
+      "hadith_id": 325238,
+      "segments": [[0, "chain"], [46, "link"], [55, "matn"]]
+    },
+    {
+      "hadith_id": 204698,
+      "segments": [[0, "chain"], [27, "link"], [31, "matn"], [73, "chain"], [91, "formula"], [96, "matn"]]
+    },
+    {
+      "hadith_id": 533143,
+      "segments": [[0, "chain"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 142382,
+      "segments": [[0, "chain"], [39, "link"], [40, "matn"], [49, "chain"], [78, "link"], [81, "formula"], [89, "matn"], [100, "comment"]],
+      "note": "Words 83-88 ولم يذكر ما لم يطعم الطعام say which words Hisham's chain lacks, so they are formula, the quoted words included, since those words are not this chain's. Words 89-99 قال قتادة: هذا ما لم يطعما الطعام ... غسلا جميعا are the remark of Qatada, a narrator in the chain, given after this chain's formula, so they are matn; the collector could not have heard Qatada himself."
+    },
+    {
+      "hadith_id": 388122,
+      "segments": [[0, "chain"], [18, "link"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 669408,
+      "segments": [[0, "chain"], [32, "link"], [33, "matn"], [45, "comment"], [46, "chain"], [55, "link"], [63, "matn"], [76, "comment"], [80, "chain"], [91, "link"], [97, "matn"]]
+    },
+    {
+      "hadith_id": 567066,
+      "segments": [[0, "chain"], [25, "matn"], [69, "comment"], [70, "chain"], [86, "formula"], [87, "comment"], [88, "chain"]]
+    },
+    {
+      "hadith_id": 316534,
+      "segments": [[0, "chain"], [42, "link"], [44, "matn"]]
+    },
+    {
+      "hadith_id": 574824,
+      "segments": [[0, "chain"], [74, "link"], [77, "matn"]],
+      "note": "Words 51-54 وفي حديث الصفار: حدثني are the collector's note that al-Saffar's chain has حدثني where the other has حدثنا. The note concerns the chain's transmission words, not the matn, so it is labelled chain, like a note on a narrator; comment would also be defensible."
+    },
+    {
+      "hadith_id": 118102,
+      "segments": [[0, "chain"], [35, "link"], [37, "chain"], [84, "link"], [88, "matn"], [108, "formula"], [110, "comment"]],
+      "note": "Words 35-36 عن النبي ﷺ end the first chain, which is followed directly by the next chain and shares its matn; labelled link because they tie that chain to the Prophet."
+    },
+    {
+      "hadith_id": 671447,
+      "segments": [[0, "chain"], [7, "link"], [10, "matn"], [26, "chain"], [36, "link"], [38, "formula"]]
+    },
+    {
+      "hadith_id": 423897,
+      "segments": [[0, "chain"], [57, "link"], [58, "matn"]]
+    },
+    {
+      "hadith_id": 195319,
+      "segments": [[0, "chain"], [14, "link"], [19, "matn"]],
+      "note": "The entry continues the one before it. Words 0-6 قال: وسألت الزهري عن صلاة الوسطى؟ فقال are the narrator (Ibn Namir) asking al-Zuhri, who answers with this chain; labelled chain as the setting of the transmission. They could also be read as part of the matn, since the closing وكان عبد الله يرى صلاة العصر صلاة الوسطى answers the question."
+    },
+    {
+      "hadith_id": 351464,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"], [50, "chain"], [59, "formula"]]
+    },
+    {
+      "hadith_id": 380761,
+      "segments": [[0, "chain"], [19, "link"], [22, "matn"]],
+      "note": "Words 31-48 وقال: وكان عثمان بن عفان وسعيد بن المسيب يقولان ... do not name the speaker of وقال, most likely Ibn Wahb continuing; labelled matn as a narrator's remark passed on with the hadith. If the collector is the speaker, they would be comment."
+    },
+    {
+      "hadith_id": 344185,
+      "segments": [[0, "chain"], [30, "link"], [31, "matn"]]
+    },
+    {
+      "hadith_id": 460639,
+      "segments": [[0, "chain"], [17, "link"], [18, "matn"]]
+    },
+    {
+      "hadith_id": 204440,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"], [69, "chain"], [96, "formula"]]
+    },
+    {
+      "hadith_id": 201084,
+      "segments": [[0, "chain"], [17, "link"], [21, "matn"]]
+    }
+  ]
+}

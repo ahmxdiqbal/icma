@@ -1,0 +1,115 @@
+{
+  "batch": "batch-044",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 714134,
+      "segments": [[0, "chain"], [28, "link"], [38, "matn"]]
+    },
+    {
+      "hadith_id": 28233,
+      "segments": [[0, "chain"], [18, "link"], [22, "matn"]]
+    },
+    {
+      "hadith_id": 94252,
+      "segments": [[0, "chain"], [53, "link"], [56, "matn"], [70, "comment"], [77, "chain"]],
+      "note": "له شاهد في صحيح مسلم من حديث (70-76) is the collector's comment. صحيح مسلم names the book, not Muslim as the head of a cited chain, so it stays comment; the chain it cites, العلاء عن أبيه عن أبي هريرة (77-82), is chain because the entry does not otherwise give it."
+    },
+    {
+      "hadith_id": 561493,
+      "segments": [[0, "chain"], [29, "link"], [33, "matn"]]
+    },
+    {
+      "hadith_id": 215237,
+      "segments": [[0, "chain"], [8, "link"], [9, "matn"]]
+    },
+    {
+      "hadith_id": 113218,
+      "segments": [[0, "chain"], [21, "link"], [22, "matn"]]
+    },
+    {
+      "hadith_id": 311013,
+      "segments": [[0, "chain"], [15, "link"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 705646,
+      "segments": [[0, "chain"], [61, "link"], [64, "matn"]]
+    },
+    {
+      "hadith_id": 490449,
+      "segments": [[0, "chain"], [37, "link"], [41, "matn"]]
+    },
+    {
+      "hadith_id": 651496,
+      "segments": [[0, "chain"], [45, "link"], [46, "matn"]]
+    },
+    {
+      "hadith_id": 423982,
+      "segments": [[0, "chain"], [23, "link"], [31, "matn"]]
+    },
+    {
+      "hadith_id": 391712,
+      "segments": [[0, "chain"], [28, "link"], [29, "matn"]],
+      "note": "Rule A (2026-11-09): ʿAbd Allāh b. Shaqīq's question to ʿĀʾisha (16-27) is chain; فقالت (28) is link, and the matn starts at كان (29)."
+    },
+    {
+      "hadith_id": 660074,
+      "segments": [[0, "chain"], [78, "link"], [79, "matn"], [127, "formula"]],
+      "note": "The closing الآية (126) after the quoted verse stays matn: it shortens the Quran quote, not the hadith, and says nothing about another chain's wording, so it is not treated like a closing الحديث. The editor's insertion سورة الفرقان آية 68 (122-125) takes the matn label around it."
+    },
+    {
+      "hadith_id": 555150,
+      "segments": [[0, "chain"], [15, "link"], [16, "matn"]],
+      "note": "Rule A (2026-11-09), with al-Shafi'i, the last narrator, read as the Companion: al-Rabi's account of the question put to him (11-14) is chain; فقال (15) is link, and the matn starts at هو (16). قالالشافعي قال الشاعر (34-36, the first two words run together in the source) is al-Shafi'i speaking again inside al-Rabi's report, so it stays matn rather than starting a new chain or comment."
+    },
+    {
+      "hadith_id": 319601,
+      "segments": [[0, "chain"], [30, "link"], [31, "matn"], [48, "comment"], [49, "chain"], [54, "comment"]],
+      "note": "In أخرجه البخاري عن حجاج عن شعبة كما ذكرناه, البخاري عن حجاج عن شعبة (49-53) is chain because the entry does not otherwise give that chain. كما ذكرناه (54-55) is kept as comment; it could be read as a formula claiming al-Bukhari's wording is the same as the one given."
+    },
+    {
+      "hadith_id": 424243,
+      "segments": [[0, "chain"], [24, "link"], [30, "matn"]],
+      "note": "وأحسب بل لا أشك أن مسلما قص الحديث فذكر ... (34-73) is al-Shafi'i, a narrator in the chain, recalling the fuller story Muslim b. Khalid told. Al-Rabi passes it on with the hadith, so it stays matn rather than comment."
+    },
+    {
+      "hadith_id": 519779,
+      "segments": [[0, "chain"], [11, "matn"], [80, "chain"], [93, "formula"]],
+      "note": "The chain turns into a story at أنه طاف مع أبي عقال (11): Abu Iqal (Hilal b. Zayd) is named inside Dawud b. Ajlan's story, and Anas inside Abu Iqal's, so the matn starts where the first story starts. Each narrator tells of circling the Kaaba in the rain with his teacher, so one could instead count the repeated circling as part of the chain and start the matn at Abu Iqal's story, طفت (45), or at Anas's words, استأنفوا (64). قال أبو محمد الخزاعي حدثني محمد بن أبي عمر عن داود بن عجلان (80-92) is al-Khuzai, who passed al-Azraqi's book on, adding his own chain (dataset chain 451821), so it is chain, and بإسناده مثله (93-94) is formula."
+    },
+    {
+      "hadith_id": 533140,
+      "segments": [[0, "chain"], [25, "link"], [28, "matn"], [38, "chain"], [49, "formula"], [50, "chain"], [62, "comment"]],
+      "note": "ولم يرفعه (62-63) is labelled comment: it says the third chain stops at Jarir instead of reaching the Prophet, a remark on the chain rather than on how its wording relates to the first chain's."
+    },
+    {
+      "hadith_id": 570217,
+      "segments": [[0, "chain"], [78, "link"], [79, "matn"], [134, "comment"]],
+      "note": "زاد اللؤلؤي: البلخي، ثم اتفقا (53-57) sits inside the chain and says one of the two chains adds al-Balkhi to Hamid b. Yahya's name; it is about the chain's wording, not the matn's, so it stays chain rather than formula. وسأله إسماعيل بن أمية فحدثناه الزهري (62-67) describes how al-Zuhri came to tell it and stays chain, though Ismail b. Umayya is not a narrator. The closing comment (134-166) names Abu Dawud and Hamid b. Yahya, but they point back at the entry's own chain, so they stay comment."
+    },
+    {
+      "hadith_id": 196390,
+      "segments": [[0, "chain"], [22, "matn"]]
+    },
+    {
+      "hadith_id": 356004,
+      "segments": [[0, "chain"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 88685,
+      "segments": [[0, "chain"], [35, "link"], [36, "matn"], [67, "formula"], [75, "matn"]]
+    },
+    {
+      "hadith_id": 600997,
+      "segments": [[0, "chain"], [55, "link"], [60, "matn"]]
+    },
+    {
+      "hadith_id": 367159,
+      "segments": [[0, "chain"], [39, "link"], [40, "matn"], [70, "comment"]]
+    },
+    {
+      "hadith_id": 357848,
+      "segments": [[0, "chain"], [51, "link"], [52, "matn"], [90, "formula"], [96, "comment"]]
+    }
+  ]
+}

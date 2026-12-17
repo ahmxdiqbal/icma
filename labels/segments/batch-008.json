@@ -1,0 +1,118 @@
+{
+  "batch": "batch-008",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 464669,
+      "segments": [[0, "chain"], [20, "link"], [21, "matn"], [106, "chain"], [124, "formula"], [125, "chain"], [144, "formula"]],
+      "note": "Words 18-19 أن عائشة repeat the last narrator right after عن عائشة; labelled chain, with قالت (20) as link. Rule A (2026-11-09): in the third chain, قال كنت عند عائشة (140-143) is chain, so that chain runs up to فذكر نحوه (144)."
+    },
+    {
+      "hadith_id": 315145,
+      "segments": [[0, "chain"], [18, "matn"]]
+    },
+    {
+      "hadith_id": 425676,
+      "segments": [[0, "chain"], [49, "matn"]]
+    },
+    {
+      "hadith_id": 177475,
+      "segments": [[0, "chain"], [20, "link"], [21, "matn"], [94, "chain"], [103, "formula"]]
+    },
+    {
+      "hadith_id": 70284,
+      "segments": [[0, "chain"], [25, "link"], [26, "matn"]]
+    },
+    {
+      "hadith_id": 18596,
+      "segments": [[0, "chain"], [14, "link"], [18, "matn"], [58, "chain"], [77, "link"], [81, "matn"], [85, "formula"]]
+    },
+    {
+      "hadith_id": 320193,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"], [46, "comment"]],
+      "note": "Words 32-45 وسمعت ابن أبي شيبة يقول: لم أسمع أحدا يقول: إذا زالت الشمس غير وكيع are labelled matn as a narrator's remark the chain passes on (most likely قطن reporting his teacher Ibn Abi Shayba; the collector is too late to have heard him). It is a remark about the wording, so comment is also a defensible reading."
+    },
+    {
+      "hadith_id": 416470,
+      "segments": [[0, "matn"], [95, "comment"], [96, "chain"], [99, "comment"], [101, "chain"], [165, "link"], [169, "formula"]],
+      "note": "The entry starts in the middle of a matn: فإني سمعت رسول الله ﷺ يقول (0-4) is Abu Hurayra's reply inside the story of the full hadith (اقرأ بها في نفسك فإني سمعت ...), so it is labelled matn, not link. إلى آخر السورة (92-94) stays matn as a shortening inside the quoted text, though it may be the collector's. In رواه مسلم بن الحجاج في الصحيح عن أحمد بن جعفر ..., the words في الصحيح (99-100) are comment between the cited chain's words."
+    },
+    {
+      "hadith_id": 157541,
+      "segments": [[0, "chain"], [86, "link"], [89, "matn"], [121, "formula"]]
+    },
+    {
+      "hadith_id": 698773,
+      "segments": [[0, "chain"], [35, "link"], [39, "matn"]]
+    },
+    {
+      "hadith_id": 336158,
+      "segments": [[0, "chain"], [33, "link"], [37, "matn"], [58, "comment"], [112, "chain"], [144, "formula"], [146, "chain"], [183, "link"], [184, "matn"], [189, "formula"], [192, "comment"]]
+    },
+    {
+      "hadith_id": 267717,
+      "segments": [[0, "chain"], [15, "link"], [19, "matn"], [30, "comment"]],
+      "note": "Ruling 3 (2026-11-08): everything after the two sayings, قال أبو سلمة: كان أبو هريرة يحدثهما كليهما ... أم نسخ أحد القولين الآخر (30-160), is Abu Salama's own account of Abu Hurayra's later silence on لا عدوى, his exchange with al-Harith, and Abu Salama's closing doubt, so it is comment, the sayings quoted inside it included. Its opening (30-42) names Abu Hurayra as Abu Salama's source; it is not labelled chain, in line with the dataset's chain ending at Abu Salama."
+    },
+    {
+      "hadith_id": 517940,
+      "segments": [[0, "chain"], [104, "link"], [105, "matn"], [283, "comment"], [284, "chain"], [286, "comment"], [288, "formula"], [290, "matn"], [366, "comment"], [367, "chain"]],
+      "note": "Words 283-377 are the collector citing Ibn Ishaq's version: وذكر (comment), ابن إسحاق (chain; a chain the entry does not otherwise give), هذا الخبر (comment), وقال فيه (formula, as with وقال فلان في حديثه), the quoted words (matn), ذكره (comment, like رواه) and عن محمد بن الوليد بن نويفع عن كريب عن ابن عباس (chain). The glosses of Hamza b. al-Harith (127-135, 247-253) are a narrator's, so matn. قال يقول عبد الله بن عباس فما سمعنا بوافد قوم كان أفضل من ضمام بن ثعلبة (350-365) is Ibn ʿAbbās's own remark; he is the Companion of the cited chain, and a Companion's own words stay matn (ruling 3 as limited by Ahmed, 2026-11-08)."
+    },
+    {
+      "hadith_id": 410698,
+      "segments": [[0, "chain"], [63, "link"], [67, "matn"]],
+      "note": "فذكر ما قد (0-2), the collector's lead-in to the first chain, is labelled chain like كما قد حدثنا. ثم اجتمعا (61-62) is chain as joining words; فقالا (63) is the two Companions' قال and starts the link."
+    },
+    {
+      "hadith_id": 493698,
+      "segments": [[0, "chain"], [41, "link"], [42, "matn"], [50, "chain"], [60, "formula"], [63, "comment"]],
+      "note": "قال أحمد بن شعيب: لم يرو هذا الحديث عن حفص إلا أبو داود الحفري (63-76) is labelled comment: a critic's note after the closing formula, although al-Nasa'i is the collector's teacher in the second chain. رأيت رسول الله ﷺ (42-44) is kept in the matn as an eyewitness report, not a link."
+    },
+    {
+      "hadith_id": 494848,
+      "segments": [[0, "chain"], [27, "link"], [30, "matn"], [45, "comment"]],
+      "note": "وهو سلمة بن صخر (45-48) identifies the man in the story; labelled comment as the collector's identification, but it could be a narrator's gloss and so matn."
+    },
+    {
+      "hadith_id": 344257,
+      "segments": [[0, "chain"], [42, "link"], [43, "matn"], [58, "comment"]],
+      "note": "Words 58-132, from واعلم, are the author's own discussion with no قال marker; labelled comment. The list وروى عنه: عمر بن الخطاب ... وابن عباس، أنه كان يكبر أربعا (75-110) gives bare Companion names, not chains, so it stays comment like a bare رواه مسلم."
+    },
+    {
+      "hadith_id": 90919,
+      "segments": [[0, "chain"], [37, "link"], [38, "matn"], [55, "formula"], [57, "comment"], [58, "chain"]]
+    },
+    {
+      "hadith_id": 407819,
+      "segments": [[0, "chain"], [19, "link"], [20, "matn"], [30, "formula"], [33, "matn"], [37, "formula"], [43, "matn"]],
+      "note": "وربما قال: النقير والمزفت (33-36) is labelled matn as words quoted for Shu'ba's chain, with في حديث شعبة (30-32) and في حديثهما جميعا وفي حديث شعبة (37-42) as formula. The punctuation leaves unclear whether في حديثهما جميعا closes the shared list or the وربما قال variant; the labels are the same either way."
+    },
+    {
+      "hadith_id": 418209,
+      "segments": [[0, "chain"], [48, "link"], [49, "matn"]]
+    },
+    {
+      "hadith_id": 380919,
+      "segments": [[0, "chain"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 655547,
+      "segments": [[0, "chain"], [56, "formula"], [58, "chain"], [72, "link"], [76, "matn"], [103, "comment"], [104, "chain"]]
+    },
+    {
+      "hadith_id": 141006,
+      "segments": [[0, "chain"], [25, "link"], [29, "matn"], [46, "comment"]]
+    },
+    {
+      "hadith_id": 151325,
+      "segments": [[0, "chain"], [24, "link"], [25, "matn"]],
+      "note": "وقال سليمان: ابن قرط (17-20) records one teacher's form of the Companion's name; labelled chain as a note on a narrator, not formula, since it concerns the chain and not the matn."
+    },
+    {
+      "hadith_id": 308064,
+      "segments": [[0, "chain"], [19, "link"], [20, "matn"], [48, "comment"], [49, "chain"], [58, "comment"], [59, "chain"], [96, "formula"], [97, "comment"]],
+      "note": "وبالإسناد إلى ابن عرفة (0-3) refers back to the book's earlier chain up to Ibn Arafa; labelled chain, since it stands for the chain itself and makes no claim about wording, unlike بهذا الإسناد مثله."
+    }
+  ]
+}

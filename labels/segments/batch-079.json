@@ -1,0 +1,118 @@
+{
+  "batch": "batch-079",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 493535,
+      "segments": [[0, "chain"], [29, "link"], [30, "matn"]]
+    },
+    {
+      "hadith_id": 311602,
+      "segments": [[0, "chain"], [14, "link"], [15, "matn"]]
+    },
+    {
+      "hadith_id": 311178,
+      "segments": [[0, "chain"], [11, "link"], [15, "matn"]]
+    },
+    {
+      "hadith_id": 351543,
+      "segments": [[0, "chain"], [21, "link"], [25, "matn"], [43, "chain"], [49, "formula"]]
+    },
+    {
+      "hadith_id": 533941,
+      "segments": [[0, "chain"], [23, "link"], [25, "matn"]]
+    },
+    {
+      "hadith_id": 395220,
+      "segments": [[0, "chain"], [19, "link"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 635401,
+      "segments": [[0, "chain"], [21, "comment"], [30, "chain"], [56, "link"], [57, "matn"], [64, "chain"], [95, "link"], [97, "formula"], [98, "comment"]],
+      "note": "Words 21-29 (قال وهذا الحديث يعرف مرفوعا من حديث بحر السقاء) and 98-111 (قال أبو جعفر ولا يصح ...) are al-Uqayli's own remarks. He is in Ibn Asakir's chain, but these are a critic's notes on the transmission, not words passed on with the hadith, so both are comment; بحر السقاء and أبي رجاء inside them point back at the entry's own chains and stay comment. عن النبي ﷺ before مثله (95-96) is labelled link although no matn follows."
+    },
+    {
+      "hadith_id": 538215,
+      "segments": [[0, "chain"], [27, "link"], [29, "matn"], [92, "chain"], [117, "formula"], [118, "comment"]],
+      "note": "ولم يرفعه (118-119) is labelled comment: the collector's note that the second chain stops at Ibn Umar instead of reaching the Prophet. It could also be read as part of the formula نحوه, describing how this version differs."
+    },
+    {
+      "hadith_id": 14797,
+      "segments": [[0, "chain"], [41, "link"], [44, "matn"], [117, "comment"]]
+    },
+    {
+      "hadith_id": 362055,
+      "segments": [[0, "chain"], [45, "link"], [46, "matn"], [65, "chain"], [75, "link"], [76, "matn"], [125, "formula"], [127, "comment"]],
+      "note": "Rule A (2026-11-09), applied to the chain added inside the matn: the visit to Ḥudhayfa b. Asīd (65-74) is chain and قال (75) is link; the matn resumes at his own words أفلا أخبرك (76), an offer rather than the Prophet speaking, so rule C does not move it. Ibn Masʿūd's saying before the visit (40-64) stays matn as the story the hadith answers. أخرجه مسلم من حديث ابن جريج (127-132) is kept as comment: Muslim's own teachers are not given, and ابن جريج points back at the entry's own chains, so it reads as a bare source note rather than a cited chain. قال سمعت عبد الله بن مسعود (39-44) is chain and يقول (45) link, as transmission wording for Ibn Masʿūd's words, although the dataset gives no chain to him."
+    },
+    {
+      "hadith_id": 155895,
+      "segments": [[0, "chain"], [21, "link"], [26, "matn"], [44, "chain"], [60, "matn"]],
+      "note": "Muhammad b. Ibrahim speaks again at 44 and gives Sa'id b. al-Musayyib's confirmation from Abu Hurayra (chain 195815), labelled chain through أبي هريرة (59). Words 60-95 (ولكن أخبرني من شهد عمر يستسقي بالناس ... حتى مطرنا) are Sa'id's separate report about Umar from an unnamed witness, which no dataset chain lists. They are labelled matn as a narrator's remark passed on with the hadith, but they are not Abu Hurayra's wording, so chain 195815 should not take them as its own; أخبرني من شهد could instead be read as an unlisted chain. قال العلماء بها يزعمون (79-82) is al-Abbas's reply inside the story, not a gloss."
+    },
+    {
+      "hadith_id": 311857,
+      "segments": [[0, "chain"], [28, "matn"], [74, "chain"], [99, "formula"]]
+    },
+    {
+      "hadith_id": 76931,
+      "segments": [[0, "chain"], [39, "link"], [47, "matn"], [56, "comment"], [75, "chain"], [102, "link"], [110, "comment"], [111, "formula"]],
+      "note": "مرسلا (110) is labelled comment: al-Hakim's note that the chain he cites skips the Companion. It could also be read as part of the formula نحوه. عن رسول الله صلى الله عليه وآله وسلم (102-109) before it is labelled link although no matn follows."
+    },
+    {
+      "hadith_id": 328080,
+      "segments": [[0, "chain"], [33, "link"], [40, "matn"], [72, "comment"]],
+      "note": "Rule A and B (2026-11-09): Muʿāwiya's letter to al-Mughīra, through فكتب إليه المغيرة (13-32), is chain. By rule C, al-Mughīra's words open with أني سمعته يقول, so the link runs through the setting إذا انصرف من الصلاة (33-39) and the matn starts at لا إله إلا الله (40)."
+    },
+    {
+      "hadith_id": 11114,
+      "segments": [[0, "chain"], [20, "link"], [21, "matn"], [28, "chain"], [36, "link"], [37, "matn"], [60, "chain"], [70, "formula"], [76, "matn"], [84, "formula"]],
+      "note": "قال أبو الزبير وسمعت جابر بن عبد الله (28-35) restates the same chain to introduce a second report from Jabir; it is labelled chain by the rule for a narrator who speaks again, with يقول (36) as link, though no separate dataset chain corresponds to it. ولم يقل أرقي (84-86) is labelled formula: the collector's words on how this chain's wording differs."
+    },
+    {
+      "hadith_id": 673273,
+      "segments": [[0, "chain"], [17, "link"], [18, "matn"], [47, "chain"], [57, "link"], [61, "matn"], [64, "comment"], [74, "chain"], [88, "formula"], [92, "matn"]],
+      "note": "Ruling 3 (2026-11-08): قال وأكثر علمي أني قد سمعته منه ولكني أشك فيه (64-73) is Shuʿba's doubt after the hadith, so comment. ورفعه إلى عبد الله (53-56) is labelled chain. The قال after في هذا الحديث (91) is labelled formula as the word introducing this chain's own words."
+    },
+    {
+      "hadith_id": 164926,
+      "segments": [[0, "chain"], [23, "link"], [25, "matn"], [28, "chain"], [43, "link"], [45, "formula"], [46, "comment"], [67, "chain"]],
+      "note": "عن النبي ﷺ before بنحوه (43-44) is labelled link although no matn follows."
+    },
+    {
+      "hadith_id": 342537,
+      "segments": [[0, "chain"], [81, "link"], [85, "matn"]]
+    },
+    {
+      "hadith_id": 608698,
+      "segments": [[0, "chain"], [80, "link"], [88, "matn"], [93, "comment"], [120, "chain"], [128, "comment"]],
+      "note": "Ruling 4 (2026-11-08): al-Hasan b. Arafa's story of following Ibn al-Mubarak to Zamzam (4-67), which tells how he heard the hadith from him, is chain, including Ibn al-Mubarak's self-naming فأنا عبد الله بن المبارك المروزي (62-67), and runs on into the chain Ibn al-Mubarak recites (68-79); then the link (80-87) and ماء زمزم لما شرب له (88-92). Ruling 3: the frame story after the hadith, ثم قال ابن المبارك ... ثم شربه and قال الحسن بن عرفة: فما رأيت أكثر شربا من يومئذ (93-113), is comment. Words 114-137 are Abd al-Aziz al-Kattani's note on the chain: he is in the dataset chain, but this is a critic's remark, so it is comment, and the variant chain he cites (عن ابن المبارك فقالوا عن محمد بن المنكدر, 120-127) is labelled chain."
+    },
+    {
+      "hadith_id": 651121,
+      "segments": [[0, "chain"], [34, "link"], [37, "matn"]]
+    },
+    {
+      "hadith_id": 659852,
+      "segments": [[0, "chain"], [88, "link"], [89, "matn"], [384, "formula"], [398, "chain"], [440, "link"], [441, "matn"], [449, "formula"]],
+      "note": "In the last version, حتى أكرينا . . . الحديث فذكره: the editor's dots suggest الحديث (449) is the closing formula, so 449-450 are formula; but the first version reads أكرينا الحديث, so الحديث may belong to the matn. كذا قال (45-46) after خلف بن موسى بن خلف is al-Khatib's remark on the name inside the chain and is kept as chain."
+    },
+    {
+      "hadith_id": 487299,
+      "segments": [[0, "chain"], [19, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 424708,
+      "segments": [[0, "chain"], [15, "matn"]]
+    },
+    {
+      "hadith_id": 418726,
+      "segments": [[0, "chain"], [38, "link"], [40, "matn"]]
+    },
+    {
+      "hadith_id": 542613,
+      "segments": [[0, "chain"], [26, "link"], [30, "matn"], [45, "comment"]],
+      "note": "قال الواقدي كان طلحة ... (45-68) is al-Baladhuri quoting al-Waqidi's description of Talha; labelled comment like a collector's قال الشافعي, though it could be read as a separate report with a one-name chain."
+    }
+  ]
+}

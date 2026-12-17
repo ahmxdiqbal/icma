@@ -1,0 +1,115 @@
+{
+  "batch": "batch-080",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 320220,
+      "segments": [[0, "chain"], [29, "link"], [34, "matn"]]
+    },
+    {
+      "hadith_id": 275580,
+      "segments": [[0, "chain"], [20, "link"], [25, "matn"]]
+    },
+    {
+      "hadith_id": 201143,
+      "segments": [[0, "chain"], [49, "link"], [53, "matn"]],
+      "note": "Rule A and B (2026-11-09): ʿĀʾisha's account of Fāṭima's request to Abū Bakr, through فقال لها أبو بكر (25-48), is chain. By rule C, his words إن رسول الله ﷺ قال (49-52) are link, and the matn starts at لا (53)."
+    },
+    {
+      "hadith_id": 511841,
+      "segments": [[0, "chain"], [25, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 381709,
+      "segments": [[0, "chain"], [7, "matn"]],
+      "note": "Words 20-22 (لرجل من القوم), set off by dashes, say whom يا أعور addresses. Read as the narrator's aside and kept in the matn; if it is Abu Yusuf's own gloss it would be comment."
+    },
+    {
+      "hadith_id": 337991,
+      "segments": [[0, "chain"], [67, "link"], [71, "matn"]],
+      "note": "Words 53-66 (قال أدركت أربعين شيخا من التابعين كلهم يحدثونا عن أصحاب رسول الله ﷺ) are labelled chain, not matn: they stand for the two unnamed narrators the dataset lists as <mubham>."
+    },
+    {
+      "hadith_id": 368896,
+      "segments": [[0, "matn"], [36, "chain"], [64, "link"], [66, "formula"]],
+      "note": "Words 0-35 end a matn that begins two entries earlier (Shu'ab no. 1603, hadith 368894). The dataset's two chains for this entry are that entry's chain (al-Hakim or al-Sulami, al-Asamm, Abu Umayya, al-Tayalisi, Shu'ba ...), which is not in this text. The chain in this text (36-63: al-Asamm's قال, Abu Umayya, Umar b. Yunus, Jahdam, Umar b. Sulayman ...) is not among the dataset's chains."
+    },
+    {
+      "hadith_id": 680274,
+      "segments": [[0, "chain"], [27, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 290267,
+      "segments": [[0, "chain"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 337166,
+      "segments": [[0, "chain"], [37, "link"], [38, "matn"]]
+    },
+    {
+      "hadith_id": 714838,
+      "segments": [[0, "chain"], [26, "link"], [27, "matn"], [68, "comment"], [69, "chain"], [75, "formula"], [78, "matn"], [86, "comment"]],
+      "note": "وقالت (78), after وقال في الحديث, is kept with the words quoted for Abu l-Aswad's chain (matn), not labelled link: it marks a passage from the middle of his version."
+    },
+    {
+      "hadith_id": 12084,
+      "segments": [[0, "chain"], [13, "formula"], [15, "chain"], [25, "link"], [26, "matn"]]
+    },
+    {
+      "hadith_id": 384354,
+      "segments": [[0, "chain"], [8, "link"], [11, "matn"]]
+    },
+    {
+      "hadith_id": 598178,
+      "segments": [[0, "chain"], [49, "matn"], [110, "chain"], [147, "matn"], [151, "formula"]]
+    },
+    {
+      "hadith_id": 320350,
+      "segments": [[0, "chain"], [36, "link"], [37, "matn"]]
+    },
+    {
+      "hadith_id": 64659,
+      "segments": [[0, "chain"], [26, "link"], [31, "matn"]]
+    },
+    {
+      "hadith_id": 149094,
+      "segments": [[0, "chain"], [23, "link"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 665752,
+      "segments": [[0, "chain"], [40, "link"], [47, "matn"], [82, "comment"], [83, "chain"], [89, "comment"]],
+      "note": "بالإسناد المذكور آنفا (6-8) is labelled chain, not formula: it stands for the narrators between al-Daraji and al-Tabarani given earlier in the book, the chain continues after it, and it says nothing about wording."
+    },
+    {
+      "hadith_id": 88268,
+      "segments": [[0, "chain"], [40, "link"], [41, "matn"], [82, "comment"]],
+      "note": "Rule A (2026-11-09): Sālim's question to Jābir (30-39) is chain; قال (40) is link, and the matn starts at كنا (41). وذكر عطشا أصابهم (45-47) is kept in the matn: a narrator's summary inside the story, which then goes on; it does not point at another chain's wording."
+    },
+    {
+      "hadith_id": 442163,
+      "segments": [[0, "chain"], [16, "link"], [33, "matn"], [82, "chain"], [95, "formula"], [98, "matn"], [101, "comment"]],
+      "note": "في قوله and the verse Mujāhid explains, with the قال after it (16-32), are link, as the link runs up to the speaker's first word (rule C, 2026-11-09); the matn starts at هذا (33). بنحوه وزاد فيه (95-97) is formula and وهي بدر الصغرى (98-100) the second chain's added words. قال ابن جريج ... (101-170) is Ibn Jurayj's own account after the hadith, not Mujāhid's words, so it is comment (rule of 2026-11-08)."
+    },
+    {
+      "hadith_id": 301108,
+      "segments": [[0, "chain"], [16, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 568290,
+      "segments": [[0, "comment"], [3, "chain"], [22, "link"], [23, "matn"], [43, "comment"], [47, "chain"], [56, "comment"], [58, "chain"], [96, "link"], [97, "matn"], [101, "formula"]]
+    },
+    {
+      "hadith_id": 306863,
+      "segments": [[0, "chain"], [31, "link"], [35, "matn"]]
+    },
+    {
+      "hadith_id": 661688,
+      "segments": [[0, "chain"], [73, "link"], [77, "matn"]]
+    },
+    {
+      "hadith_id": 171433,
+      "segments": [[0, "chain"], [15, "link"], [17, "matn"], [48, "chain"], [64, "formula"]],
+      "note": "قال أنس أخبرني بعض ولدي ... (34-47) is Anas's own remark; he is the Companion, and a Companion's own words stay matn (ruling 3 as limited by Ahmed, 2026-11-08)."
+    }
+  ]
+}

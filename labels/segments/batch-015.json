@@ -1,0 +1,115 @@
+{
+  "batch": "batch-015",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 398407,
+      "segments": [[0, "chain"], [52, "link"], [56, "matn"]]
+    },
+    {
+      "hadith_id": 298035,
+      "segments": [[0, "chain"], [48, "link"], [51, "matn"], [54, "chain"], [84, "link"], [86, "formula"]],
+      "note": "Rules A, B and C (2026-11-09): the narrator's question to Umm Salama, أنها سألتها فقالت إني امرأة أطيل ذيلي وأمشي في المكان القذر, and فقالت أم سلمة (34-47) are chain; قال رسول الله (48-50) is link and the matn starts at يطهره (51)."
+    },
+    {
+      "hadith_id": 353747,
+      "segments": [[0, "chain"], [11, "link"], [14, "matn"]]
+    },
+    {
+      "hadith_id": 548945,
+      "segments": [[0, "chain"], [28, "link"], [32, "matn"]]
+    },
+    {
+      "hadith_id": 561541,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 307857,
+      "segments": [[0, "chain"], [38, "link"], [39, "matn"], [51, "comment"], [82, "chain"], [84, "comment"], [86, "chain"], [88, "comment"], [105, "chain"]],
+      "note": "Words 51-116 are the collector's comment on the hundred Qutayba hadiths (partly copied from Abu Ali al-Sadafi's hand). The names in 'عن قتيبة بن سعيد يرويها أبو عثمان العيار عن شيوخه عن السراج عنه' (56-68) restate this entry's own chain, so they stay comment. 'البخاري ومسلم' (82-83) and 'عن قتيبة' (86-87) are a cited chain the entry does not otherwise give, labelled chain, with 'في صحيحيهما' between them left comment; the bare 'أخرجها البخاري' and 'أخرجها مسلم' stay comment. 'على أبي الخطاب بن واجب عن ابن سعادة وابن أبي ليلى عنه' (105-116) is the collector's own chain to Abu Ali, labelled chain. I left 'وقد قرأت جميعها' (102-104) as comment, by analogy with روى in the doc's example, though قرأت could also be read as a transmission word of that chain."
+    },
+    {
+      "hadith_id": 116223,
+      "segments": [[0, "chain"], [29, "link"], [30, "matn"], [38, "chain"], [72, "formula"]]
+    },
+    {
+      "hadith_id": 393078,
+      "segments": [[0, "chain"], [29, "matn"], [72, "chain"], [95, "matn"], [103, "formula"], [105, "chain"], [107, "link"], [110, "formula"]],
+      "note": "'ثم ذكر عن معاذ عن رسول الله ﷺ مثله' (103-110) is split as formula 'ثم ذكر', chain 'عن معاذ', link 'عن رسول الله ﷺ', formula 'مثله', because the collector names Mu'adh as the narrator there although in the first version Mu'adh appears only inside Aslam's story. Labelling all of 103-110 formula would also be defensible."
+    },
+    {
+      "hadith_id": 413975,
+      "segments": [[0, "chain"], [31, "link"], [35, "matn"], [48, "comment"], [49, "chain"], [63, "link"], [65, "formula"], [67, "chain"], [79, "formula"]],
+      "note": "'يشير إلى أبي بكر وعمر رضي الله عنهما وأرضاهما' (39-47) kept as matn: other versions of this hadith carry the narrator's 'وأشار إلى أبي بكر وعمر', so it reads as part of the report. 'رضي الله عنهما وأرضاهما' is probably a later pious addition and takes the label of the words around it. If the whole phrase is read as the collector's gloss, 39-47 would be comment."
+    },
+    {
+      "hadith_id": 308594,
+      "segments": [[0, "chain"], [18, "link"], [19, "matn"], [39, "comment"], [40, "chain"], [41, "comment"], [45, "chain"], [52, "comment"]]
+    },
+    {
+      "hadith_id": 510956,
+      "segments": [[0, "chain"], [30, "link"], [34, "matn"], [38, "comment"]]
+    },
+    {
+      "hadith_id": 323223,
+      "segments": [[0, "chain"], [42, "link"], [46, "matn"]]
+    },
+    {
+      "hadith_id": 365056,
+      "segments": [[0, "chain"], [37, "link"], [44, "matn"]]
+    },
+    {
+      "hadith_id": 32300,
+      "segments": [[0, "chain"], [25, "link"], [26, "matn"], [58, "chain"], [77, "link"], [79, "formula"]]
+    },
+    {
+      "hadith_id": 385320,
+      "segments": [[0, "chain"], [18, "link"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 143872,
+      "segments": [[0, "comment"], [2, "chain"], [24, "link"], [25, "matn"], [38, "comment"], [46, "chain"], [55, "comment"]],
+      "note": "'وأما الذي' (0-1) is al-Bayhaqi's connecting phrase, labelled comment. 'هكذا قال طاوس وكان ينكر الإيضاع' (38-43) read as al-Bayhaqi's remark rather than a narrator's, so comment. In 'وكذا روي عن ابن عباس وعن الفضل بن عباس وعن عطاء' the cited authorities with their عن (46-54) are labelled chain, as chains the entry does not otherwise give; 'وكذا روي' stays comment. 'بلغه عن النبي ﷺ' (73-75) stays comment: it is the collector's guess about what reached al-Shafi'i, not a cited chain."
+    },
+    {
+      "hadith_id": 519359,
+      "segments": [[0, "chain"], [22, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 12537,
+      "segments": [[0, "chain"], [14, "link"], [18, "matn"], [90, "comment"], [93, "chain"], [98, "comment"], [128, "chain"], [141, "link"], [142, "matn"], [148, "formula"]],
+      "note": "In 'وفي الباب عن عبد الله بن عمرو' (91-97), 'عن عبد الله بن عمرو' (93-97) is labelled chain as a cited chain the entry does not otherwise give, and 'وفي الباب' stays comment. If Tirmidhi's وفي الباب references should be comment throughout, 93-97 becomes comment. 'وسمعت محمدا يقول' (101-103) is comment: al-Bukhari is cited for an opinion, not as a narrator."
+    },
+    {
+      "hadith_id": 466557,
+      "segments": [[0, "chain"], [14, "link"], [16, "matn"], [18, "formula"], [20, "matn"]],
+      "note": "'قال الشعبي' (18-19) labelled formula: it marks 20-32 as al-Sha'bi's words alone, after 'حرم جاريته' given for Qatada and al-Sha'bi together (the partial-wording case of a bare 'قال فلان' for one of the joined teachers). The words are a narrator's (Ma'mar's), not the collector's, so matn is the alternative."
+    },
+    {
+      "hadith_id": 373921,
+      "segments": [[0, "chain"], [52, "link"], [53, "matn"]]
+    },
+    {
+      "hadith_id": 157193,
+      "segments": [[0, "chain"], [13, "link"], [14, "matn"]]
+    },
+    {
+      "hadith_id": 125818,
+      "segments": [[0, "chain"], [36, "link"], [41, "matn"], [67, "chain"], [97, "formula"], [102, "link"]],
+      "note": "'قال رسول الله ﷺ' (102-104) are the words quoted for Ibn Abi Shayba's chains after 'فذكره بنحوه إلا أنه قال'. They differ only in the link (قال رسول الله instead of سمعت رسول الله يقول), so I labelled them link rather than matn."
+    },
+    {
+      "hadith_id": 703088,
+      "segments": [[0, "chain"], [63, "link"], [64, "matn"], [82, "comment"], [87, "formula"], [93, "matn"], [96, "chain"], [117, "formula"], [119, "matn"]]
+    },
+    {
+      "hadith_id": 116283,
+      "segments": [[0, "chain"], [48, "link"], [49, "matn"], [68, "formula"], [70, "matn"], [82, "comment"]],
+      "note": "'قال رجل' (32-33) labelled chain: the unnamed man is the narrator between Abu Ubayda and Adi (the dataset chain skips him). 'مختصر' (82) labelled comment with 'كلهم ثقات': it is al-Daraqutni's remark that the text is abridged, not a relation between two chains' wordings; formula is the alternative. Rule A (2026-11-09): the man's account of asking about ʿAdī's hadith and going to him (34-47) is chain; فقال (48) is link and the matn starts at بعث (49)."
+    },
+    {
+      "hadith_id": 347281,
+      "segments": [[0, "chain"], [15, "link"], [19, "matn"]]
+    }
+  ]
+}

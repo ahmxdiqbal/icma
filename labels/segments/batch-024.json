@@ -1,0 +1,117 @@
+{
+  "batch": "batch-024",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 310630,
+      "segments": [[0, "chain"], [8, "link"], [12, "matn"]]
+    },
+    {
+      "hadith_id": 558849,
+      "segments": [[0, "chain"], [34, "link"], [35, "matn"]]
+    },
+    {
+      "hadith_id": 684163,
+      "segments": [[0, "chain"], [29, "link"], [33, "matn"]],
+      "note": "Words 33-39 (شيئا ما سمعته قبلها ولا بعدها قال) are Abu al-Darda's aside between the link and the Prophet's words. Labelled matn as a remark a narrator passes on with the hadith; they could also be read as part of the link."
+    },
+    {
+      "hadith_id": 415143,
+      "segments": [[0, "chain"], [43, "link"], [50, "matn"], [61, "formula"], [64, "matn"], [81, "comment"]],
+      "note": "فذكر الحديث وفيه (61-63) is formula and the passage quoted after it (64-80) matn. Words 81-119 (فأوجب رسول الله ﷺ الصدقة ... وبالله تعالى التوفيق) are Ibn Hazm's own reasoning with no marker; labelled comment. Rule A (2026-11-09): Anas's account of the letter Abū Bakr wrote him is chain through الصديق (42); كتب له هذا الكتاب لما وجهه إلى البحرين (43-49) is link, with كتب as the say-verb after the name, and the matn starts at the letter, بسم (50)."
+    },
+    {
+      "hadith_id": 309990,
+      "segments": [[0, "chain"], [130, "formula"], [132, "chain"], [154, "link"], [157, "matn"], [175, "comment"], [176, "chain"], [200, "formula"], [201, "chain"], [220, "formula"], [222, "comment"], [223, "chain"], [252, "formula"], [253, "comment"], [254, "chain"], [265, "formula"], [266, "comment"]],
+      "note": "واللفظ له inside the chain (130-131) is labelled formula. In the takhrij, أخرجه and وأخرجه are comment, and each named collector with the chain he is cited for is chain, following the رواه مسلم عن قتيبة convention; في الطهارة (178-179) and فيه (224) stay inside those chains as descriptors. به, نحوه and بمعناه after the cited chains are formula."
+    },
+    {
+      "hadith_id": 74203,
+      "segments": [[0, "chain"], [38, "link"], [42, "matn"], [52, "comment"]]
+    },
+    {
+      "hadith_id": 234807,
+      "segments": [[0, "chain"], [24, "link"], [25, "matn"], [35, "formula"], [37, "matn"], [39, "chain"], [45, "link"], [46, "matn"]],
+      "note": "Words 39-45 (قال سلام وسمعت أبا إسحاق مرة قال) are Sallam speaking again to add what he once heard from Abu Ishaq. Labelled chain, with the closing قال as link, by the rule for a narrator who adds a chain inside the matn; it could instead be read as a variant introduced like قال فلان (formula)."
+    },
+    {
+      "hadith_id": 703513,
+      "segments": [[0, "chain"], [35, "link"], [40, "matn"], [50, "comment"], [51, "chain"], [70, "link"], [72, "chain"], [91, "formula"]],
+      "note": "ورواه (50) is comment and Sufyan's cited chain (51-69) chain. Its closing عن النبي ﷺ (70-71) is labelled link although no matn follows; al-Bayhaqi then gives his own chain to Sufyan (72-90), closed by the formula فذكره (91). Rule C (2026-11-09): كان رسول الله ﷺ يقول is treated like سمعت رسول الله ﷺ يقول, so the link runs from 35 through 39, with any setting before the Prophet's first word, and the matn starts at 40."
+    },
+    {
+      "hadith_id": 408376,
+      "segments": [[0, "chain"], [24, "link"], [26, "matn"]]
+    },
+    {
+      "hadith_id": 373399,
+      "segments": [[0, "chain"], [40, "link"], [44, "matn"]]
+    },
+    {
+      "hadith_id": 557985,
+      "segments": [[0, "chain"], [30, "link"], [31, "matn"]]
+    },
+    {
+      "hadith_id": 121074,
+      "segments": [[0, "chain"], [55, "matn"], [97, "formula"], [101, "comment"], [102, "chain"], [108, "comment"], [112, "chain"], [124, "comment"], [136, "chain"], [157, "comment"], [163, "chain"], [185, "comment"], [194, "chain"], [208, "link"], [210, "comment"], [228, "chain"], [243, "comment"], [330, "chain"], [344, "link"], [345, "matn"]],
+      "note": "رواه (101) is comment and مسلم في الصحيح عن أبي كامل (102-107) chain, by the رواه مسلم عن قتيبة convention with في الصحيح kept inside. al-Bayhaqi's chains for the statements of Ali b. al-Madini (136-156) and al-Bukhari (163-184) are chain; the statements themselves are comment because they are notes on a narrator, not a hadith. In al-Bukhari's remark, قال and وقال before the cited chains (193, 227) are comment like روى in the guide's example, عن النبي ﷺ (208-209) is link with no matn after it, and في اللحوم is comment. The report al-Bayhaqi cites at the end keeps its words (345-364) as matn, with يقول (344) as link."
+    },
+    {
+      "hadith_id": 375372,
+      "segments": [[0, "chain"], [48, "link"], [52, "matn"], [59, "comment"], [60, "chain"]],
+      "note": "رواه (59) is comment and مسلم في الصحيح عن أبي بكر ... بن أبي شيبة (60-72) chain, by the رواه مسلم عن قتيبة convention with في الصحيح kept inside."
+    },
+    {
+      "hadith_id": 570806,
+      "segments": [[0, "chain"], [46, "link"], [47, "matn"], [115, "comment"]],
+      "note": "Word 0 (ما of ما أخبرنا) leads from al-Khatib's preceding sentence into the chain; labelled chain, like كما قد حدثنا. The names of the two women at the end (115-124) are al-Khatib's comment."
+    },
+    {
+      "hadith_id": 358389,
+      "segments": [[0, "chain"], [73, "link"], [74, "matn"], [102, "formula"]],
+      "note": "Rule A (2026-11-09): the question put to Ibn ʿUmar, قيل لابن عمر ألا تجاهد (68-72), is chain; قال (73) is link, and the matn starts at إن (74)."
+    },
+    {
+      "hadith_id": 310568,
+      "segments": [[0, "chain"], [4, "link"], [5, "matn"]]
+    },
+    {
+      "hadith_id": 560109,
+      "segments": [[0, "chain"], [40, "matn"]]
+    },
+    {
+      "hadith_id": 32512,
+      "segments": [[0, "chain"], [15, "link"], [18, "matn"], [37, "chain"], [54, "link"], [56, "formula"]]
+    },
+    {
+      "hadith_id": 321593,
+      "segments": [[0, "chain"], [99, "link"], [100, "matn"]]
+    },
+    {
+      "hadith_id": 493689,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"], [95, "chain"], [111, "formula"], [114, "chain"], [125, "formula"], [129, "comment"]]
+    },
+    {
+      "hadith_id": 412961,
+      "segments": [[0, "chain"], [22, "link"], [26, "matn"], [45, "chain"], [68, "link"], [71, "formula"], [72, "chain"], [100, "link"], [103, "formula"], [107, "matn"]]
+    },
+    {
+      "hadith_id": 713854,
+      "segments": [[0, "chain"], [30, "link"], [34, "matn"]]
+    },
+    {
+      "hadith_id": 659161,
+      "segments": [[0, "chain"], [82, "link"], [83, "matn"], [100, "formula"], [105, "matn"], [130, "comment"]],
+      "note": "Words 115-129 (وكانت لا تعد نفسها ... حتى قامت) read as a narrator's remark passed on with the hadith, explaining why Umm Atiyya did not count herself, so matn; they could instead be Ibn al-Athir's own remark. The قال after وفي رواية أبي عمرو (104) is kept in the formula."
+    },
+    {
+      "hadith_id": 350636,
+      "segments": [[0, "chain"], [25, "link"], [27, "chain"], [53, "link"], [56, "matn"], [76, "formula"], [82, "link"], [84, "matn"]],
+      "note": "أن النبي ﷺ (25-26) is the first chain's link, cut off by the second chain. After the formula وقال ابن أبي شيبة في حديثه (76-81), the repeated أن النبي ﷺ (82-83) is labelled link and Ibn Abi Shayba's wording matn from 84."
+    },
+    {
+      "hadith_id": 254111,
+      "segments": [[0, "chain"], [9, "link"], [10, "matn"]]
+    }
+  ]
+}

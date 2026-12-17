@@ -1,0 +1,117 @@
+{
+  "batch": "batch-057",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 544060,
+      "segments": [[0, "chain"], [26, "link"], [33, "matn"], [38, "chain"], [45, "formula"], [47, "matn"]],
+      "note": "Words 38-44 (قال ابن شهاب وسمعت ابن المسيب يقول) are al-Zuhri adding a second chain, labelled chain with يقول as its transmission verb; مثل ذلك (45-46) is the formula. قال: فلا أدري ... (47-62) is a narrator's doubt (most likely al-Zuhri's) after the formula, kept matn as in قال الحسن: فلا أدري."
+    },
+    {
+      "hadith_id": 331344,
+      "segments": [[0, "comment"], [15, "chain"], [54, "link"], [55, "matn"]],
+      "note": "Words 0-14 (وقال في حديث أبي بكر ... كان رجلا مطارا) are the collector's heading for the rare word مطار, quoting the hadith before any chain is given; labelled comment, not matn."
+    },
+    {
+      "hadith_id": 307946,
+      "segments": [[0, "chain"], [91, "link"], [95, "matn"], [106, "comment"]],
+      "note": "بإفادة صاحبنا أبي الحجاج بن عبد الرحمن (22-28) says who arranged the licence to transmit; kept chain as a description of the transmission, although Abu al-Hajjaj is not a narrator in it (the dataset makes him the collector of chain 314089). The closing remark on Abd al-Wahhab (106-125) has no marker but is the collector's note on a narrator, so comment."
+    },
+    {
+      "hadith_id": 145861,
+      "segments": [[0, "chain"], [23, "comment"], [26, "chain"], [31, "link"], [32, "matn"], [51, "comment"], [67, "chain"], [88, "formula"], [91, "chain"], [108, "link"], [110, "formula"], [111, "comment"], [155, "chain"], [161, "link"], [163, "matn"], [188, "comment"]],
+      "note": "الشك من الربيع (23-25) is a remark on the chain by someone later than al-Rabi', labelled comment inside the chain. قد رواه في مواضع عن الشافعي عن سفيان عن عبيد الله بن عمر لم يشك فيه (51-66) restates the entry's own first chain without the doubt, so its names stay comment under the convention for names that point back at the entry's chains. قال الشافعي ... (119-152 and 188-208) are al-Shafi'i's own legal remarks, which al-Bayhaqi quotes; al-Shafi'i is in the chain, but these are not part of the hadith, so comment. In قال أحمد: وروينا عن زيد بن جارية الأنصاري أنه قال: استصغر ... (153-187), قال أحمد is comment, وروينا عن زيد بن جارية الأنصاري is chain (روينا read as the collector's own transmission verb, as in entry 120022), أنه قال is link and the report is matn. عن النبي ﷺ before مثله (108-109) is labelled link."
+    },
+    {
+      "hadith_id": 171612,
+      "segments": [[0, "chain"], [13, "link"], [14, "matn"]]
+    },
+    {
+      "hadith_id": 496607,
+      "segments": [[0, "chain"], [17, "link"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 698694,
+      "segments": [[0, "chain"], [37, "link"], [42, "matn"]],
+      "note": "قال: كان رسول الله ﷺ يقول (37-41) labelled link, by analogy with أن نبي الله ﷺ كان يقول in the link list; the matn starts at اللهم (42). If كان ... يقول should count as the start of a story, the matn would start at 38."
+    },
+    {
+      "hadith_id": 700769,
+      "segments": [[0, "chain"], [36, "link"], [40, "matn"], [59, "comment"]],
+      "note": "Everything from فأخبر النبي ﷺ (59) to the end is al-Kalabadhi's explanation, labelled comment, including the hadiths and verses it quotes without chains (for example 172-185 وقال النبي ﷺ: لو تعلمون ..., 186-207 وفي بعض الأخبار ..., 464-473 فقال النبي ﷺ: فإذا انكسف ...)."
+    },
+    {
+      "hadith_id": 179655,
+      "segments": [[0, "chain"], [17, "link"], [18, "matn"]],
+      "note": "The dataset's chain 220446 (Ahmad b. Mani' ... al-Muttalib ← Ibn Abbas) does not match the text, which gives Musaddad ← Yahya ← Zayd al-Ammi ← Abu al-Siddiq al-Naji ← Abu Sa'id. Labelled from the text."
+    },
+    {
+      "hadith_id": 401496,
+      "segments": [[0, "chain"], [19, "link"], [23, "matn"], [27, "comment"]]
+    },
+    {
+      "hadith_id": 703557,
+      "segments": [[0, "chain"], [64, "link"], [65, "matn"]]
+    },
+    {
+      "hadith_id": 181126,
+      "segments": [[0, "chain"], [35, "link"], [43, "matn"]],
+      "note": "Ruling 2 (2026-11-08): the person the Prophet speaks to, لفاطمه رضي الله عنها (39-42), belongs to the link (35-42); the matn starts at قومي (43)."
+    },
+    {
+      "hadith_id": 338607,
+      "segments": [[0, "chain"], [38, "link"], [45, "matn"]]
+    },
+    {
+      "hadith_id": 370414,
+      "segments": [[0, "link"], [2, "matn"]],
+      "note": "The text has no chain; وعن النبي ﷺ leans on the previous entry's chain, so the entry starts with the link."
+    },
+    {
+      "hadith_id": 523355,
+      "segments": [[0, "chain"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 300107,
+      "segments": [[0, "chain"], [12, "link"], [13, "matn"]]
+    },
+    {
+      "hadith_id": 120022,
+      "segments": [[0, "chain"], [6, "link"], [10, "matn"], [38, "chain"], [72, "formula"], [73, "comment"]]
+    },
+    {
+      "hadith_id": 502573,
+      "segments": [[0, "chain"], [37, "link"], [40, "matn"], [54, "formula"], [58, "comment"], [74, "chain"], [141, "formula"]],
+      "note": "رواه عبد الصمد بن معقل وعبد الله بن سعيد بن أبي عاصم عن وهب عن النعمان مثله (58-73) names chains the entry then gives in full (74-140), so under the convention for names that point at the entry's own chains it stays comment, مثله included; the entry's own formula for those chains is the closing نحوه (141). The matn starts at يذكر الرقيم (40), since يذكر has the topic as its object; أنه سمع النبي ﷺ (37-39) is the link."
+    },
+    {
+      "hadith_id": 495680,
+      "segments": [[0, "chain"], [33, "link"], [34, "matn"], [97, "comment"], [98, "chain"], [101, "comment"], [102, "chain"]],
+      "note": "رواه مسلم عن يحيى ورواه البخاري عن طريق يزيد بن زريع follows the رواه مسلم عن قتيبة convention: رواه (97) and ورواه (101) are comment, مسلم عن يحيى (98-100) and البخاري عن طريق يزيد بن زريع (102-107) are chain, with عن طريق taken as joining words."
+    },
+    {
+      "hadith_id": 489023,
+      "segments": [[0, "chain"], [30, "link"], [32, "matn"]]
+    },
+    {
+      "hadith_id": 342889,
+      "segments": [[0, "chain"], [53, "matn"]]
+    },
+    {
+      "hadith_id": 224784,
+      "segments": [[0, "chain"], [8, "link"], [12, "matn"]]
+    },
+    {
+      "hadith_id": 401459,
+      "segments": [[0, "chain"], [19, "link"], [20, "matn"]]
+    },
+    {
+      "hadith_id": 153686,
+      "segments": [[0, "chain"], [13, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 61505,
+      "segments": [[0, "chain"], [23, "link"], [24, "matn"]]
+    }
+  ]
+}

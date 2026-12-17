@@ -1,0 +1,114 @@
+{
+  "batch": "batch-016",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 97448,
+      "segments": [[0, "chain"], [22, "link"], [25, "matn"], [35, "comment"]],
+      "note": "وفي الباب عن عبد الله بن مسعود ... وأنس (35-52) stays comment: it lists Companions who have other hadiths on the topic, not chains of this one. In هكذا روى نافع عن ابن عمر عن النبي ﷺ أنه قال: تفضل صلاة الجميع ... درجة (60-79) the names point back at the entry's own chain, so the whole remark, with the version it quotes to contrast twenty-seven with twenty-five, stays comment."
+    },
+    {
+      "hadith_id": 164852,
+      "segments": [[0, "chain"], [41, "link"], [42, "matn"], [58, "comment"]]
+    },
+    {
+      "hadith_id": 507794,
+      "segments": [[0, "chain"], [37, "link"], [41, "matn"], [49, "comment"]]
+    },
+    {
+      "hadith_id": 193903,
+      "segments": [[0, "chain"], [39, "link"], [43, "matn"]]
+    },
+    {
+      "hadith_id": 154334,
+      "segments": [[0, "chain"], [19, "link"], [20, "matn"]]
+    },
+    {
+      "hadith_id": 253550,
+      "segments": [[0, "chain"], [19, "link"], [22, "matn"]]
+    },
+    {
+      "hadith_id": 271753,
+      "segments": [[0, "chain"], [22, "link"], [25, "matn"], [58, "comment"], [65, "chain"], [69, "comment"], [74, "chain"], [79, "comment"]],
+      "note": "al-Tabarani's closing remark cites a chain the entry does not give: يحيى بن سعيد الأنصاري (65-68) narrating from Ismail, and عن يحيى إسماعيل بن عياش (74-78); these are labelled chain. The frame لم يرو هذا الحديث عن إسماعيل إلا, and يزيد بن عياض and وعن يزيد شيبان, which point back at the entry's own chain, stay comment. Labelling the whole remark comment would be the simpler alternative."
+    },
+    {
+      "hadith_id": 85533,
+      "segments": [[0, "chain"], [27, "link"], [28, "matn"], [37, "comment"], [38, "chain"], [49, "formula"]]
+    },
+    {
+      "hadith_id": 488257,
+      "segments": [[0, "chain"], [38, "link"], [39, "matn"]]
+    },
+    {
+      "hadith_id": 433637,
+      "segments": [[0, "chain"], [17, "link"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 4751,
+      "segments": [[0, "chain"], [25, "matn"]],
+      "note": "Rules A and B (2026-11-09): قال كنت عند أنس وعنده ابنة له and قال أنس (16-24) are chain; the matn starts at جاءت (25), and the exchange with Anas's daughter after his story stays matn."
+    },
+    {
+      "hadith_id": 132706,
+      "segments": [[0, "chain"], [37, "matn"], [46, "comment"]],
+      "note": "قال الشافعي رضي الله عنه: وقال الله عز وجل: وأمرهم شورى بينهم (46-61) is labelled comment: chain-wording.md lists قال الشافعي as a comment marker, and this is al-Shafii's legal gloss that al-Bayhaqi quotes from his book. al-Shafii is also a narrator in this chain, so under the rule that a narrator's remark stays in the matn it could be matn. The chain runs through قال قال أبو هريرة رضي الله عنه (30-36) and the matn ما رأيت ... starts with no link."
+    },
+    {
+      "hadith_id": 108708,
+      "segments": [[0, "chain"], [26, "link"], [30, "matn"]]
+    },
+    {
+      "hadith_id": 696874,
+      "segments": [[0, "link"], [1, "matn"]],
+      "note": "The entry has no chain words; its chain must be in a neighbouring entry. The lone leading قال (0) is labelled link, as a narrator's قال before his story, and the matn starts at وقال رجل."
+    },
+    {
+      "hadith_id": 120131,
+      "segments": [[0, "chain"], [39, "link"], [40, "matn"]]
+    },
+    {
+      "hadith_id": 356052,
+      "segments": [[0, "chain"], [38, "link"], [39, "matn"]]
+    },
+    {
+      "hadith_id": 423590,
+      "segments": [[0, "chain"], [36, "link"], [39, "matn"], [44, "comment"], [47, "chain"], [54, "link"], [57, "comment"]],
+      "note": "Ibn al-Jawzi's discussion cites a mursal chain the entry does not give, سفيان بن عيينة عن عمرو عن عكرمة (47-53), labelled chain. Its عن رسول الله ﷺ (54-56) is labelled link although no matn follows; مرسلا and the rest stay comment. It could instead be labelled chain."
+    },
+    {
+      "hadith_id": 174127,
+      "segments": [[0, "chain"], [19, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 175973,
+      "segments": [[0, "chain"], [24, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 172246,
+      "segments": [[0, "chain"], [11, "link"], [14, "matn"]]
+    },
+    {
+      "hadith_id": 519855,
+      "segments": [[0, "chain"], [17, "link"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 652203,
+      "segments": [[0, "chain"], [17, "link"], [18, "matn"], [70, "chain"], [79, "link"], [84, "matn"], [95, "chain"], [101, "matn"]],
+      "note": "A biographical anecdote. al-Hakim's account of Abu Bakr al-Shafii (18-69, 92-94, 101-112) is labelled matn, as the story the chain passes on with the hadith; it could instead be read as a critic's comment on a narrator. The statements سمع ... من أبي عبد الله محمد بن أيوب and روى عن قوم لا يعرفون (18-54) describe the man's hearing in general, not this hadith's chain, so they stay in the story. Inside it, the dark chain he was shown, عن الحجاج بن يوسف قال سمعت سمرة بن جندب (70-78), is chain, Samura's يقول سمعت رسول الله ﷺ يقول (79-83) link, and the Prophet's words (84-91) matn. al-Thaqafi's reply فقال حدثنا به أبو بكر الشافعي (95-100) names his source and is labelled chain."
+    },
+    {
+      "hadith_id": 713472,
+      "segments": [[0, "chain"], [17, "matn"]],
+      "note": "The chain ends at al-Shabi (16), who gives no Companion. The scene وجاءه شاب من آل جرير بن عبد الله فألقى له وسادة (17-27) is read as the story around the hadith, so the matn starts there and وقال: قال رسول الله ﷺ stays inside it. Read as a note on the narrator, 17-27 would be chain and 28-31 link."
+    },
+    {
+      "hadith_id": 295789,
+      "segments": [[0, "chain"], [51, "link"], [55, "matn"]]
+    },
+    {
+      "hadith_id": 519185,
+      "segments": [[0, "chain"], [81, "link"], [89, "matn"]]
+    }
+  ]
+}

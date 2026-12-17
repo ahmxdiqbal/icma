@@ -1,0 +1,117 @@
+{
+  "batch": "batch-077",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 704694,
+      "segments": [[0, "chain"], [46, "matn"], [66, "comment"], [68, "chain"]],
+      "note": "Words 40-45 (قال: قال يزيد بن سلمة الجعفي) are chain: Saʿīd b. Ashwaʿ reports Yazīd's words, so this names the last narrator rather than opening Saʿīd's own story; the matn is Yazīd's question at 46. وكذلك قاله (66-67) is comment, not formula: it reads as al-Bayhaqī noting that Shihāb b. ʿAbbād transmitted it the same way from Abū l-Aḥwaṣ, a corroboration note on the chain like تابعه, and makes no claim about wording. Shihāb's chain (68-73) is chain."
+    },
+    {
+      "hadith_id": 97784,
+      "segments": [[0, "chain"], [16, "link"], [20, "matn"], [53, "comment"], [55, "chain"], [58, "formula"]],
+      "note": "وفي الباب عن أبي هريرة مثله (53-58): وفي الباب is comment, عن أبي هريرة is chain because it cites a chain the entry does not otherwise give, and مثله is formula."
+    },
+    {
+      "hadith_id": 495927,
+      "segments": [[0, "chain"], [49, "matn"]]
+    },
+    {
+      "hadith_id": 513936,
+      "segments": [[0, "chain"], [35, "link"], [36, "matn"]]
+    },
+    {
+      "hadith_id": 201188,
+      "segments": [[0, "chain"], [17, "link"], [18, "matn"]]
+    },
+    {
+      "hadith_id": 193221,
+      "segments": [[0, "chain"], [25, "link"], [26, "matn"]],
+      "note": "والفرق ست أقساط (43-45), a gloss on الفرق, is kept matn: it follows a narrator's وأشار إلى إناء في البيت and reads as his explanation, not al-Ṭabarānī's."
+    },
+    {
+      "hadith_id": 690626,
+      "segments": [[0, "chain"], [26, "link"], [27, "matn"], [86, "chain"], [96, "formula"], [101, "chain"], [133, "matn"], [138, "formula"], [142, "chain"]],
+      "note": "وقال عبد الله بن عنمة (100-104): after فذكر بهذا الإسناد مثله the collector notes that Ṣafwān's chain names the narrator ʿAbd Allāh b. ʿAnama, not ʿAbd al-Raḥmān. وقال is formula because it introduces this chain's difference; the name is chain because the difference is in the chain, not the matn. أن عمارا دخل المسجد فصلى (133-137) is the opening of Abū Usāma's version, فذكرت له هذا الحديث (138-141) is a closing formula, and فأقر به وقال نعم (142-145) is Abū Usāma confirming Isḥāq's reading, labelled chain as transmission words."
+    },
+    {
+      "hadith_id": 677154,
+      "segments": [[0, "chain"], [16, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 119177,
+      "segments": [[0, "chain"], [36, "link"], [37, "matn"]]
+    },
+    {
+      "hadith_id": 494189,
+      "segments": [[0, "chain"], [25, "matn"], [57, "chain"], [81, "link"], [83, "formula"], [84, "chain"], [98, "formula"], [101, "chain"], [115, "link"], [118, "formula"], [119, "chain"], [135, "link"], [137, "formula"]],
+      "note": "فإنه قد (0-1) is labelled chain, like كما قد حدثنا, as the collector's words introducing the chain. In عن النبي ﷺ مثله (81-83, 115-118, 135-137) the words reaching the Prophet are labelled link even though a formula follows instead of a matn."
+    },
+    {
+      "hadith_id": 176550,
+      "segments": [[0, "chain"], [18, "link"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 653586,
+      "segments": [[0, "chain"], [24, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 655509,
+      "segments": [[0, "chain"], [108, "link"], [110, "chain"], [152, "link"], [154, "matn"], [167, "comment"]],
+      "note": "Words 53-76 (Muslim comes to al-Bukhārī, kisses him and praises him as أستاذ الأستاذين ...) are labelled chain. They sit inside chain 532922, between مسلم بن الحجاج and the chain Muslim recites to al-Bukhārī (حدثك محمد بن سلام ... عن أبي هريرة), and they describe that transmission rather than the hadith; no rule covers a story this long inside a chain. Al-Bukhārī's verdict قال محمد بن إسماعيل: هذا حديث مليح ... إلا أنه معلول (167-185) is labelled comment because it grades the hadith rather than passing words on with it. He is also a narrator in these chains, so a strict reading of the narrator-remark rule would make it matn."
+    },
+    {
+      "hadith_id": 302101,
+      "segments": [[0, "chain"], [25, "link"], [26, "matn"]]
+    },
+    {
+      "hadith_id": 124112,
+      "segments": [[0, "chain"], [33, "link"], [34, "matn"], [51, "comment"], [52, "chain"], [53, "comment"], [55, "chain"]],
+      "note": "قال علي (14-15) is chain: it marks that the transmission words that follow are ʿAlī b. Ḥimshādh's, inside the chain. In رواه مسلم في الصحيح عن يحيى بن يحيى, مسلم and عن يحيى بن يحيى are chain, while رواه and في الصحيح, which names the book, are comment."
+    },
+    {
+      "hadith_id": 320303,
+      "segments": [[0, "chain"], [28, "link"], [29, "matn"]]
+    },
+    {
+      "hadith_id": 118503,
+      "segments": [[0, "chain"], [54, "matn"]]
+    },
+    {
+      "hadith_id": 192437,
+      "segments": [[0, "chain"], [15, "link"], [16, "matn"]]
+    },
+    {
+      "hadith_id": 233808,
+      "segments": [[0, "chain"], [18, "link"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 322057,
+      "segments": [[0, "chain"], [21, "link"], [25, "matn"]]
+    },
+    {
+      "hadith_id": 13428,
+      "segments": [[0, "chain"], [15, "link"], [18, "matn"], [23, "comment"], [26, "chain"], [28, "comment"]],
+      "note": "قال: وفي الباب عن صفية (23-27): عن صفية is chain because it cites a Companion's chain the entry does not otherwise give; the rest is comment. حديث أنس (31-32) points back at the entry's own chain and stays comment."
+    },
+    {
+      "hadith_id": 321723,
+      "segments": [[0, "chain"], [18, "link"], [19, "matn"], [56, "comment"], [69, "chain"], [70, "comment"], [72, "chain"], [95, "comment"], [104, "chain"], [106, "formula"], [107, "comment"], [109, "chain"], [121, "comment"]],
+      "note": "وبه إلى البخاري (0-2) is chain: it stands for the collector's own chain to al-Bukhārī, unlike a closing به. In the comment, أخرجه البخاري stays comment (bare, and it is the entry's own chain). مسلم and ابن ماجه are chain together with the chains cited after them, في الذبائح is comment, and بمعناه (106) is formula."
+    },
+    {
+      "hadith_id": 557380,
+      "segments": [[0, "chain"], [51, "link"], [54, "matn"], [68, "chain"], [103, "link"], [105, "formula"], [106, "comment"]],
+      "note": "وقد حدث علي بن بشر وأحمد بن علي بن بشر ومحمد بن أحمد بن علي بن بشر (106-122) is labelled comment: it reads as Abū l-Shaykh's note on narrators, and the names are not linked to each other or to this hadith by any transmission words."
+    },
+    {
+      "hadith_id": 333977,
+      "segments": [[0, "chain"], [28, "link"], [32, "matn"]]
+    },
+    {
+      "hadith_id": 487820,
+      "segments": [[0, "chain"], [9, "link"], [15, "matn"], [46, "comment"]],
+      "note": "يحيى: بلغني أن اسمه رزوفيل (46-50) is labelled comment. Yaḥyā b. Sallām wrote the tafsīr that Ibn Abī Zamanīn abridges, and here his own remark is marked يحيى:, much as قال شيخنا marks a comment. Read as a remark by an ordinary narrator in the chain, it would be matn."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "batch": "batch-043",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 312163,
+      "segments": [[0, "chain"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 304649,
+      "segments": [[0, "chain"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 198530,
+      "segments": [[0, "chain"], [43, "link"], [46, "matn"]]
+    },
+    {
+      "hadith_id": 270438,
+      "segments": [[0, "chain"], [22, "link"], [23, "matn"], [28, "comment"]]
+    },
+    {
+      "hadith_id": 538965,
+      "segments": [[0, "chain"], [27, "link"], [29, "matn"], [33, "comment"]],
+      "note": "Abu Dawud's questions to Ahmad (masa'il). Ruling 4 (2026-11-08): Abu Dawud's question 'قلت لاحمد حديث' (0-2) is answered with the chain, so it is chain together with the chains he asks about (0-26), including 'قال احدهما' and 'وقال الاخر'. Ahmad's answer 'قال لعله سمعه منهما جميعا' and Abu Dawud's gloss 'يعني من صالح الاسدي وعباس بن ذريح' (33-44) are comment; the names there point back at the entry's own chains."
+    },
+    {
+      "hadith_id": 352422,
+      "segments": [[0, "chain"], [31, "matn"]]
+    },
+    {
+      "hadith_id": 189264,
+      "segments": [[0, "chain"], [23, "matn"]],
+      "note": "The unnamed narrator is 'من' (22). 'راي النبي عند احجار الزيت يدعو' starts the matn at راي (23): it tells what he saw, and no link pattern such as 'سمعت ... يقول' fits. If 'راي النبي' should be a link like 'سمعت رسول الله', the link is 23-24 and the matn starts at 25."
+    },
+    {
+      "hadith_id": 362413,
+      "segments": [[0, "chain"], [41, "link"], [42, "matn"], [86, "comment"]],
+      "note": "'روايه جابر بن عبد الله' (86-90) is a section heading for the next entry (the collector's or editor's), labelled comment."
+    },
+    {
+      "hadith_id": 390287,
+      "segments": [[0, "chain"], [7, "comment"], [14, "chain"], [26, "link"], [29, "matn"]],
+      "note": "Editor's manuscript note 'وفي نسخه فيها سماع الشيخ بدل هشيم ابراهيم' sits inside the chain. 'وفي نسخه ... بدل هشيم' (7-13) is comment, and هشيم there points back at the entry's chain. ابراهيم (14) is labelled chain as the narrator that copy gives in Hushaym's place, whom the entry does not otherwise give; it runs straight into the resumed chain 'عن يونس وهشام عن محمد'. If the whole note should be comment, the comment runs 7-14 and chain resumes at 15."
+    },
+    {
+      "hadith_id": 497558,
+      "segments": [[0, "chain"], [30, "link"], [34, "matn"]]
+    },
+    {
+      "hadith_id": 325152,
+      "segments": [[0, "chain"], [58, "link"], [66, "matn"]]
+    },
+    {
+      "hadith_id": 666341,
+      "segments": [[0, "chain"], [33, "link"], [34, "matn"]],
+      "note": "'فتوفي ابو الدرداء قبل قتل عثمان' (49-54) has no comment marker and opens with ف, so it is kept in the matn as a narrator's closing remark. Since al-Tarikh al-Awsat is a history, it could instead be al-Bukhari's own note on when Abu al-Darda' died, which would make 49-54 comment."
+    },
+    {
+      "hadith_id": 320141,
+      "segments": [[0, "chain"], [26, "link"], [27, "matn"], [45, "comment"]]
+    },
+    {
+      "hadith_id": 148980,
+      "segments": [[0, "chain"], [14, "link"], [16, "matn"]]
+    },
+    {
+      "hadith_id": 391165,
+      "segments": [[0, "chain"], [30, "link"], [33, "matn"], [49, "chain"], [79, "link"], [83, "formula"]]
+    },
+    {
+      "hadith_id": 104878,
+      "segments": [[0, "chain"], [24, "link"], [25, "matn"]]
+    },
+    {
+      "hadith_id": 314925,
+      "segments": [[0, "chain"], [30, "link"], [31, "matn"]]
+    },
+    {
+      "hadith_id": 317983,
+      "segments": [[0, "chain"], [54, "link"], [58, "matn"], [68, "comment"], [69, "chain"], [70, "comment"], [72, "chain"]]
+    },
+    {
+      "hadith_id": 204617,
+      "segments": [[0, "chain"], [18, "link"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 408696,
+      "segments": [[0, "chain"], [20, "link"], [21, "matn"], [55, "chain"], [61, "formula"], [63, "chain"], [71, "link"], [74, "matn"]],
+      "note": "'سمعه' (19) is kept in the chain as Sa'id's hearing from Ibn Abbas, and 'يقول' (20) is the lone speech verb, labelled link. 'وزاد فيه' (61-62) is Sufyan's words, not the collector's, but is labelled formula because it introduces Ibrahim b. Abi Hurra's added chain (63-70, not in the dataset's chains), 'يرفعه الي النبي' (link) and his added words 'ولا تقربوه طيبا' (matn)."
+    },
+    {
+      "hadith_id": 711773,
+      "segments": [[0, "chain"], [20, "link"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 118114,
+      "segments": [[0, "chain"], [26, "link"], [27, "matn"], [48, "formula"], [51, "matn"], [67, "comment"]],
+      "note": "'وقال ابن مخلد' (48-50) is formula: Ibn Makhlad is one of the joined teachers, so his 'حتي يؤذن شريكه' (51-53) is his chain's own words. The shared matn then resumes at 'فان شاء اخذ' (54) inside the same matn segment, because the labels cannot mark where his words end."
+    },
+    {
+      "hadith_id": 128259,
+      "segments": [[0, "chain"], [52, "link"], [55, "matn"]]
+    },
+    {
+      "hadith_id": 184411,
+      "segments": [[0, "chain"], [34, "link"], [36, "matn"]]
+    },
+    {
+      "hadith_id": 184798,
+      "segments": [[0, "chain"], [19, "link"], [20, "matn"], [68, "comment"], [70, "chain"], [92, "formula"], [93, "comment"]],
+      "note": "The opening 'رواه' (0) is labelled chain because it introduces the entry's main chain from Abu Ya'la, as 'قال ابو يعلي' does elsewhere; it is not a comment after a matn. In the closing comment, 'قلت رواه' (68-69) is comment, Abd Allah b. Ahmad's chain (70-91) is chain, 'فذكره' (92) is formula, and 'وسياتي في كتاب النوافل ... بطرقه' (93-101) is comment."
+    }
+  ]
+}

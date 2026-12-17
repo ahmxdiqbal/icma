@@ -1,0 +1,116 @@
+{
+  "batch": "batch-021",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 171011,
+      "segments": [[0, "chain"], [12, "link"], [13, "matn"]]
+    },
+    {
+      "hadith_id": 547232,
+      "segments": [[0, "chain"], [20, "matn"]]
+    },
+    {
+      "hadith_id": 364874,
+      "segments": [[0, "chain"], [88, "link"], [90, "matn"], [100, "formula"], [103, "matn"], [134, "comment"]],
+      "note": "Words 100-102 (فذكرها وعد منها) read as al-Bayhaqi's own words: he shortens Abd al-Aziz b. al-Husayn's list of names and quotes only some of them, which his comment later sets against al-Walid b. Muslim's list (مما نقلنا في حديث الوليد ... أو مما نقلناه في حديث عبد العزيز). So formula, with the quoted names (103-133) as matn. If the words are the narrator's, they would be matn."
+    },
+    {
+      "hadith_id": 699668,
+      "segments": [[0, "chain"], [25, "link"], [29, "matn"]]
+    },
+    {
+      "hadith_id": 568477,
+      "segments": [[0, "chain"], [39, "link"], [40, "matn"], [63, "comment"], [65, "chain"], [78, "formula"], [79, "chain"], [102, "formula"], [103, "chain"], [135, "formula"]],
+      "note": "Words 63-78 (حدث به علي بن غراب، وعبد الرحمن بن أبان، ويونس بن محمد المؤدب، عن الليث مثله): the collector names three more students of al-Layth, then gives the full chains of the first two (79 and 103). Labelled حدث به comment, the names with عن الليث chain, and مثله formula, because Yunus's chain is given nowhere else and the three names share one عن الليث. Under the convention that names pointing at the entry's own chains stay comment, علي بن غراب and عبد الرحمن بن أبان could be comment instead. وكانت له صحبة (132-134) is a note on Abu Mansur, so chain."
+    },
+    {
+      "hadith_id": 414193,
+      "segments": [[0, "chain"], [43, "link"], [46, "matn"]]
+    },
+    {
+      "hadith_id": 295956,
+      "segments": [[0, "chain"], [24, "link"], [32, "matn"]],
+      "note": "Ruling 2 (2026-11-08): قال له (26-27), the Prophet speaking to Muʿayqib, is link with أن النبي ﷺ (24-25). Rule C (2026-11-09): the topic phrase في المسح في الصلاة (28-31) stands before the Prophet's first word, so it is link too, and the matn starts at إن (32)."
+    },
+    {
+      "hadith_id": 29055,
+      "segments": [[0, "chain"], [19, "link"], [23, "matn"]],
+      "note": "قال ابن عباس هو الحقل وهو بلسان الأنصار المحاقلة (38-46) is Ibn ʿAbbās's own explanation; he is the Companion, and a Companion's own words stay matn (ruling 3 as limited by Ahmed, 2026-11-08)."
+    },
+    {
+      "hadith_id": 533437,
+      "segments": [[0, "chain"], [6, "link"], [7, "matn"], [32, "chain"]],
+      "note": "al-Bukhari's biography format: words 0-5 (سمع أبا هريرة وأبا سعيد الخدري) are the end of the chain, said of the entry's subject Suhayb, and the rest of the chain (قاله لنا عبد الله ... أخبرني صهيب, 32-49) comes after the matn. يقولان (6) is labelled link like a lone قال; the story خطبنا النبي ﷺ starts the matn."
+    },
+    {
+      "hadith_id": 72565,
+      "segments": [[0, "chain"], [23, "link"], [26, "matn"]]
+    },
+    {
+      "hadith_id": 78210,
+      "segments": [[0, "chain"], [35, "link"], [36, "matn"], [193, "comment"]]
+    },
+    {
+      "hadith_id": 338957,
+      "segments": [[0, "chain"], [66, "link"], [67, "matn"]]
+    },
+    {
+      "hadith_id": 63757,
+      "segments": [[0, "chain"], [19, "link"], [20, "matn"], [28, "chain"], [47, "link"], [48, "matn"], [71, "formula"], [73, "matn"], [75, "formula"], [76, "matn"], [86, "comment"]],
+      "note": "Words 8-18 (ما حدثنا الزهري إلا عن سعيد بن المسيب عن أبي هريرة) are Sufyan's statement of his source, kept in the chain. Words 19-27 (قال صلى الصبح فلما رفع رأسه من الركعة الثانية) are the opening of Abd al-Jabbar's version, cut off by ح: link, then matn. وقالوا (75) is the collector saying all three teachers give the words that follow, after زاد أحمد: من المسلمين; the prayer is the Prophet's, so وقالوا cannot be story. Labelled formula."
+    },
+    {
+      "hadith_id": 405515,
+      "segments": [[0, "chain"], [21, "link"], [27, "matn"]]
+    },
+    {
+      "hadith_id": 75822,
+      "segments": [[0, "chain"], [40, "matn"], [123, "comment"]]
+    },
+    {
+      "hadith_id": 20740,
+      "segments": [[0, "chain"], [16, "link"], [20, "matn"]]
+    },
+    {
+      "hadith_id": 669011,
+      "segments": [[0, "chain"], [42, "link"], [43, "matn"], [97, "comment"]]
+    },
+    {
+      "hadith_id": 709678,
+      "segments": [[0, "chain"], [12, "matn"]]
+    },
+    {
+      "hadith_id": 133059,
+      "segments": [[0, "chain"], [42, "matn"], [69, "chain"], [84, "formula"], [86, "matn"], [93, "comment"], [94, "chain"]],
+      "note": "قال أبو بكر (69) is al-Isma'ili, a narrator in the chain, not al-Bayhaqi: the chain he adds runs through Ammar b. Raja', a student of Yazid b. Harun, far too early for a teacher of al-Bayhaqi. So the added chain starts at قال. The words after وزاد, فذكر يحيى أنه بلغه أنها كانت ثيبا (86-92), are Yahya b. Sa'id's remark passed on, so matn. In رواه البخاري في الصحيح عن إسحاق عن يزيد بن هارون, في الصحيح (95-96) is kept inside the cited chain so that it stays one span; it could be comment."
+    },
+    {
+      "hadith_id": 524494,
+      "segments": [[0, "chain"], [28, "link"], [31, "matn"]]
+    },
+    {
+      "hadith_id": 22766,
+      "segments": [[0, "chain"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 536622,
+      "segments": [[0, "chain"], [21, "formula"], [27, "matn"]],
+      "note": "قال (26) after وزاد فيه is labelled formula, as the word that introduces the added words. نحو هذه الأحاديث points at entries outside this one."
+    },
+    {
+      "hadith_id": 91423,
+      "segments": [[0, "chain"], [26, "link"], [30, "matn"], [43, "comment"], [44, "chain"], [49, "formula"], [50, "chain"], [79, "matn"], [93, "comment"], [94, "chain"]],
+      "note": "وهذا الحديث يعني حديث أم عطية (73-78) stands in for عن أم عطية and names the last narrator, so it is labelled chain together with قال وقالت حفصة (70-72). قال وقالت أم عطية مشطناها ثلاثة قرون (86-92) is the narrators' addition passed on with the hadith, so matn, like قالت أم عطية فجعلنا لها ثلاثة قرون (36-42) in the first version."
+    },
+    {
+      "hadith_id": 162189,
+      "segments": [[0, "chain"], [24, "matn"], [71, "comment"], [87, "chain"], [106, "comment"]]
+    },
+    {
+      "hadith_id": 51548,
+      "segments": [[0, "chain"], [17, "link"], [18, "matn"]],
+      "note": "رأيت رسول الله ﷺ (18-20) starts the matn: it is the narrator's eyewitness report, not a link to speech, although the text puts a colon after it. Only قال (17) is link."
+    }
+  ]
+}

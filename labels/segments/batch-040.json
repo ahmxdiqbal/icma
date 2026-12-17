@@ -1,0 +1,118 @@
+{
+  "batch": "batch-040",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 64372,
+      "segments": [[0, "chain"], [21, "link"], [24, "matn"], [41, "comment"], [43, "chain"], [44, "link"], [46, "matn"], [55, "comment"], [77, "chain"], [80, "matn"], [82, "comment"]],
+      "note": "Words 41-88 are Ibn Khuzayma's argument. Inside it he cites two reports the entry does not otherwise give: الصنابحي (43) عن النبي (44-45) with its quoted words ان الشمس تطلع ... فارقها (46-54), and عمرو بن عبسه (77-79) with the quoted words حتي ترتفع (80-81). Following the rule for chains cited in a comment, the names are chain and the quoted words matn; the framing words (وفي خبر، دلاله علي ان ...، وكذا خبر، خرجت هذين الخبرين ...) are comment. If quoted words of another hadith inside a comment should stay comment, 43-54 and 77-81 become comment."
+    },
+    {
+      "hadith_id": 17578,
+      "segments": [[0, "chain"], [26, "link"], [27, "matn"]],
+      "note": "Rule A (2026-11-09): Yaʿlā b. Mamlak's question to Umm Salama (17-25) is chain; فقالت (26) is link and the matn starts at وما (27)."
+    },
+    {
+      "hadith_id": 209137,
+      "segments": [[0, "chain"], [20, "link"], [23, "matn"], [37, "comment"], [52, "chain"], [70, "formula"]],
+      "note": "قلت (70) is al-Haythami's voice and only introduces the formula فذكره نحوه, so it is labelled formula with it; it could be read as comment."
+    },
+    {
+      "hadith_id": 88348,
+      "segments": [[0, "chain"], [33, "link"], [36, "matn"], [44, "chain"], [70, "link"], [73, "matn"], [77, "formula"], [84, "matn"]],
+      "note": "After the formula بمثل حديث ابي سعد الانصاري الي قوله (77-83), the quoted closing words الي يوم القيامه (84-86) are labelled matn, as words the collector quotes for this chain; they could be read as part of the formula."
+    },
+    {
+      "hadith_id": 320169,
+      "segments": [[0, "chain"], [11, "matn"], [42, "comment"]],
+      "note": "وباسناده (0) stands in for the chain up to al-Awza'i given in the previous entry, so it is labelled chain, not formula."
+    },
+    {
+      "hadith_id": 389023,
+      "segments": [[0, "chain"], [20, "formula"], [24, "link"], [25, "matn"]],
+      "note": "يزيد احدهما علي صاحبه (20-23), said by Ibn 'Uyayna or the collector about how his two teachers' wordings differ, sits between the chain and the Companion's lone قال (24); labelled formula."
+    },
+    {
+      "hadith_id": 664925,
+      "segments": [[0, "chain"], [102, "matn"], [127, "comment"], [128, "chain"], [133, "comment"], [134, "chain"], [140, "comment"], [145, "chain"], [146, "comment"], [149, "chain"]],
+      "note": "Rule A (2026-11-09): Yuḥannas's account of sitting with Ibn ʿUmar and his freedwoman's words to him (69-95) is chain, and by rule B so is فقال لها عبد الله بن عمر (96-101); the matn starts at اقعدي (102). In al-Mizzi's comment the cited chains مسلم عن يحيي بن يحيي (128-132), النسائي عن قتيبه جميعا عن مالك (134-139) and مسلم ... عن الضحاك بن عثمان عنه (145, 149-153) are chain, including عن مالك and عنه where they join the entry's own chain; رواه، من وجه اخر and فوقع لنا بدلا عاليا are comment."
+    },
+    {
+      "hadith_id": 685993,
+      "segments": [[0, "chain"], [14, "link"], [15, "matn"]]
+    },
+    {
+      "hadith_id": 360975,
+      "segments": [[0, "chain"], [62, "link"], [63, "matn"]]
+    },
+    {
+      "hadith_id": 77793,
+      "segments": [[0, "chain"], [34, "matn"], [272, "chain"], [280, "matn"], [293, "chain"], [300, "matn"], [316, "comment"], [359, "chain"], [377, "comment"], [380, "chain"], [381, "matn"], [433, "comment"]],
+      "note": "Abu Yunus, a narrator of the chain, speaks again twice to add Simak b. Harb's reports: chain at قال (272) and وقال (293), with Simak's words as matn (280-292, 300-315). Simak is not in the dataset's chains. In al-Hakim's comment, his informants for the cave report (سمعت ... الاندلسيين, 359-376, and يذكرون, 380) are labelled chain and their report ان بينهم ... انه خالد بن سنان (381-432) matn, under the rule for chains cited in a comment; his verdict on them, وجماعتهم عندي ثقات (377-379), is comment. If a non-Prophetic report cited in a comment should stay comment, 359-432 become comment."
+    },
+    {
+      "hadith_id": 709388,
+      "segments": [[0, "chain"], [33, "link"], [37, "matn"]]
+    },
+    {
+      "hadith_id": 344079,
+      "segments": [[0, "chain"], [36, "link"], [37, "matn"], [54, "chain"], [77, "matn"]]
+    },
+    {
+      "hadith_id": 682759,
+      "segments": [[0, "chain"], [15, "matn"]]
+    },
+    {
+      "hadith_id": 706454,
+      "segments": [[0, "chain"], [47, "link"], [51, "matn"]]
+    },
+    {
+      "hadith_id": 15212,
+      "segments": [[0, "chain"], [12, "link"], [16, "matn"], [26, "comment"], [29, "chain"], [37, "comment"]],
+      "note": "The Companions after وفي الباب, عن عمار وعبد الله بن عمرو وابن عمر (29-36), are labelled chain as chains the collector cites that the entry does not otherwise give. The report from Ibn Mahdi (48-65) is a verdict on the entry's own narrator Hammad, so it stays comment, Ibn Mahdi's name included."
+    },
+    {
+      "hadith_id": 340948,
+      "segments": [[0, "chain"], [44, "matn"], [62, "comment"]]
+    },
+    {
+      "hadith_id": 99589,
+      "segments": [[0, "chain"], [20, "link"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 351896,
+      "segments": [[0, "chain"], [31, "link"], [35, "matn"]]
+    },
+    {
+      "hadith_id": 148769,
+      "segments": [[0, "chain"], [21, "link"], [23, "matn"]]
+    },
+    {
+      "hadith_id": 311760,
+      "segments": [[0, "chain"], [14, "link"], [18, "matn"]]
+    },
+    {
+      "hadith_id": 107987,
+      "segments": [[0, "chain"], [34, "link"], [36, "matn"]]
+    },
+    {
+      "hadith_id": 299343,
+      "segments": [[0, "chain"], [23, "matn"], [67, "comment"], [82, "matn"]],
+      "note": "Ruling 3 (2026-11-08): قال ربيعه فدعوت به فوجدته جيدا (67-72), the narrator Rabia's own practice, and al-Muntaji's framing قال المنتجع واري ان ربيعه قالت في هذا الحديث (73-81) are comment; the words of the hadith he reports, ان المراه كانت غيري (82-85), stay matn."
+    },
+    {
+      "hadith_id": 44694,
+      "segments": [[0, "chain"], [24, "link"], [28, "matn"], [61, "formula"], [65, "matn"]],
+      "note": "Isma'il's addition وماله وعرضه (65-66) follows the formula قال اسماعيل في حديثه (61-64); the shared matn resumes at التقوي هاهنا (67), but both are matn, so the labels cannot mark where his words end."
+    },
+    {
+      "hadith_id": 202619,
+      "segments": [[0, "chain"], [9, "link"], [13, "matn"]]
+    },
+    {
+      "hadith_id": 1406,
+      "segments": [[0, "chain"], [15, "link"], [17, "matn"], [30, "chain"], [39, "link"]],
+      "note": "al-Bukhari's ta'liq chain وقال ابو داود ... سمع انسا (30-38) has no matn after it; its closing عن النبي (39-40) is labelled link as the words tying the last narrator to the Prophet. It could be chain."
+    }
+  ]
+}

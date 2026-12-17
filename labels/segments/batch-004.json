@@ -1,0 +1,116 @@
+{
+  "batch": "batch-004",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-10-20",
+  "entries": [
+    {
+      "hadith_id": 174346,
+      "segments": [[0, "chain"], [13, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 321222,
+      "segments": [[0, "chain"], [3, "link"], [5, "matn"], [10, "comment"], [11, "chain"]],
+      "note": "وبه (0) opens the entry and stands for the chain of the entry before it, so it is chain. After the matn, رواه (10) is comment and الإمام أحمد عن عفان (11-14) is chain, as a chain cited in a comment."
+    },
+    {
+      "hadith_id": 327457,
+      "segments": [[0, "chain"], [42, "link"], [50, "matn"], [65, "comment"], [66, "chain"]]
+    },
+    {
+      "hadith_id": 340825,
+      "segments": [[0, "chain"], [74, "matn"], [112, "formula"]],
+      "note": "إلا أنه لم يذكر كلام عمر بن سويد (120-127) is formula because it says how Waki's wording differs from Abu Nu'aym's, although chain-wording.md lists لم يذكر among comment markers. يعني عائشة بنت طلحة (108-111) has no marker and stays in the matn."
+    },
+    {
+      "hadith_id": 356472,
+      "segments": [[0, "chain"], [35, "link"], [36, "matn"]]
+    },
+    {
+      "hadith_id": 298184,
+      "segments": [[0, "chain"], [27, "link"], [30, "matn"]],
+      "note": "أن رسول الله (27-29) is link, following the form أن النبي ﷺ. What follows is a story in which Umm Salama speaks, so the matn could instead start at أن (27) under the rule that a story mentioning the Prophet stays in the matn."
+    },
+    {
+      "hadith_id": 149407,
+      "segments": [[0, "chain"], [38, "link"], [42, "matn"]]
+    },
+    {
+      "hadith_id": 369783,
+      "segments": [[0, "chain"], [2, "comment"], [5, "chain"], [14, "link"], [16, "matn"], [35, "chain"], [58, "formula"]],
+      "note": "The entry begins inside the previous entry's comment. عن شعبة (0-1) is the end of a chain cited there and وأخرجه من حديث (2-4) is comment. The cited chain مسعر ... عن عثمان (5-13) comes with its matn (16-34). al-Bayhaqi's own chain (35-57) then ends with فذكره (58), labelled formula."
+    },
+    {
+      "hadith_id": 706542,
+      "segments": [[0, "chain"], [67, "link"], [72, "matn"]]
+    },
+    {
+      "hadith_id": 9003,
+      "segments": [[0, "chain"], [40, "link"], [44, "matn"]]
+    },
+    {
+      "hadith_id": 204171,
+      "segments": [[0, "chain"], [24, "link"], [25, "matn"], [39, "chain"], [58, "formula"]]
+    },
+    {
+      "hadith_id": 417810,
+      "segments": [[0, "chain"], [53, "link"], [57, "matn"]]
+    },
+    {
+      "hadith_id": 389098,
+      "segments": [[0, "chain"], [19, "formula"], [23, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 669430,
+      "segments": [[0, "chain"], [63, "matn"], [97, "comment"], [98, "chain"], [112, "formula"], [113, "chain"]],
+      "note": "بتمامه (112) is formula: it says the chain cited in the comment carries the whole hadith. أخبرناه محمد بن أبي عمرو ... عنه (113-122) is the collector's own chain to Muhammad b. Humayd, so it is chain."
+    },
+    {
+      "hadith_id": 312067,
+      "segments": [[0, "chain"], [13, "link"], [16, "matn"], [24, "chain"], [36, "link"], [38, "formula"]],
+      "note": "عن النبي (36-37) is link: it ties the second chain to the Prophet, though the formula نحوه follows instead of a matn."
+    },
+    {
+      "hadith_id": 318988,
+      "segments": [[0, "chain"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 162009,
+      "segments": [[0, "chain"], [39, "link"], [40, "matn"], [57, "comment"]],
+      "note": "Rule A (2026-11-09): Abū Bakr is the Companion who heard the Prophet, so Jābir's account of ʿUmar's words to him, قال عمر لأبي بكر يا خير الناس (32-38), is chain; فقال (39) is link and the matn starts at أما (40)."
+    },
+    {
+      "hadith_id": 73957,
+      "segments": [[0, "chain"], [62, "link"], [63, "matn"], [114, "comment"], [155, "chain"], [160, "comment"], [163, "chain"]],
+      "note": "من أصل كتابه، وسأله عنه أبو علي الحافظ (25-32) is chain because it sits inside the chain and describes how al-Anbari passed the hadith on; it could also be read as al-Hakim's comment. In the closing comment, فأما البخاري فقد روى في الجامع الصحيح عن نعيم بن حماد (127-137) stays comment because it concerns Nu'aym's standing, not a chain of this hadith. محمد بن إسحاق بن يسار (155-159) and عن الزهري (163-164) are chain, as a chain of this hadith cited in the comment."
+    },
+    {
+      "hadith_id": 139866,
+      "segments": [[0, "chain"], [37, "link"], [38, "matn"], [54, "comment"], [55, "chain"], [57, "comment"], [59, "chain"]],
+      "note": "البخاري ومسلم (55-56) and عن محمد بن الصباح (59-62) are chain, as a chain cited in the comment; رواه (54) and في الصحيح (57-58) stay comment. A bare رواه مسلم would be all comment."
+    },
+    {
+      "hadith_id": 559447,
+      "segments": [[0, "chain"], [51, "matn"], [131, "formula"]]
+    },
+    {
+      "hadith_id": 365810,
+      "segments": [[0, "chain"], [50, "link"], [53, "matn"], [93, "comment"]]
+    },
+    {
+      "hadith_id": 703725,
+      "segments": [[0, "chain"], [49, "link"], [53, "matn"]]
+    },
+    {
+      "hadith_id": 19341,
+      "segments": [[0, "chain"], [34, "formula"], [37, "chain"], [44, "link"], [45, "matn"]]
+    },
+    {
+      "hadith_id": 571205,
+      "segments": [[0, "chain"], [46, "link"], [47, "matn"]]
+    },
+    {
+      "hadith_id": 218625,
+      "segments": [[0, "chain"], [9, "link"], [10, "matn"], [23, "chain"], [33, "link"], [35, "formula"], [36, "comment"]],
+      "note": "عن النبي (33-34) is link, though the formula مثله follows instead of a matn. Ruling 3 (2026-11-08): قال: وكتب فيه عمر بن عبد العزيز إلى الأمصار (36-44) is a later narrator's note after the hadith, so comment."
+    }
+  ]
+}

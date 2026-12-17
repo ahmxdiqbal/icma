@@ -1,0 +1,115 @@
+{
+  "batch": "batch-054",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 179902,
+      "segments": [[0, "chain"], [47, "link"], [48, "matn"], [66, "formula"], [69, "chain"], [75, "formula"], [76, "comment"]]
+    },
+    {
+      "hadith_id": 23041,
+      "segments": [[0, "chain"], [12, "link"], [16, "matn"]]
+    },
+    {
+      "hadith_id": 95720,
+      "segments": [[0, "chain"], [99, "link"], [100, "matn"], [166, "comment"], [173, "matn"], [182, "chain"], [340, "link"], [341, "matn"], [370, "formula"], [373, "comment"]],
+      "note": "Ruling 4 (2026-11-08): al-Awzāʿī's story of meeting the governor عبد الواحد بن عبد الله بن بسر (the dataset's 'أبو زرعة الحمصي'), who then gives his chain 'حدثني أبي عبد الله بن بسر', is chain from al-Awzāʿī's قال to the link (60-98 and 302-339, links 99 and 340), so the matns start at بينما (100) and كنا (341). Ruling 3 (2026-11-08): al-Faḍl b. Sahl's note on his copy, 'قال أبو العباس: وانقطع من كتابي حرفا' (166-172), is comment; the words of the hadith it gives, 'ما على المحسنين من سبيل' with the editor's verse number (173-181), stay matn. In the closing comment, 'وقد روى له البخاري حديثا عن واثلة بن الأسقع' (386-394) is kept comment: it is a note on the narrator about a different hadith, not a chain of this one."
+    },
+    {
+      "hadith_id": 93850,
+      "segments": [[0, "chain"], [42, "link"], [43, "matn"]],
+      "note": "Rule A (2026-11-09): Ziyād's question to Ubayy b. Kaʿb (27-41) is chain; قال (42) is link, and the matn starts at Ubayy's reply وما (43)."
+    },
+    {
+      "hadith_id": 185666,
+      "segments": [[0, "chain"], [27, "link"], [28, "matn"], [52, "chain"], [63, "formula"], [64, "comment"]],
+      "note": "'وسيأتي في حديث ابن مسعود في الوليمة أجيبوا الداعي ولا تردوا الهدية' (69-80) is the editor's cross-reference to another hadith, so its quoted words are comment, not matn."
+    },
+    {
+      "hadith_id": 633270,
+      "segments": [[0, "chain"], [66, "link"], [67, "matn"]],
+      "note": "al-Mahdī, the narrator after Fāʾiqa, is named inside her story ('أنا يوما عند المهدي'), so the matn starts at أنا (67). The chain al-Mahdī recites inside his own story, 'سمعته من أبي يحكيه عن أبيه عن جده عن ابن عباس رفعه قال' (191-203), is left matn under that rule, although the dataset lists these men as the chain's narrators."
+    },
+    {
+      "hadith_id": 321972,
+      "segments": [[0, "chain"], [16, "link"], [21, "matn"]]
+    },
+    {
+      "hadith_id": 113397,
+      "segments": [[0, "chain"], [24, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 22637,
+      "segments": [[0, "chain"], [25, "link"], [28, "matn"]]
+    },
+    {
+      "hadith_id": 28534,
+      "segments": [[0, "chain"], [30, "matn"], [108, "chain"], [133, "link"], [135, "formula"]]
+    },
+    {
+      "hadith_id": 144289,
+      "segments": [[0, "chain"], [18, "link"], [22, "matn"], [26, "comment"]],
+      "note": "The opening وباسناده (0) stands for the chain given in the entry before, so it is labelled chain, not formula."
+    },
+    {
+      "hadith_id": 199865,
+      "segments": [[0, "chain"], [12, "matn"]]
+    },
+    {
+      "hadith_id": 713211,
+      "segments": [[0, "chain"], [29, "link"], [33, "matn"], [98, "chain"], [121, "link"], [123, "formula"], [124, "matn"]],
+      "note": "'يحدث أنه شهد عروة بن الزبير يحدث عمر بن عبد العزيز عن عائشة' (14-28) is kept chain: it says how Shayba heard ʿUrwa, and the standard 'عن النبي ﷺ أنه قال' follows. The closing 'ثم قال لي عمر بن عبد العزيز ... فاحفظوه' (124-149) is Shayba's account of what ʿUmar told him, introduced by قال after مثله, so it is matn, not the collector's comment. It may belong to the first chain's matn rather than the second's."
+    },
+    {
+      "hadith_id": 357659,
+      "segments": [[0, "chain"], [34, "link"], [44, "matn"], [70, "chain"], [100, "link"], [102, "formula"], [103, "matn"]],
+      "note": "'يرويه عن ربه عز وجل قال' (38-43) is put in the link, because the matn is God's speech. 'قال عثمان بن عمر: سألت يونس النحوي عن الكفاح فقال أي واجهه مواجهة' (103-115) is a gloss by ʿUthmān b. ʿUmar, a narrator in the second chain, introduced by قال after نحوه, so it is matn."
+    },
+    {
+      "hadith_id": 680297,
+      "segments": [[0, "chain"], [29, "link"], [30, "matn"]]
+    },
+    {
+      "hadith_id": 364584,
+      "segments": [[0, "chain"], [83, "link"], [87, "matn"]]
+    },
+    {
+      "hadith_id": 13897,
+      "segments": [[0, "chain"], [18, "link"], [20, "matn"], [31, "comment"]]
+    },
+    {
+      "hadith_id": 310806,
+      "segments": [[0, "chain"], [11, "link"], [12, "matn"], [58, "chain"], [68, "link"], [71, "matn"]],
+      "note": "'قال كريب فأخبرني عبد الله بن عباس أن الفضل أخبره' (58-67) is Kurayb speaking again to add a chain, so it starts a chain at قال. The dataset lists only the Usāma chain."
+    },
+    {
+      "hadith_id": 381355,
+      "segments": [[0, "chain"], [13, "link"], [17, "matn"]]
+    },
+    {
+      "hadith_id": 493930,
+      "segments": [[0, "chain"], [29, "link"], [33, "matn"]]
+    },
+    {
+      "hadith_id": 675256,
+      "segments": [[0, "chain"], [10, "link"], [11, "matn"]]
+    },
+    {
+      "hadith_id": 379241,
+      "segments": [[0, "chain"], [70, "link"], [74, "matn"]]
+    },
+    {
+      "hadith_id": 64188,
+      "segments": [[0, "chain"], [51, "link"], [53, "matn"], [82, "formula"], [87, "matn"], [94, "formula"], [96, "matn"]],
+      "note": "The hadith is Ibn ʿUmar's own words, which quote the Prophet. 'كان يقول' (51-52) is labelled link, as a narrator's lone قال would be. 'هذا حديث القطعي وقال الآخرون' (82-86) and 'وقال الرمادي' (94-95) are formulas, and the words quoted after each are matn."
+    },
+    {
+      "hadith_id": 206557,
+      "segments": [[0, "chain"], [23, "link"], [27, "matn"], [60, "comment"]]
+    },
+    {
+      "hadith_id": 342815,
+      "segments": [[0, "chain"], [78, "link"], [79, "matn"]]
+    }
+  ]
+}

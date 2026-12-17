@@ -1,0 +1,117 @@
+{
+  "batch": "batch-045",
+  "labelled_by": "claude-opus-5-5 (blind), 2026-11-08",
+  "entries": [
+    {
+      "hadith_id": 700218,
+      "segments": [[0, "chain"], [48, "link"], [52, "matn"]]
+    },
+    {
+      "hadith_id": 688288,
+      "segments": [[0, "chain"], [15, "link"], [19, "matn"]]
+    },
+    {
+      "hadith_id": 163806,
+      "segments": [[0, "chain"], [17, "link"], [18, "matn"]],
+      "note": "Rule A (2026-11-09): Qays's visit to Khabbāb (11-16) is chain; فقال (17) is link, and the matn starts at لولا (18)."
+    },
+    {
+      "hadith_id": 319488,
+      "segments": [[0, "chain"], [36, "link"], [39, "matn"], [45, "comment"]],
+      "note": "Ruling 3 (2026-11-08): قال هشام قال ابي لا تدعو القبله الي خير (45-53), Urwa's own opinion passed on by Hisham, is comment."
+    },
+    {
+      "hadith_id": 72009,
+      "segments": [[0, "chain"], [34, "link"], [39, "matn"], [46, "comment"], [72, "matn"]],
+      "note": "Ruling 3 (2026-11-08): Busr's story after the hadith, قال بسر ثم اشتكي فعدناه ... قال عبيد الله الم تسمعه قال (46-71), is comment; the words of the hadith it reports, الا رقما في ثوب (72-75), stay matn."
+    },
+    {
+      "hadith_id": 359218,
+      "segments": [[0, "chain"], [45, "link"], [48, "matn"], [73, "formula"], [76, "matn"], [83, "formula"], [87, "link"], [92, "matn"]],
+      "note": "Words 83-86 (وفي رواية أبي موسى) introduce a version from another Companion, Abu Musa, whose chain the entry does not give and the dataset does not list. Labelled formula like وفي رواية فلان, with his قال سمعت رسول الله ﷺ يقول (87-91) as link so the quoted version (92-107) starts at ينزل. It could instead be read as the collector's comment citing a supporting hadith."
+    },
+    {
+      "hadith_id": 161808,
+      "segments": [[0, "chain"], [14, "link"], [15, "matn"]]
+    },
+    {
+      "hadith_id": 8363,
+      "segments": [[0, "chain"], [5, "formula"], [8, "chain"], [21, "link"], [22, "matn"], [52, "chain"], [71, "link"], [72, "formula"], [77, "matn"]],
+      "note": "In the second chain passage (52-71), يقول (71) after سمعت البراء is followed by the formula فذكرا نحوه, not by a matn. Labelled link to match the same يقول before al-Bara's story in the first passage (21); chain would also be defensible."
+    },
+    {
+      "hadith_id": 382831,
+      "segments": [[0, "chain"], [20, "link"], [24, "matn"]]
+    },
+    {
+      "hadith_id": 168354,
+      "segments": [[0, "chain"], [29, "link"], [33, "matn"]]
+    },
+    {
+      "hadith_id": 671619,
+      "segments": [[0, "chain"], [10, "link"], [12, "matn"]]
+    },
+    {
+      "hadith_id": 154679,
+      "segments": [[0, "chain"], [25, "link"], [30, "matn"]],
+      "note": "Rule A (2026-11-09): Umm Hāniʾ's account of Fāṭima coming to Abū Bakr, the last narrator, to ask for the share of the near kin (16-24) is chain; his words open with the Prophet speaking, so by rule C فقال سمعت رسول الله يقول (25-29) is link and the matn starts at سهم (30)."
+    },
+    {
+      "hadith_id": 359533,
+      "segments": [[0, "chain"], [36, "link"], [37, "matn"], [49, "chain"], [67, "formula"]],
+      "note": "عهد إلي النبي ﷺ أنه (37-40) is kept in the matn as ʿAlī's report of what the Prophet pledged to him, like a verb with an addressee (قال لمعاوية), so only the lone قال (36) is link. Read as a transmission phrase like أخبرني النبي ﷺ أنه, 37-40 would be link."
+    },
+    {
+      "hadith_id": 714612,
+      "segments": [[0, "chain"], [45, "link"], [49, "matn"]]
+    },
+    {
+      "hadith_id": 364697,
+      "segments": [[0, "chain"], [31, "link"], [35, "matn"]]
+    },
+    {
+      "hadith_id": 363951,
+      "segments": [[0, "chain"], [37, "link"], [41, "matn"]]
+    },
+    {
+      "hadith_id": 713122,
+      "segments": [[0, "chain"], [35, "link"], [39, "matn"]]
+    },
+    {
+      "hadith_id": 63897,
+      "segments": [[0, "chain"], [34, "link"], [39, "matn"], [61, "formula"], [69, "link"], [73, "matn"]],
+      "note": "After the formula وفي خبر ابن وهب (65-68) the collector quotes Ibn Wahb's version starting with its own link أن رسول الله ﷺ قال (69-72). Labelled link rather than matn so that chain's quoted words start at إذا صلى المسلم."
+    },
+    {
+      "hadith_id": 309342,
+      "segments": [[0, "chain"], [58, "link"], [59, "matn"]],
+      "note": "Rule A (2026-11-09): Ḥujayya's question to ʿAlī (52-57) is chain; فقال (58) is link, and the matn starts at ʿAlī's answer, البدنة (59). The questions and answers after it are dialogue inside the matn."
+    },
+    {
+      "hadith_id": 326991,
+      "segments": [[0, "chain"], [36, "link"], [40, "matn"]]
+    },
+    {
+      "hadith_id": 700296,
+      "segments": [[0, "chain"], [38, "link"], [42, "matn"], [81, "comment"]],
+      "note": "Words 81-107 (يعني من أعطاه الله القرآن ... حيث لم يعرف حرمة القرآن) follow the end of the matn and explain its last clause with reasoning (لأنه هو الذي فعل بنفسه). They read as the collector Abu al-Layth al-Samarqandi's own explanation, so they are labelled comment. There is no قال الفقيه marker, and under the convention that يعني glosses stay matn they would be matn."
+    },
+    {
+      "hadith_id": 321635,
+      "segments": [[0, "chain"], [61, "link"], [65, "matn"]]
+    },
+    {
+      "hadith_id": 367541,
+      "segments": [[0, "chain"], [44, "link"], [48, "matn"], [124, "comment"], [125, "chain"], [126, "comment"], [128, "chain"], [134, "comment"], [135, "chain"]],
+      "note": "In رواه مسلم في الصحيح عن أبي بكر بن أبي شيبة, في الصحيح (126-127) names the book, not a narrator, so it is labelled comment between the chain words مسلم and عن أبي بكر بن أبي شيبة."
+    },
+    {
+      "hadith_id": 105839,
+      "segments": [[0, "chain"], [39, "link"], [43, "matn"]]
+    },
+    {
+      "hadith_id": 201049,
+      "segments": [[0, "chain"], [20, "link"], [23, "matn"]]
+    }
+  ]
+}
