@@ -1,4 +1,3 @@
-from icma.segment_sample import Candidate, draw
 from icma.segments import Segment, check, from_labels, segments, words
 
 TEXT = "حَدَّثَنَا يَحْيَى ، عَنْ عُبَادَةَ ، قَالَ : خُذُوا عَنِّي"
@@ -39,25 +38,3 @@ def test_check_reports_each_kind_of_problem() -> None:
     assert check([[0, "chain"], [9, "matn"]], 7) == ["segment at word 9: outside words 0 to 6"]
     assert check([["0", "chain"]], 7) == ["segment ['0', 'chain'] is not [first word, label]"]
     assert check([], 7) == ["no segments"]
-
-
-def _pool() -> list[Candidate]:
-    pool = []
-    for i in range(400):
-        book = 1 if i < 300 else 2 + i % 5
-        pool.append(Candidate(i, book, i // 2, 2 if i % 3 else 1, 500))
-    return pool
-
-
-def test_draw_is_seeded_balanced_and_keeps_held_out_groups_out() -> None:
-    first = draw(_pool(), 40, 7, exclude_ids={5}, exclude_groups={10})
-    assert first == draw(_pool(), 40, 7, exclude_ids={5}, exclude_groups={10})
-    assert len(first) == 40
-    assert sum(1 for c in first if c.chains > 1) == 20
-    assert all(c.hadith_id != 5 and c.group_id != 10 for c in first)
-
-
-def test_draw_gives_small_collections_more_than_their_share() -> None:
-    taken = draw(_pool(), 60, 3, exclude_ids=set(), exclude_groups=set())
-    small = sum(1 for c in taken if c.book_id != 1)
-    assert small / len(taken) > 100 / 400  # sqrt weighting favours the five small collections

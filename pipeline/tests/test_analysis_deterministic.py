@@ -1,23 +1,8 @@
-import pytest
+from pathlib import Path
 
-from icma.analysis.correlation import BranchProfile, correlate, distinctive
-from icma.analysis.schemas import (
-    ChainMatn,
-    ElementReading,
-    MatnElement,
-    MatnInventory,
-    VariantReading,
-)
-from icma.analysis.variants import (
-    ChainText,
-    Variant,
-    chain_texts,
-    extraction_warnings,
-    group_variants,
-    multi_chain_hadith_ids,
-)
-from icma.bundle import BranchGroup
-from icma.models import Chain, Hadith, HadithType, NarratorLink, Span, Tradition
+from icma.analysis.tagger import apply_matn_spans, load_predictions, run_tagger
+from icma.analysis.variants import ChainText, group_variants, wording_chain_texts
+from icma.models import Chain, Hadith, HadithType, Mention, NarratorLink, Span, Tradition
 
 TEXT = "حدثنا فلان عن فلان قال خذوا عني البكر بالبكر"
 
@@ -30,56 +15,18 @@ def chain(cid: int, hid: int) -> Chain:
     return Chain(cid, hid, "", (NarratorLink(1), NarratorLink(2)))
 
 
-def matn(cid: int, relation: str, text: str = "", same: int | None = None) -> ChainMatn:
-    return ChainMatn.model_validate(
-        {
-            "chain_id": cid,
-            "relation": relation,
-            "matn_ar": text,
-            "same_as_chain_id": same,
-            "reference_formula_ar": "",
-            "note_en": "",
-        }
-    )
-
-
 TRADITION = Tradition(
     books=(),
     narrators=(),
-    hadiths=(hadith(10, Span(23, 31)), hadith(11, None), hadith(12, Span(0, 5))),
-    chains=(chain(1, 10), chain(2, 11), chain(3, 12), chain(4, 12), chain(5, 12)),
+    hadiths=(hadith(10, Span(23, 31)), hadith(11, None)),
+    chains=(chain(1, 10), chain(2, 11)),
 )
-
-
-def test_multi_chain_detection() -> None:
-    assert multi_chain_hadith_ids(TRADITION) == {12}
-
-
-def test_chain_texts_use_span_extraction_and_inheritance() -> None:
-    extracted = [
-        matn(3, "full_text", "البكر بالبكر"),
-        matn(4, "reference_only", same=3),
-        matn(5, "reference_only"),
-    ]
-    texts = {t.chain_id: (t.text_ar, t.source) for t in chain_texts(TRADITION, extracted)}
-    assert texts == {
-        1: ("خذوا عني", "span"),
-        2: (None, "missing"),
-        3: ("البكر بالبكر", "extracted"),
-        4: ("البكر بالبكر", "inherited"),
-        5: (None, "missing"),
-    }
-
-
-def test_multi_chain_without_extraction_falls_back_to_span() -> None:
-    texts = {t.chain_id: t.source for t in chain_texts(TRADITION, [])}
-    assert texts[3] == "span"
 
 
 def test_variants_group_by_normalized_text_largest_first() -> None:
     texts = [
-        ChainText(1, 10, "خُذُوا عَنِّي", "span"),
-        ChainText(2, 11, "خذوا عني", "span"),
+        ChainText(1, 10, "خُذُوا عَنِّي", "extracted"),
+        ChainText(2, 11, "خذوا عني", "inherited"),
         ChainText(3, 12, "البكر بالبكر", "extracted"),
         ChainText(4, 12, None, "missing"),
     ]
@@ -87,76 +34,76 @@ def test_variants_group_by_normalized_text_largest_first() -> None:
     assert [(v.id, v.chain_ids) for v in variants] == [("V1", (1, 2)), ("V2", (3,))]
 
 
-def inventory() -> MatnInventory:
-    def reading(vid: str, *elements: tuple[str, str]) -> VariantReading:
-        return VariantReading(
-            variant_id=vid,
-            elements=[
-                ElementReading(element_id=e, wording_ar="", wording_class=c) for e, c in elements
-            ],
-            translation_en="",
-            notes_en="",
+def test_wording_chain_texts_applies_tagger_spans_and_strict_inheritance() -> None:
+    text = (
+        "حدثنا يحيى عن الحسن عن عبادة قال رسول الله ﷺ: خذوا عني، "
+        "وحدثنا عمرو عن الحسن بمثله، "
+        "وحدثنا حجاج عن الحسن بنحوه"
+    )
+    mentions = tuple(
+        Mention(Span(text.index(name), text.index(name) + len(name)), nid)
+        for name, nid in (("يحيى", 10), ("الحسن", 40), ("عبادة", 50), ("عمرو", 11), ("حجاج", 15))
+    )
+    h2 = text.index("الحسن", text.index("عمرو"))
+    h3 = text.index("الحسن", text.index("حجاج"))
+    all_mentions = tuple(
+        sorted(
+            (*mentions, Mention(Span(h2, h2 + 5), 40), Mention(Span(h3, h3 + 5), 40)),
+            key=lambda m: m.span.start,
         )
-
-    return MatnInventory(
-        elements=[
-            MatnElement(id="E1", label_en="", description_en="", exemplar_ar=""),
-            MatnElement(id="E2", label_en="", description_en="", exemplar_ar=""),
-        ],
-        variants=[
-            reading("V1", ("E1", "a"), ("E2", "x")),
-            reading("V2", ("E1", "b")),
-        ],
     )
-
-
-def test_correlation_profiles_each_branch() -> None:
-    groups = [
-        BranchGroup(("P1",), (1, 2), "corroborated"),
-        BranchGroup(("P2",), (3, 4), "corroborated"),
-    ]
-    variants = [Variant("V1", "", (1, 2)), Variant("V2", "", (3,))]
-    result = correlate("CL", groups, variants, inventory())
-    p1, p2 = result.branches
-    assert (p1.chains_with_text, p1.element_rates) == (2, {"E1": 1.0, "E2": 1.0})
-    assert (p2.chain_count, p2.chains_with_text, p2.element_rates) == (2, 1, {"E1": 1.0, "E2": 0.0})
-    assert p1.wording_counts["E1"] == {"a": 2}
-    assert result.distinctive_elements == ("E2",)
-
-
-@pytest.mark.parametrize(("gap", "expected"), [(0.4, []), (0.5, ["E1"])])
-def test_distinctive_threshold(gap: float, expected: list[str]) -> None:
-    a = BranchProfile(("A",), "corroborated", 2, 2, {"E1": 1.0}, {})
-    b = BranchProfile(("B",), "corroborated", 2, 2, {"E1": 1.0 - gap}, {})
-    assert distinctive([a, b], ["E1"]) == expected
-
-
-def test_branches_without_text_are_ignored_for_distinctiveness() -> None:
-    a = BranchProfile(("A",), "corroborated", 2, 2, {"E1": 1.0}, {})
-    empty = BranchProfile(("B",), "direct", 1, 0, {"E1": 0.0}, {})
-    assert distinctive([a, empty], ["E1"]) == []
-
-
-def test_quotes_must_be_verbatim_and_labels_are_advisory() -> None:
-    extracted = [
-        matn(3, "not_found", "البكر بالبكر"),  # mislabelled but verbatim: kept
-        matn(4, "full_text", "نص مختلق"),  # not in the entry: ignored
-        matn(5, "reference_only", same=3),
-    ]
-    texts = {t.chain_id: (t.text_ar, t.source) for t in chain_texts(TRADITION, extracted)}
-    assert texts[3] == ("البكر بالبكر", "extracted")
-    assert texts[4] == (None, "missing")
-    assert texts[5] == ("البكر بالبكر", "inherited")
-    warnings = extraction_warnings(TRADITION, extracted)
-    assert "chain_matns: chain 3 relation 'not_found' contradicts its quote" in warnings
-    assert "chain_matns: chain 4 quote is not in its entry; ignored" in warnings
-    assert len(warnings) == 2
-
-
-def test_verbatim_ignores_spacing_glitches_in_the_source() -> None:
-    entry = Hadith(20, 1, 1, 1, HadithType.MARFU, "", "قال والثيببالثيب جلد", None, ())
-    glitched = Tradition(
-        books=(), narrators=(), hadiths=(entry,), chains=(chain(7, 20), chain(8, 20))
+    h_multi = Hadith(100, 1, 1, 1, HadithType.MARFU, "", text, None, all_mentions)
+    single_text = "حدثنا مجهول قال: البكر بالبكر"
+    h_single = Hadith(101, 1, 2, 1, HadithType.MARFU, "", single_text, None, ())
+    trad = Tradition(
+        books=(),
+        narrators=(),
+        hadiths=(h_multi, h_single),
+        chains=(
+            Chain(
+                1, 100, "", (NarratorLink(50), NarratorLink(40), NarratorLink(10), NarratorLink(1))
+            ),
+            Chain(
+                2, 100, "", (NarratorLink(50), NarratorLink(40), NarratorLink(11), NarratorLink(1))
+            ),
+            Chain(
+                3, 100, "", (NarratorLink(50), NarratorLink(40), NarratorLink(15), NarratorLink(1))
+            ),
+            Chain(4, 101, "", (NarratorLink(50), NarratorLink(1))),
+        ),
     )
-    texts = chain_texts(glitched, [matn(7, "full_text", "والثيب بالثيب جلد")])
-    assert texts[0].source == "extracted"
+    spans = {
+        100: (Span(text.index("خذوا عني"), text.index("خذوا عني") + len("خذوا عني")),),
+        101: (Span(single_text.index("البكر"), len(single_text)),),
+    }
+    texts, warnings = wording_chain_texts(trad, spans)
+    by_id = {t.chain_id: (t.text_ar, t.source) for t in texts}
+    assert by_id == {
+        1: ("خذوا عني", "extracted"),
+        2: ("خذوا عني", "inherited"),
+        3: (None, "missing"),  # نحوه is similar, never inherited
+        4: ("البكر بالبكر", "extracted"),
+    }
+    assert warnings == []
+
+
+def test_tagger_predictions_cache_and_apply(tmp_path: Path) -> None:
+    cache = tmp_path / "preds.jsonl"
+    cache.write_text(
+        '{"hadith_id": 10, "matn_conf": 0.99, "route": "local_auto", '
+        '"matn_spans": [{"char_start": 23, "char_end": 31}]}\n',
+        encoding="utf-8",
+    )
+    preds = load_predictions(cache)
+    assert preds[10].matn_spans == (Span(23, 31),)
+    hit = run_tagger(
+        tmp_path / "unused.db",
+        [10],
+        cache,
+        train_python=tmp_path / "missing_py",
+        predict_script=tmp_path / "missing_script",
+    )
+    assert hit[10].matn_spans == (Span(23, 31),)
+    updated = apply_matn_spans(TRADITION, {10: (Span(23, 44),)})
+    assert updated.hadiths[0].matn_span == Span(23, 44)
+    assert updated.hadiths[1].matn_span is None

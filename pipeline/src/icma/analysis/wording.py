@@ -128,14 +128,21 @@ def _narrators(chain: Chain) -> list[int]:
     ]
 
 
-def _walls(text: _Text, mentions: Sequence[_Mention]) -> tuple[int, ...]:
+def _walls(
+    text: _Text,
+    mentions: Sequence[_Mention],
+    norm_matns: Sequence[tuple[int, int]] = (),
+) -> tuple[int, ...]:
     """Running count of walls: gaps between adjacent mentions that hold a wording or a formula.
     walls[i] - walls[j] counts the walls between mentions j and i."""
     counts = [0]
     for a, b in pairwise(mentions):
         gap = text.norm[a.end : b.start]
         loose = [w for w in gap.split() if not _is_glue(w)]
-        counts.append(counts[-1] + (bool(v.WALL.search(gap)) or len(loose) > v.MAX_LOOSE_WORDS))
+        has_matn = any(ms < b.start and me > a.end for ms, me in norm_matns)
+        counts.append(
+            counts[-1] + (has_matn or bool(v.WALL.search(gap)) or len(loose) > v.MAX_LOOSE_WORDS)
+        )
     return tuple(counts)
 
 
@@ -340,6 +347,66 @@ def _read_quoted(text: _Text, tail: _Tail, pos: int, end: int) -> None:
         tail.wording, tail.partial = rest, True
 
 
+def _read_tail_with_spans(
+    text: _Text,
+    start: int,
+    end: int,
+    prev_limit: int,
+    anchors: Sequence[int],
+    norm_matns: Sequence[tuple[int, int]],
+) -> _Tail:
+    """Read a chain group's tail using neural tagger `matn_spans` for matn start/end boundaries,
+    combined with the deterministic formula rules."""
+    later = [a for a in anchors if a >= end]
+    next_anchor = _back_off(text, min(later), start) if later else len(text.norm)
+    candidate_spans = [
+        (ms, me) for ms, me in norm_matns if me > start and ms < next_anchor and ms >= prev_limit
+    ]
+    # Only let ISNAD_VERB cut after the first tagger matn span (avoid cutting on a narrator's
+    # intra-chain remark like "وحدثنيه صاحب لي عنه" that precedes the actual matn).
+    verb_from = candidate_spans[0][1] if candidate_spans else start
+    m_verb = v.ISNAD_VERB.search(text.norm, verb_from, next_anchor)
+    verb_end = _back_off(text, m_verb.end(), start) if m_verb else next_anchor
+    hard_end = max(start, min(next_anchor, verb_end))
+    tail_spans = [(ms, me) for ms, me in candidate_spans if ms < hard_end]
+
+    pos = _wording_start(text, start, hard_end)
+    first_span_start = tail_spans[0][0] if tail_spans else hard_end
+    formulas, after_f = _formulas_from(text, pos, min(first_span_start, hard_end))
+    tail = _Tail(start, hard_end)
+    if formulas:
+        tail.formulas = formulas
+        after_spans = [(ms, me) for ms, me in tail_spans if ms >= after_f]
+        if after_spans:
+            tail.wording = after_spans[0]
+            tail.partial = True
+        return tail
+
+    if tail_spans:
+        ms, me = tail_spans[0]
+        trailing_in = v.TRAILING.search(text.norm, ms + 1, me)
+        in_formulas = _formulas_from(text, trailing_in.end(), me)[0] if trailing_in else []
+        if trailing_in and in_formulas:
+            tail.formulas = in_formulas
+            tail.wording = text.trim(ms, trailing_in.start())
+            tail.partial = True
+            return tail
+        after_matn = text.trim(me, hard_end)[0]
+        trailing_after = (
+            _formulas_from(text, after_matn, hard_end)[0] if after_matn < hard_end else []
+        )
+        if trailing_after:
+            tail.formulas = trailing_after
+            tail.wording = (ms, me)
+            tail.partial = True
+        else:
+            tail.wording = (ms, me)
+        return tail
+
+    tail.joins = _joins(text, start)
+    return tail
+
+
 # ---------------------------------------------------------------- boundaries
 
 
@@ -381,17 +448,26 @@ class _Entry:
         hadith: Hadith,
         chains: Sequence[Chain],
         names: Mapping[int, Sequence[str]] | None = None,
+        matn_spans: Sequence[Span] | None = None,
     ) -> None:
         self.text = _Text.of(hadith.text_ar)
         self.names = {
             nid: [tuple(normalize(n).split()) for n in known]
             for nid, known in (names or {}).items()
         }
+        self.norm_matns: tuple[tuple[int, int], ...] = tuple(
+            sorted(
+                (a, b)
+                for s in (matn_spans or ())
+                for a, b in (self.text.trim(self.text.pos(s.start), self.text.pos(s.end)),)
+                if a < b
+            )
+        )
         self.mentions = _mentions(hadith, self.text)
         self.ids = {c.id: _narrators(c) for c in chains}
         counts = Counter(n for ids in self.ids.values() for n in set(ids))
         weight = {n: 1 / counts[n] for n in counts}
-        walls = _walls(self.text, self.mentions)
+        walls = _walls(self.text, self.mentions, self.norm_matns)
         self.paths = {
             cid: _align(ids, self.mentions, weight, walls) for cid, ids in self.ids.items()
         }
@@ -437,12 +513,23 @@ class _Entry:
         for cid in sorted(self.paths, key=self.start_of):
             if self.paths[cid]:
                 ends.setdefault(self._isnad_end(self.paths[cid]), []).append(cid)
-        groups = [
-            _Group(
-                _read_tail(self.text, start, _boundary(self.text, start, end, self.anchors)), cids
-            )
-            for (start, end), cids in sorted(ends.items())
-        ]
+        sorted_ends = sorted(ends.items())
+        if not self.norm_matns:
+            groups = [
+                _Group(
+                    _read_tail(self.text, start, _boundary(self.text, start, end, self.anchors)),
+                    cids,
+                )
+                for (start, end), cids in sorted_ends
+            ]
+        else:
+            groups = []
+            for idx, ((start, end), cids) in enumerate(sorted_ends):
+                prev_limit = sorted_ends[idx - 1][0][1] if idx > 0 else 0
+                tail = _read_tail_with_spans(
+                    self.text, start, end, prev_limit, self.anchors, self.norm_matns
+                )
+                groups.append(_Group(tail, cids))
         return _join_empty(groups)
 
     def chains_through(self, mention_index: int) -> list[int]:
@@ -515,11 +602,17 @@ def _names(name: Sequence[str], words: Sequence[str]) -> bool:
 
 
 def extract_wordings(
-    hadith: Hadith, chains: Sequence[Chain], names: Mapping[int, Sequence[str]] | None = None
+    hadith: Hadith,
+    chains: Sequence[Chain],
+    names: Mapping[int, Sequence[str]] | None = None,
+    *,
+    matn_spans: Sequence[Span] | None = None,
 ) -> list[ChainWording]:
     """One record per chain of the entry, in the order given. `names` (narrator id to his
-    known names) lets the collector's 'لفظ الحماني' find Yahya b. 'Abd al-Hamid al-Himmani."""
-    entry = _Entry(hadith, chains, names)
+    known names) lets the collector's 'لفظ الحماني' find Yahya b. 'Abd al-Hamid al-Himmani.
+    When `matn_spans` from the local word tagger are supplied, they determine matn boundaries
+    while these rules align chains, formulas, lafz attributions, and per-narrator differences."""
+    entry = _Entry(hadith, chains, names, matn_spans=matn_spans)
     found: dict[int, ChainWording] = {}
     zone = _commentary_zone(entry)
     last_complete: int | None = None
@@ -551,7 +644,7 @@ def _records(
     in_zone = min(entry.start_of(c) for c in group.chains) > zone
     if in_zone and tail.wording and tail.complete:  # words, unless they are about isnads
         reach = min(len(text.norm), tail.wording[1] + _COMMENT_REACH)
-        in_zone = bool(v.ABOUT_ISNADS.search(text.norm, tail.wording[0], reach))
+        in_zone = bool(v.ABOUT_ISNADS.search(text.norm, tail.start, reach))
     if tail.empty and not tail.cited:
         return [ChainWording(c, "none", None, None, "") for c in group.chains]
     added = all(entry.introduced_by_addition(c) for c in group.chains)
@@ -689,8 +782,16 @@ def _split_group(entry: _Entry, group: _Group, found: dict[int, ChainWording]) -
     base = next(c for c in group.chains if c not in named)
     stops = [d.start for d in found_differences[1:]] + [limit]
     for difference, stop in zip(found_differences, stops, strict=True):
-        comment = v.COMMENTARY.search(text.norm, difference.quoted, stop)
-        span = text.raw_span(difference.quoted, comment.start() if comment else stop)
+        tagged = [
+            (ms, me)
+            for ms, me in entry.norm_matns
+            if ms >= difference.start and ms < stop and me > difference.quoted
+        ]
+        if tagged:
+            span = text.raw_span(tagged[0][0], min(tagged[0][1], stop))
+        else:
+            comment = v.COMMENTARY.search(text.norm, difference.quoted, stop)
+            span = text.raw_span(difference.quoted, comment.start() if comment else stop)
         marker = text.raw_text(difference.start, difference.quoted)
         for cid in difference.chains:
             if span is not None:

@@ -6,13 +6,14 @@ name the same chain or chains whose gold wordings are identical.
 """
 
 import json
+from collections.abc import Mapping, Sequence
 from dataclasses import dataclass, field
 from pathlib import Path
 
 from icma.analysis.wording import ChainWording, extract_wordings
 from icma.arabic import normalize
 from icma.cli import load_corrected
-from icma.models import Tradition
+from icma.models import Span, Tradition
 from icma.sources.hadith_kg import HadithKgReader
 
 Label = dict[str, object]
@@ -63,14 +64,18 @@ def gold_wording(label: Label, text_ar: str) -> str | None:
     return norm[start : end + len(str(label["to"]))]
 
 
-def score(gold: dict[str, object], tradition: Tradition) -> WordingScore:
+def score(
+    gold: dict[str, object],
+    tradition: Tradition,
+    matn_spans: Mapping[int, Sequence[Span]] | None = None,
+) -> WordingScore:
     chains = gold["chains"]
     assert isinstance(chains, list)
     labels: dict[int, Label] = {int(g["chain"]): g for g in chains}
     hadith_of = {c.id: c.hadith_id for c in tradition.chains}
     texts = {h.id: h.text_ar for h in tradition.hadiths}
     expected = {cid: gold_wording(g, texts[hadith_of[cid]]) for cid, g in labels.items()}
-    found = _extract(tradition, {hadith_of[cid] for cid in labels})
+    found = _extract(tradition, {hadith_of[cid] for cid in labels}, matn_spans)
     result = WordingScore()
     for cid, label in labels.items():
         problems = _compare(label, found[cid], texts[hadith_of[cid]], expected)
@@ -84,13 +89,20 @@ def score(gold: dict[str, object], tradition: Tradition) -> WordingScore:
     return result
 
 
-def _extract(tradition: Tradition, hadith_ids: set[int]) -> dict[int, ChainWording]:
+def _extract(
+    tradition: Tradition,
+    hadith_ids: set[int],
+    matn_spans: Mapping[int, Sequence[Span]] | None = None,
+) -> dict[int, ChainWording]:
     names = {n.id: (n.name_ar, n.display_name_ar) for n in tradition.narrators}
     found: dict[int, ChainWording] = {}
     for hadith in tradition.hadiths:
         if hadith.id in hadith_ids:
             chains = [c for c in tradition.chains if c.hadith_id == hadith.id]
-            found.update((r.chain_id, r) for r in extract_wordings(hadith, chains, names))
+            spans = matn_spans.get(hadith.id) if matn_spans is not None else None
+            found.update(
+                (r.chain_id, r) for r in extract_wordings(hadith, chains, names, matn_spans=spans)
+            )
     return found
 
 

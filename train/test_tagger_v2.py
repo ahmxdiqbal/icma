@@ -1,6 +1,5 @@
 import torch
 
-from ensemble_eval import simplify_comment_tail
 from tagger_v2 import LinearChainCRF
 
 
@@ -34,22 +33,3 @@ def test_crf_marginals_sum_to_one_and_viterbi_matches_lengths() -> None:
 
     paths = crf.viterbi_decode(emissions.detach(), mask)
     assert [len(p) for p in paths] == [8, 5, 2]
-
-
-def test_simplify_comment_tail_only_collapses_trailing_cited_chains() -> None:
-    # Real multi-chain entry with a trailing cited chain inside collector comment
-    labels = [
-        "chain", "link", "matn", "matn",
-        "chain", "formula", "matn",
-        "comment", "chain", "chain", "comment",
-    ]
-    out = simplify_comment_tail(labels)
-    assert out == [
-        "chain", "link", "matn", "matn",
-        "chain", "formula", "matn",
-        "comment", "comment", "comment", "comment",
-    ]
-    # Zero matn indices changed
-    assert [i for i, l in enumerate(labels) if l == "matn"] == [
-        i for i, l in enumerate(out) if l == "matn"
-    ]

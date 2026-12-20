@@ -66,7 +66,7 @@ def matn_char_spans(text_ar: str, found_words, labels: list[str]) -> list[dict]:
             i += 1
             continue
         j = i
-        while j + 1 < n and labels[j + 1] in MATN_LABELS:
+        while j + 1 < n and labels[j + 1] in MATN_LABELS and labels[j + 1] != "B-MATN":
             j += 1
         c_start = found_words[i].span.start
         c_end = found_words[j].span.end

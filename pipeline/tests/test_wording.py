@@ -214,3 +214,70 @@ def test_lafz_can_name_a_narrator_by_a_name_the_text_does_not_use() -> None:
     hadith, built = entry(text, (10, *UBADA), (11, *UBADA))
     first, second = extract_wordings(hadith, built, {10: ["يحيى بن عبد الحميد الحماني"]})
     assert (first.basis, second.basis, second.refers_to) == ("lafz", "similar", first.chain_id)
+
+
+def _span_of(text: str, sub: str) -> Span:
+    start = text.index(sub)
+    return Span(start, start + len(sub))
+
+
+def test_tagger_spans_strip_unmarked_commentary() -> None:
+    text = (
+        "حدثنا يحيى عن الحسن عن عبادة قال رسول الله ﷺ: "
+        "خذوا عني قد جعل الله لهن سبيلا فبين بقول رسول الله أن الآية لم تنسخ"
+    )
+    hadith, built = entry(text, (10, *UBADA))
+    span = _span_of(text, "خذوا عني قد جعل الله لهن سبيلا")
+    (record,) = extract_wordings(hadith, built, matn_spans=[span])
+    assert (record.basis, words(text, record)) == ("own", "خذوا عني قد جعل الله لهن سبيلا")
+
+
+def test_tagger_spans_survive_intra_chain_remark_with_haddathani() -> None:
+    text = (
+        "حدثنا يحيى عن الحسن عن عبادة قال: قد سمعته منه وحدثنيه صاحب لي عنه، "
+        "قال عبادة: خذوا عني، وحدثنا عمرو عن الحسن بمثله"
+    )
+    hadith, built = entry(text, (10, *UBADA), (11, *UBADA))
+    span = _span_of(text, "خذوا عني")
+    first, second = extract_wordings(hadith, built, matn_spans=[span])
+    assert (first.basis, words(text, first)) == ("own", "خذوا عني")
+    assert (second.basis, second.refers_to) == ("same", first.chain_id)
+
+
+def test_tagger_spans_keep_commentary_zone_chain_as_reference() -> None:
+    text = (
+        "حدثنا يحيى عن الحسن عن عبادة قال رسول الله ﷺ: خذوا عني، "
+        "قال أبو داود: روى وكيع عن الحسن عن عبادة عن النبي ﷺ وإنما هذا إسناد حديث: "
+        "رجلا وقع على جارية امرأته"
+    )
+    hadith, built = entry(text, (10, *UBADA), (60, *UBADA))
+    spans = [_span_of(text, "خذوا عني"), _span_of(text, "رجلا وقع على جارية امرأته")]
+    first, second = extract_wordings(hadith, built, matn_spans=spans)
+    assert (first.basis, words(text, first)) == ("own", "خذوا عني")
+    assert (second.basis, second.span, second.refers_to) == ("reference", None, first.chain_id)
+
+
+def test_tagger_spans_pair_with_leading_and_trailing_formulas() -> None:
+    text = (
+        "حدثنا يحيى عن الحسن عن عبادة قال رسول الله ﷺ: خذوا عني، "
+        "وحدثنا عمرو عن الحسن بمعناه قال: جلد مائة والرجم، "
+        "وحدثنا حجاج عن الحسن عن عبادة قال: كان إذا نزل عليه الوحي ثم ذكر مثله"
+    )
+    hadith, built = entry(text, (10, *UBADA), (11, *UBADA), (15, *UBADA))
+    spans = [
+        _span_of(text, "خذوا عني"),
+        _span_of(text, "جلد مائة والرجم"),
+        _span_of(text, "كان إذا نزل عليه الوحي"),
+    ]
+    first, second, third = extract_wordings(hadith, built, matn_spans=spans)
+    assert (first.basis, words(text, first)) == ("own", "خذوا عني")
+    assert (second.basis, words(text, second), second.refers_to) == (
+        "partial",
+        "جلد مائة والرجم",
+        first.chain_id,
+    )
+    assert (third.basis, words(text, third), third.refers_to) == (
+        "partial",
+        "كان إذا نزل عليه الوحي",
+        first.chain_id,
+    )

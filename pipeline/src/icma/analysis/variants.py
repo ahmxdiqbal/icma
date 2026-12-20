@@ -1,15 +1,15 @@
 """Attach a matn to every chain and group identical matns into variants. Deterministic."""
 
-from collections import Counter, defaultdict
+from collections import defaultdict
 from collections.abc import Mapping, Sequence
 from dataclasses import dataclass
 from typing import Literal
 
-from icma.analysis.schemas import ChainMatn
+from icma.analysis.wording import COMPLETE, ChainWording, extract_wordings
 from icma.arabic import normalize
-from icma.models import Tradition
+from icma.models import Span, Tradition
 
-TextSource = Literal["span", "extracted", "inherited", "missing"]
+TextSource = Literal["extracted", "inherited", "missing"]
 
 
 @dataclass(frozen=True, slots=True)
@@ -27,80 +27,76 @@ class Variant:
     chain_ids: tuple[int, ...]
 
 
-def multi_chain_hadith_ids(tradition: Tradition) -> set[int]:
-    counts = Counter(c.hadith_id for c in tradition.chains)
-    return {hadith_id for hadith_id, n in counts.items() if n > 1}
+def wording_chain_texts(
+    tradition: Tradition,
+    matn_spans: Mapping[int, Sequence[Span]] | None = None,
+) -> tuple[list[ChainText], list[str]]:
+    """Attach each chain's complete matn using the local tagger's `matn_spans` + wording rules.
 
+    Follows docs/chain-wording.md strictly: only `own`, `shared` and `lafz` carry a complete
+    wording of their own, and only `same` (مثله) inherits another chain's wording. `similar`,
+    `meaning`, `partial`, `reference` and `none` chains have no complete wording (`missing`).
+    """
+    names = {n.id: (n.name_ar, n.display_name_ar) for n in tradition.narrators}
+    chains_by_hadith: dict[int, list[int]] = defaultdict(list)
+    chain_objs = {c.id: c for c in tradition.chains}
+    for c in tradition.chains:
+        chains_by_hadith[c.hadith_id].append(c.id)
 
-def _span_text(tradition: Tradition) -> dict[int, str | None]:
-    texts: dict[int, str | None] = {}
-    for h in tradition.hadiths:
-        span = h.matn_span
-        texts[h.id] = h.text_ar[span.start : span.end].strip() if span else None
-    return texts
+    records: dict[int, ChainWording] = {}
+    hadith_by_id = {h.id: h for h in tradition.hadiths}
+    for hadith in tradition.hadiths:
+        h_chains = [chain_objs[cid] for cid in chains_by_hadith.get(hadith.id, ())]
+        if not h_chains:
+            continue
+        spans = matn_spans.get(hadith.id) if matn_spans is not None else None
+        for rec in extract_wordings(hadith, h_chains, names, matn_spans=spans):
+            records[rec.chain_id] = rec
 
-
-def _squash(normalized: str) -> str:
-    return normalized.replace(" ", "")
-
-
-def _verbatim(text: str, entry: str) -> bool:
-    """Word for word after normalization, ignoring spacing: the source has glitches like
-    "الثيببالثيب", and a quote that restores the space is still faithful. `entry` is normalized."""
-    return bool(text.strip()) and _squash(normalize(text)) in _squash(entry)
-
-
-def _extracted(
-    matn: ChainMatn,
-    by_chain: Mapping[int, ChainMatn],
-    entries: Mapping[int, str],
-    hadith_of: Mapping[int, int],
-) -> tuple[str | None, TextSource]:
-    """Quoted wording counts only if it occurs word for word in its entry; labels are advisory."""
-    entry = entries.get(hadith_of.get(matn.chain_id, -1), "")
-    if _verbatim(matn.matn_ar, entry):
-        return matn.matn_ar.strip(), "extracted"
-    source = by_chain.get(matn.same_as_chain_id) if matn.same_as_chain_id is not None else None
-    if source is not None:
-        source_entry = entries.get(hadith_of.get(source.chain_id, -1), "")
-        if _verbatim(source.matn_ar, source_entry):
-            return source.matn_ar.strip(), "inherited"
-    return None, "missing"
-
-
-def chain_texts(tradition: Tradition, extracted: Sequence[ChainMatn]) -> list[ChainText]:
-    """Single-chain entries use the dataset's matn span; multi-chain entries use extractions."""
-    spans = _span_text(tradition)
-    multi = multi_chain_hadith_ids(tradition)
-    by_chain = {m.chain_id: m for m in extracted}
-    entries = {h.id: normalize(h.text_ar) for h in tradition.hadiths}
-    hadith_of = {c.id: c.hadith_id for c in tradition.chains}
-    result: list[ChainText] = []
+    complete_texts: dict[int, str] = {}
     for chain in tradition.chains:
-        matn = by_chain.get(chain.id)
-        if chain.hadith_id in multi and matn is not None:
-            text, source = _extracted(matn, by_chain, entries, hadith_of)
-        else:
-            text = spans.get(chain.hadith_id)
-            source = "span" if text else "missing"
-        result.append(ChainText(chain.id, chain.hadith_id, text, source))
-    return result
+        wording = records.get(chain.id)
+        hadith = hadith_by_id[chain.hadith_id]
+        if wording is not None and wording.basis in COMPLETE and wording.span is not None:
+            piece = hadith.text_ar[wording.span.start : wording.span.end].strip()
+            if piece:
+                complete_texts[chain.id] = piece
+        elif (
+            len(chains_by_hadith[chain.hadith_id]) == 1
+            and (wording is None or wording.basis == "none")
+            and matn_spans is not None
+            and (h_spans := matn_spans.get(chain.hadith_id))
+        ):
+            # Single-chain fallback when hadith-kg missed narrator mentions in the text.
+            span = h_spans[0]
+            piece = hadith.text_ar[span.start : span.end].strip()
+            if piece:
+                complete_texts[chain.id] = piece
 
-
-def extraction_warnings(tradition: Tradition, extracted: Sequence[ChainMatn]) -> list[str]:
-    """Quotes that are not in their entry, and relation labels that contradict the quote."""
-    entries = {h.id: normalize(h.text_ar) for h in tradition.hadiths}
-    hadith_of = {c.id: c.hadith_id for c in tradition.chains}
+    result: list[ChainText] = []
     warnings: list[str] = []
-    for m in extracted:
-        quoted = bool(m.matn_ar.strip())
-        if quoted and not _verbatim(m.matn_ar, entries.get(hadith_of.get(m.chain_id, -1), "")):
-            warnings.append(f"chain_matns: chain {m.chain_id} quote is not in its entry; ignored")
-        if quoted != (m.relation in ("full_text", "partial_text")):
-            warnings.append(
-                f"chain_matns: chain {m.chain_id} relation '{m.relation}' contradicts its quote"
+    for chain in tradition.chains:
+        wording = records.get(chain.id)
+        if chain.id in complete_texts:
+            result.append(
+                ChainText(chain.id, chain.hadith_id, complete_texts[chain.id], "extracted")
             )
-    return warnings
+        elif (
+            wording is not None
+            and wording.basis == "same"
+            and wording.refers_to is not None
+            and wording.refers_to in complete_texts
+        ):
+            result.append(
+                ChainText(chain.id, chain.hadith_id, complete_texts[wording.refers_to], "inherited")
+            )
+        else:
+            result.append(ChainText(chain.id, chain.hadith_id, None, "missing"))
+            if wording is None or wording.basis == "none":
+                warnings.append(
+                    f"wording: chain {chain.id} (hadith {chain.hadith_id}) not aligned to text"
+                )
+    return result, warnings
 
 
 def group_variants(texts: Sequence[ChainText]) -> list[Variant]:
