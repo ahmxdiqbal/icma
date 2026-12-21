@@ -94,6 +94,24 @@ def _parser() -> argparse.ArgumentParser:
     db_help = "Postgres URL; defaults to $DATABASE_URL_UNPOOLED, then $DATABASE_URL"
     migrate_cmd = sub.add_parser("migrate", help="apply database migrations")
     migrate_cmd.add_argument("--database-url", help=db_help)
+
+    upload_cmd = sub.add_parser("upload", help="upload exported bundle JSON file(s) to Postgres")
+    upload_cmd.add_argument("bundles", type=Path, nargs="+", help="bundle JSON file(s) from export")
+    upload_cmd.add_argument("--database-url", help=db_help)
+
+    corpus_cmd = sub.add_parser(
+        "upload-corpus", help="build and upload all meaning groups + v6 matns to Postgres"
+    )
+    corpus_cmd.add_argument("--db", type=Path, required=True, help="path to hadith-kg.db")
+    corpus_cmd.add_argument(
+        "--matns", type=Path, required=True, help="Modal corpus-v6-matns.jsonl.gz"
+    )
+    corpus_cmd.add_argument("--seed-dir", type=Path, help="optional curated bundle JSON dir")
+    corpus_cmd.add_argument("--batch-size", type=int, default=150)
+    corpus_cmd.add_argument("--workers", type=int, help="worker processes (default: CPU count)")
+    corpus_cmd.add_argument("--skip-existing", action="store_true")
+    corpus_cmd.add_argument("--limit", type=int)
+    corpus_cmd.add_argument("--database-url", help=db_help)
     return parser
 
 
@@ -140,20 +158,26 @@ def _resolve_matn_spans(
 
 
 def export(args: argparse.Namespace) -> None:
+    from icma.analysis.variants import group_variants, wording_chain_texts
+
     tradition, applied = load_corrected(args.db, args.group, args.anchors, args.corrections)
     cache_path = args.out.with_suffix(".tagger.jsonl") if args.tagger else None
     matn_spans = _resolve_matn_spans(args, tradition, cache_path)
+    matns = None
     if matn_spans is not None:
+        texts, _ = wording_chain_texts(tradition, matn_spans)
+        matns = group_variants(texts)
         tradition = apply_matn_spans(tradition, matn_spans)
     bundle = bundle_of(tradition)
     meta = PackageMeta(args.id, args.title, args.group, args.anchors)
-    package = package_json(meta, tradition, bundle, applied)
+    package = package_json(meta, tradition, bundle, applied, matns=matns)
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(package, ensure_ascii=False, indent=1), encoding="utf-8")
+    matn_note = f", {len(matns)} distinct matns" if matns is not None else ""
     print(
         f"wrote {args.out}: {len(tradition.hadiths)} hadith, {len(tradition.chains)} chains "
         f"({len(bundle.paths)} in bundle), {len(tradition.narrators)} narrators, "
-        f"{len(applied)} corrections; suggested CL {bundle.suggested_cl}"
+        f"{len(applied)} corrections{matn_note}; suggested CL {bundle.suggested_cl}"
     )
 
 
@@ -228,6 +252,33 @@ def migrate(args: argparse.Namespace) -> None:
     print(f"applied {len(ran)} migration(s): {', '.join(ran) or 'none pending'}")
 
 
+def upload(args: argparse.Namespace) -> None:
+    import psycopg
+
+    from icma.db import upsert_bundle
+
+    with psycopg.connect(_database_url(args.database_url), autocommit=True) as conn:
+        for path in args.bundles:
+            payload = json.loads(path.read_text(encoding="utf-8"))
+            bundle_id = upsert_bundle(conn, payload)
+            print(f"uploaded {bundle_id} ({path.name})")
+
+
+def upload_corpus_cmd(args: argparse.Namespace) -> None:
+    from icma.bulk_upload import upload_corpus
+
+    upload_corpus(
+        args.db,
+        args.matns,
+        _database_url(args.database_url),
+        seed_dir=args.seed_dir,
+        batch_size=args.batch_size,
+        skip_existing=args.skip_existing,
+        limit=args.limit,
+        workers=args.workers,
+    )
+
+
 def main() -> None:
     args = _parser().parse_args()
     if args.command == "export":
@@ -238,6 +289,10 @@ def main() -> None:
         score_wording(args)
     elif args.command == "migrate":
         migrate(args)
+    elif args.command == "upload":
+        upload(args)
+    elif args.command == "upload-corpus":
+        upload_corpus_cmd(args)
 
 
 if __name__ == "__main__":

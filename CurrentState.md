@@ -4,9 +4,7 @@ The project's memory between sessions: the goal, the decisions made, what exists
 decisions and next steps. `CLAUDE.md` imports this file, so every session starts with it. The rules
 for keeping it current are in `CLAUDE.md`. `AGENTS.md` points Antigravity and other agents to both.
 
-Last updated: 2026-12-20 (Pared codebase back to the core bundle explorer + `v6` matn pipeline: cut
-review UI, sign-in/auth, OpenRouter LLM harness, and 27 dead experiment/setup scripts; kept Neon
-Postgres plumbing ready for a bundles + matns schema).
+Last updated: 2026-12-20 (Tagged all 403,367 grouped hadith entries on 16 Modal L4 GPUs with `camelbert-ca-v6-student`, uploaded all 20,282 gzipped bundles / 401,198 entries / 573,734 chains / 322,544 distinct matns to Neon Postgres in 318 MB, replaced `elkjs` with a zero-dependency 19.2 KB gzipped Rust/WebAssembly Sugiyama DAG layout engine + Web Worker, added leaf-matn vs intermediate-narrator click panel, and deployed to Vercel).
 
 ## Goal
 
@@ -71,16 +69,23 @@ Milestone 1 is one hadith end to end: ʿUbāda b. al-Ṣāmit, "خذوا عني"
   - `analysis/variants.py`: `wording_chain_texts` + `group_variants` (groups chains with identical
     normalized matn).
   - `segments.py` (word tokenization/validation) and `wording_eval.py` (`score-wording` benchmark).
-- **Database (`db.py`):** `migrate` runner over `db/migrations/`.
-- **CLI** (`python -m icma.cli`): `export`, `extract-matns`, `score-wording`, `migrate`.
-- **Checks:** 81 tests pass (1 Postgres test skips without `ICMA_TEST_DATABASE_URL`), `ruff` and
+- **Database & bulk uploader (`db.py`, `bulk_upload.py`):** `migrate` runner over `db/migrations/`
+  (`0005_bundles.sql` drops legacy review/auth tables and creates `bundles` with `payload_gz bytea`,
+  `title_ar`, and `pg_trgm` GIN search index), `upsert_bundle`, multi-row `upsert_bundle_rows`, and
+  10-core parallel `upload_corpus` (with 20× faster lazy narrator normalization in `wording.py`,
+  uploading all 20,282 bundles in 3m 59s with 0 failures).
+- **CLI** (`python -m icma.cli`): `export`, `extract-matns`, `score-wording`, `migrate`, `upload`,
+  `upload-corpus`.
+- **Checks:** 81 tests pass (2 Postgres tests skip without `ICMA_TEST_DATABASE_URL`), `ruff` and
   `mypy --strict` clean.
 
 ### Training (`train/`, its own `.venv`: torch 2.15.0, transformers 5.22.2)
 
-- **Runtime (`v6` inference, 4 files):** `predict_ensemble.py` (defaulting to
-  `data/tagger/v6_r2/runs/camelbert-ca-v6-student`), `tagger_v2.py` (42 DB features + BiGRU + exact
-  CRF), `prepare_v2_data.py`, `prepare_v3_data.py`.
+- **Runtime (`v6` inference, 5 files):** `predict_ensemble.py` (defaulting to
+  `data/tagger/v6_r2/runs/camelbert-ca-v6-student`), `modal_tag_corpus_v6.py` (16-shard Modal L4
+  tagger across all 403,367 grouped entries -> `data/tagger/v6_r2/corpus-v6-matns.jsonl.gz`,
+  3.85 MB), `tagger_v2.py` (42 DB features + BiGRU + exact CRF), `prepare_v2_data.py`,
+  `prepare_v3_data.py`.
 - **`v6` Training & Distillation (4 files):** `modal_train_v6.py`, `prepare_distill_pool.py`,
   `distill_v6_worker.py`, `modal_distill_v6.py`.
 - **Local checkpoints under `data/tagger/` (git-ignored, 11 GB across 5 kept runs):**
@@ -92,23 +97,33 @@ Milestone 1 is one hadith end to end: ʿUbāda b. al-Ṣāmit, "خذوا عني"
 
 ### Web (`web/`, Next.js 16.4, React 19.3, pnpm, Node 22)
 
-- Open bundle viewer (`/` and `/t/[id]`): interactive bundle diagram (`@xyflow/react` + `elkjs`),
-  narrator/chain panel, and matn list. Currently reads static JSON packages from
-  `web/data/traditions/` (`ubada-khudhu-anni.json`, updated 2026-12-20 with `v6` matn spans).
-- Postgres plumbing kept intact: `web/src/lib/db.ts` (`pg`) and `/api/health`. Review UI and
-  passcode sign-in were removed on 2026-12-20.
-- Local preview: `.claude/launch.json` ("web", port 3100).
-- **Checks:** `pnpm typecheck`, `pnpm lint`, `pnpm test` (68 tests), and `pnpm build` all pass
-  (Node 22).
+- Open bundle explorer (`/` and `/t/[id]`): persistent left-hand bundle sidebar with live
+  `/api/bundles` search + pagination across all 20,282 bundles (`components/bundle-sidebar.tsx`),
+  2-mode vertical bundle viewer with compact square narrator cards (`92×84 px`: 2-line Arabic name
+  + death year) in `DAG` and `Tidy Tree` (`lib/bundle-views.ts`). Clicking any **leaf** card shows
+  its **Recorded leaf matn(s)** (`components/tradition/node-panel.tsx`), while clicking an
+  **intermediate** narrator card notes that intermediate matns await Step 2 attribution.
+- **Rust → WebAssembly DAG layout engine (`web/wasm-dag/`, `lib/wasm-dag.ts`):** zero-dependency
+  Rust Sugiyama layered DAG solver compiled to `wasm32-unknown-unknown` (`19.2 KB` gzipped, 28×
+  smaller than `elkjs`) running off-thread inside a persistent inline-Blob Web Worker (`2.2 ms`
+  warm layout on 240-node ʿUbāda; 5 Rust unit tests).
+- Performance & data loading (`lib/bundle-store.ts`, `lib/view.ts`, `app/api/bundles/[id]/route.ts`,
+  `web/vercel.json` pinned to `iad1`): callback-based Postgres lookup (`queryOrNull` with 15s
+  offline backoff), native C++ `gunzipSync` + `JSON.parse` on trusted `payload_gz` rows, zero-copy
+  `Content-Encoding: gzip` streaming over `/api/bundles/[id]` for >250-entry mega-bundles (up to
+  2,159 chains), lazy-mounted windowed `Matns` & `Full entries` tabs, and hover-isolated React Flow
+  nodes. Falls back cleanly to `web/data/traditions/*.json` offline.
+- **Checks:** `cargo test` (5/5 in `web/wasm-dag`), `pnpm typecheck`, `pnpm lint`, `pnpm test`
+  (72 tests across 9 files), and `pnpm build` pass (Node 22).
 
 ### Infrastructure
 
 - **GitHub:** `ahmxdiqbal/icma` (public).
 - **Vercel:** project `icma` in team `ahmxdiqbals-projects`, root `web`, git deploys from `main`
   (`icma-lovat.vercel.app`).
-- **Neon Postgres:** `icma-db` (free plan, `iad1`, Postgres 18). `DATABASE_URL` (pooled) and
-  `DATABASE_URL_UNPOOLED` (migrations). Currently holds only legacy migrations `0001`–`0004`
-  (old review/auth tables, unused).
+- **Neon Postgres:** `icma-db` (free plan, `iad1`, Postgres 18, **318 MB / 512 MB** used). Holds
+  `0005_bundles.sql` with all **20,282** gzipped bundles (`401,198` entries, `573,734` chains,
+  `322,544` distinct `v6`-extracted matns; sub-ms lookup and trigram search).
 - **Modal:** `icma-runs` and `icma-hf-cache` volumes (~$18–19 remaining of $30 free credit).
 
 ## Results so far
@@ -137,22 +152,16 @@ Milestone 1 is one hadith end to end: ʿUbāda b. al-Ṣāmit, "خذوا عني"
 
 ## Open decisions, waiting on Ahmed
 
-1. How should the redesigned bundle explorer load bundles from Postgres — design the new Postgres
-   schema (`bundles` + per-chain `matns`) and drop the unused legacy `0001`–`0004` review/auth
-   tables in a clean migration `0005`?
-2. Keep `ahmxdiqbal/icma` public on GitHub or make it private?
-3. Back up winning `v6` weights (`camelbert-ca-v6-student` and `camelbert-ca-v6-biomatn`) to Hugging
+1. Keep `ahmxdiqbal/icma` public on GitHub or make it private?
+2. Back up winning `v6` weights (`camelbert-ca-v6-student` and `camelbert-ca-v6-biomatn`) to Hugging
    Face Hub?
 
 ## Next steps
 
-1. Design the clean Postgres schema for hadith groups, bundles, chains, and `v6`-extracted per-chain
-   matns (plus a migration dropping the unused legacy review/auth tables), and wire `web/` to browse
-   groups and open any bundle with its chains diagram + clean separated matn list.
-2. Bulk-tag & load bundles from `hadith-kg.db` (Modal L4 tags all 403k Prophetic entries for ~$0.11
-   with Student or ~$0.55 with Teacher).
-3. Later (Phase 2): design small local specialist models for ICMA analysis steps on top of the clean
-   bundles and matns.
+1. Design & train Step 2 specialist ICMA models to attribute / reconstruct intermediate narrator
+   wording above the leaf collections.
+2. Use `v6`-extracted matns across the 20,282 bundles to refine `hadith-kg`'s `group_id` buckets
+   where unrelated matns were lumped together or parallel matns split apart.
 
 ## Commands
 

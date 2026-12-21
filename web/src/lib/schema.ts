@@ -142,10 +142,17 @@ const sourceSchema = z.strictObject({
   selection: z.strictObject({ group_id: z.number().int(), anchor_narrator_ids: z.array(id) }),
 });
 
+const matnGroupSchema = z.strictObject({
+  id: z.string(),
+  text_ar: z.string(),
+  chain_ids: z.array(id).min(1),
+});
+
 export const rawPackageSchema = z.strictObject({
   schema_version: z.literal(1),
   id: z.string().regex(/^[a-z0-9-]+$/),
   title_en: z.string(),
+  title_ar: z.string().optional(),
   generated_at: z.iso.datetime({ offset: true }),
   source: sourceSchema,
   corrections_applied: z.array(correctionSchema),
@@ -154,6 +161,7 @@ export const rawPackageSchema = z.strictObject({
   hadiths: z.array(hadithSchema),
   chains: z.array(chainSchema),
   bundle: bundleSchema,
+  matns: z.array(matnGroupSchema).optional(),
 });
 
 export const traditionPackageSchema = rawPackageSchema.superRefine((pkg, ctx) => {
@@ -177,3 +185,4 @@ export type UpperPath = Bundle["upper_paths"][number];
 export type BundleWarning = Bundle["warnings"][number];
 export type Correction = TraditionPackage["corrections_applied"][number];
 export type Source = TraditionPackage["source"];
+export type MatnGroup = z.infer<typeof matnGroupSchema>;

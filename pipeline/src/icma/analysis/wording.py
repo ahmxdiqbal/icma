@@ -451,10 +451,8 @@ class _Entry:
         matn_spans: Sequence[Span] | None = None,
     ) -> None:
         self.text = _Text.of(hadith.text_ar)
-        self.names = {
-            nid: [tuple(normalize(n).split()) for n in known]
-            for nid, known in (names or {}).items()
-        }
+        self._raw_names: Mapping[int, Sequence[str]] = names or {}
+        self._norm_names: dict[int, list[tuple[str, ...]]] = {}
         self.norm_matns: tuple[tuple[int, int], ...] = tuple(
             sorted(
                 (a, b)
@@ -552,8 +550,17 @@ class _Entry:
 
     def _is(self, name: Sequence[str], mention: _Mention) -> bool:
         """The mention's words or the narrator's full name contain `name`."""
-        known = self.names.get(mention.narrator_id or -1, [])
-        return _names(name, mention.words) or any(_names(name, full) for full in known)
+        if _names(name, mention.words):
+            return True
+        nid = mention.narrator_id
+        if nid is None:
+            return False
+        known = self._norm_names.get(nid)
+        if known is None:
+            raw = self._raw_names.get(nid)
+            known = [tuple(normalize(n).split()) for n in raw] if raw else []
+            self._norm_names[nid] = known
+        return any(_names(name, full) for full in known)
 
     def introduced_by_addition(self, cid: int) -> bool:
         """The chain is cited for what it adds: 'وزاد الليث ...'."""

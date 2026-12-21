@@ -7,6 +7,7 @@ from collections.abc import Sequence
 from dataclasses import dataclass
 from datetime import UTC, datetime
 
+from icma.analysis.variants import Variant
 from icma.bundle import PROPHET, Bundle, BundleWarning, Dive, Edge, NodeStats, UpperPath
 from icma.corrections import Correction
 from icma.models import Book, Chain, GapLink, Hadith, Link, Narrator, Tradition
@@ -21,6 +22,7 @@ class PackageMeta:
     title_en: str
     group_id: int
     anchor_narrator_ids: tuple[int, ...]
+    title_ar: str = ""
 
 
 SOURCE = {
@@ -163,15 +165,25 @@ def bundle_json(b: Bundle) -> JSON:
     }
 
 
+def _matn(v: Variant) -> JSON:
+    return {
+        "id": v.id.replace("V", "M", 1) if v.id.startswith("V") else v.id,
+        "text_ar": v.text_ar,
+        "chain_ids": list(v.chain_ids),
+    }
+
+
 def package_json(
     meta: PackageMeta,
     tradition: Tradition,
     bundle: Bundle,
     corrections: Sequence[Correction],
     generated_at: datetime | None = None,
+    *,
+    matns: Sequence[Variant] | None = None,
 ) -> JSON:
     bundled = {p.chain_id for p in bundle.paths}
-    return {
+    payload: JSON = {
         "schema_version": SCHEMA_VERSION,
         "id": meta.id,
         "title_en": meta.title_en,
@@ -190,3 +202,8 @@ def package_json(
         "chains": [_chain(c, c.id in bundled) for c in tradition.chains],
         "bundle": bundle_json(bundle),
     }
+    if meta.title_ar:
+        payload["title_ar"] = meta.title_ar
+    if matns is not None:
+        payload["matns"] = [_matn(v) for v in matns]
+    return payload

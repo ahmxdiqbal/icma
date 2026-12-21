@@ -131,6 +131,17 @@ body {
   stroke-dasharray: 7 5;
 }
 
+.bundle-edge.is-secondary {
+  stroke: var(--ochre);
+  stroke-dasharray: 5 4;
+  opacity: 0.72;
+}
+
+.react-flow__edge.is-lit .bundle-edge.is-secondary {
+  stroke: var(--ochre);
+  opacity: 1;
+}
+
 .react-flow__edge.is-lit .bundle-edge {
   stroke: var(--lapis);
 }

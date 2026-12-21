@@ -1,4 +1,4 @@
-/** The texts of a tradition in the order their collectors died, earliest first. */
+/** The entries of a bundle in the order their collectors died, earliest first. */
 import type { Book, Chain, Hadith, TraditionPackage } from "./schema";
 import { lookup, type TraditionIndex } from "./tradition-index";
 
@@ -22,7 +22,12 @@ function compareVariants(a: Variant, b: Variant): number {
 function chainsByHadith(chains: readonly Chain[]): Map<number, Chain[]> {
   const grouped = new Map<number, Chain[]>();
   for (const chain of chains) {
-    grouped.set(chain.hadith_id, [...(grouped.get(chain.hadith_id) ?? []), chain]);
+    const bucket = grouped.get(chain.hadith_id);
+    if (bucket !== undefined) {
+      bucket.push(chain);
+    } else {
+      grouped.set(chain.hadith_id, [chain]);
+    }
   }
   return grouped;
 }

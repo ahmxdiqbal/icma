@@ -1,18 +1,34 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useReducer, type ReactElement } from "react";
+import { useCallback, useEffect, useMemo, useReducer, useState, type ReactElement } from "react";
+import { simplifyBundle } from "@/lib/bundle-views";
 import { chainNodeKeys, collectorKeyOf } from "@/lib/chain-path";
 import { highlightFor } from "@/lib/highlight";
 import { buildIndex, lookup, type TraditionIndex } from "@/lib/tradition-index";
 import { orderedVariants } from "@/lib/variants";
 import type { TraditionView } from "@/lib/view";
-import { BundleGraphView } from "./bundle-graph-view";
 import { ExplorerContext, type ExplorerActions } from "./explorer-context";
 import { explorerReducer, initialExplorerState, type ExplorerAction, type Tab } from "./explorer-state";
-import { GraphLegend } from "./graph-legend";
+import { MatnList } from "./matn-list";
+import { ModernBundleCanvas } from "./modern-bundle-canvas";
 import { NodePanel } from "./node-panel";
 import { SummaryStrip } from "./summary-strip";
 import { VariantList } from "./variant-list";
+
+type LayoutMode = "dag" | "tidy";
+
+const LAYOUT_MODES: ReadonlyArray<{ id: LayoutMode; label: string; hint: string }> = [
+  {
+    id: "dag",
+    label: "DAG (all teachers shown)",
+    hint: "Shows every teacher-student link directly; leaf collectors unmerged and linear stretches collapsed.",
+  },
+  {
+    id: "tidy",
+    label: "Tidy Tree (0 crossings)",
+    hint: "Pure spanning tree under each narrator's primary teacher; hover or click a narrator to reveal secondary teachers.",
+  },
+];
 
 function chainAction(chainId: number, focus: boolean, index: TraditionIndex): ExplorerAction {
   const chain = lookup(index.chains, chainId, "chain");
@@ -35,7 +51,17 @@ function useEscapeToClear(clear: () => void): void {
   }, [clear]);
 }
 
-function TabButton({ tab, current, label, onSelect }: { tab: Tab; current: Tab; label: string; onSelect: (t: Tab) => void }): ReactElement {
+function TabButton({
+  tab,
+  current,
+  label,
+  onSelect,
+}: {
+  tab: Tab;
+  current: Tab;
+  label: string;
+  onSelect: (t: Tab) => void;
+}): ReactElement {
   const active = tab === current;
   return (
     <button
@@ -53,13 +79,27 @@ function TabButton({ tab, current, label, onSelect }: { tab: Tab; current: Tab; 
 }
 
 export function TraditionExplorer({ view }: { view: TraditionView }): ReactElement {
-  const { pkg, graph, layout } = view;
+  const { pkg, graph } = view;
   const index = useMemo(() => buildIndex(pkg), [pkg]);
-  const variants = useMemo(() => orderedVariants(pkg, index), [pkg, index]);
   const graphNodes = useMemo(() => new Map(graph.nodes.map((n) => [n.key, n])), [graph]);
+  const cleanBundle = useMemo(() => simplifyBundle(graph), [graph]);
+  const cleanByTarget = useMemo(
+    () => new Map(cleanBundle.nodes.map((n) => [n.targetKey ?? n.key, n])),
+    [cleanBundle],
+  );
   const [state, dispatch] = useReducer(explorerReducer, initialExplorerState);
-  const highlight = useMemo(() => highlightFor(state.nodeKey, state.chainId, index), [state.nodeKey, state.chainId, index]);
+  // Default mega-bundles (>350 chains) to instant O(V) Tidy Tree while keeping DAG one click away.
+  const [layoutMode, setLayoutMode] = useState<LayoutMode>(() => (pkg.chains.length > 350 ? "tidy" : "dag"));
+  const variants = useMemo(
+    () => (state.tab === "texts" ? orderedVariants(pkg, index) : []),
+    [state.tab, pkg, index],
+  );
+  const highlight = useMemo(
+    () => highlightFor(state.nodeKey, state.chainId, index),
+    [state.nodeKey, state.chainId, index],
+  );
   const clear = useCallback((): void => dispatch({ type: "clear" }), []);
+  const handleSelectNode = useCallback((key: string): void => dispatch({ type: "selectNode", key, focus: false }), []);
   const actions = useMemo<ExplorerActions>(
     () => ({
       selectNode: (key, focus = false) => dispatch({ type: "selectNode", key, focus }),
@@ -70,26 +110,74 @@ export function TraditionExplorer({ view }: { view: TraditionView }): ReactEleme
   );
   useEscapeToClear(clear);
   const selected = state.nodeKey === null ? null : (graphNodes.get(state.nodeKey) ?? null);
-  const setTab = (tab: Tab): void => dispatch({ type: "tab", tab });
+  const selectedClean = state.nodeKey === null ? null : (cleanByTarget.get(state.nodeKey) ?? null);
+  const setTab = useCallback((tab: Tab): void => dispatch({ type: "tab", tab }), []);
 
   return (
     <ExplorerContext value={{ actions, index }}>
       <SummaryStrip pkg={pkg} />
       <div role="tablist" aria-label="Views" className="mt-6 flex gap-6 border-b border-rule">
-        <TabButton tab="bundle" current={state.tab} label="Bundle graph" onSelect={setTab} />
-        <TabButton tab="texts" current={state.tab} label={`Texts (${pkg.hadiths.length})`} onSelect={setTab} />
+        <TabButton tab="bundle" current={state.tab} label="Bundle" onSelect={setTab} />
+        {pkg.matns && pkg.matns.length > 0 ? (
+          <TabButton tab="matns" current={state.tab} label={`Matns (${pkg.matns.length})`} onSelect={setTab} />
+        ) : null}
+        <TabButton tab="texts" current={state.tab} label={`Full entries (${pkg.hadiths.length})`} onSelect={setTab} />
       </div>
       <section id="panel-bundle" role="tabpanel" aria-labelledby="tab-bundle" hidden={state.tab !== "bundle"} className="pt-3">
-        <GraphLegend />
-        <p className="mt-1.5 text-[14px] text-ink-faint">Scroll or pinch to zoom, drag to pan. Select a transmitter to see the chains through it.</p>
-        <div className="relative mt-3 h-[72dvh] min-h-[420px] overflow-hidden rounded-md border border-rule" data-testid="bundle-graph">
-          <BundleGraphView graph={graph} layout={layout} selectedKey={state.nodeKey} highlight={highlight} focus={state.focus} onPaneClick={clear} />
-          {selected === null ? null : <NodePanel key={selected.key} node={selected} selectedChainId={state.chainId} onClose={clear} />}
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div
+            role="group"
+            aria-label="Bundle layout mode"
+            className="inline-flex flex-wrap gap-1 rounded-md border border-rule bg-paper-raised p-1 text-[13.5px]"
+          >
+            {LAYOUT_MODES.map((m) => (
+              <button
+                key={m.id}
+                type="button"
+                aria-pressed={layoutMode === m.id}
+                onClick={() => setLayoutMode(m.id)}
+                className={`rounded px-2.5 py-1 font-medium transition-colors ${
+                  layoutMode === m.id ? "bg-lapis text-lapis-ink" : "text-ink-muted hover:bg-paper-sunk hover:text-ink"
+                }`}
+              >
+                {m.label}
+              </button>
+            ))}
+          </div>
+          <p className="text-[13.5px] text-ink-muted">{LAYOUT_MODES.find((m) => m.id === layoutMode)?.hint}</p>
+        </div>
+        <div className="relative mt-3 h-[74dvh] min-h-[460px] overflow-hidden rounded-md border border-rule" data-testid="bundle-graph">
+          <ModernBundleCanvas
+            mode={layoutMode}
+            graph={graph}
+            clean={cleanBundle}
+            selectedKey={state.nodeKey}
+            highlight={highlight}
+            focus={state.focus}
+            onSelectNode={handleSelectNode}
+            onPaneClick={clear}
+          />
+          {selected === null ? null : (
+            <NodePanel
+              key={selected.key}
+              node={selected}
+              cleanNode={selectedClean}
+              selectedChainId={state.chainId}
+              onClose={clear}
+            />
+          )}
         </div>
       </section>
-      <section id="panel-texts" role="tabpanel" aria-labelledby="tab-texts" hidden={state.tab !== "texts"} className="pt-6">
-        <VariantList variants={variants} />
-      </section>
+      {state.tab === "matns" && pkg.matns && pkg.matns.length > 0 ? (
+        <section id="panel-matns" role="tabpanel" aria-labelledby="tab-matns" className="pt-6">
+          <MatnList matns={pkg.matns} />
+        </section>
+      ) : null}
+      {state.tab === "texts" ? (
+        <section id="panel-texts" role="tabpanel" aria-labelledby="tab-texts" className="pt-6">
+          <VariantList variants={variants} />
+        </section>
+      ) : null}
     </ExplorerContext>
   );
 }

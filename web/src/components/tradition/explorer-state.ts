@@ -1,6 +1,6 @@
 /** Selection, tab and focus state for the tradition page. Pure reducer. */
 
-export type Tab = "bundle" | "texts";
+export type Tab = "bundle" | "matns" | "texts";
 
 export interface FocusRequest {
   keys: string[];

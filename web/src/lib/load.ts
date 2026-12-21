@@ -1,6 +1,6 @@
 /**
- * Reads tradition packages from web/data/traditions. Server-only: uses node:fs.
- * Reads are synchronous so prerendering treats them as predictable values.
+ * Reads static tradition packages from web/data/traditions. Uses node:fs.
+ * Reads are synchronous so tests and static prerendering treat them as predictable values.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -26,6 +26,7 @@ export function parseTradition(raw: unknown, source: string): TraditionPackage {
 }
 
 export function listTraditionIds(): string[] {
+  if (!fs.existsSync(DATA_DIR)) return [];
   return fs
     .readdirSync(DATA_DIR)
     .filter((name) => name.endsWith(".json"))
@@ -34,7 +35,7 @@ export function listTraditionIds(): string[] {
     .sort();
 }
 
-/** Load one package by id, or null when no such file exists. */
+/** Load one static package from disk by id, or null when no such file exists. */
 export function loadTradition(id: string): TraditionPackage | null {
   if (!ID_PATTERN.test(id)) return null;
   const file = path.join(DATA_DIR, `${id}.json`);
