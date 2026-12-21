@@ -1,6 +1,7 @@
 "use client";
 
 import { createContext, useContext } from "react";
+import type { BundleEnLookup, UiLang } from "@/lib/i18n";
 import type { TraditionIndex } from "@/lib/tradition-index";
 
 export interface ExplorerActions {
@@ -14,9 +15,15 @@ export interface ExplorerActions {
 export interface ExplorerContextValue {
   actions: ExplorerActions;
   index: TraditionIndex;
+  enLookup: BundleEnLookup;
+  lang: UiLang;
 }
 
 export const ExplorerContext = createContext<ExplorerContextValue | null>(null);
+
+export function useOptionalExplorer(): ExplorerContextValue | null {
+  return useContext(ExplorerContext);
+}
 
 export function useExplorer(): ExplorerContextValue {
   const value = useContext(ExplorerContext);

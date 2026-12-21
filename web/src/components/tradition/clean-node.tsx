@@ -8,6 +8,9 @@ import { formatDeath } from "@/lib/labels";
 
 export type CleanNodeData = {
   node: CleanNode;
+  displayLabel: string;
+  displayLang: "ar" | "en";
+  tooltipBooks: string[];
   isSelected: boolean;
   hasSecondary: boolean;
   onSelect: (targetKey: string) => void;
@@ -42,7 +45,7 @@ function frameClass(node: CleanNode, isSelected: boolean): string {
 }
 
 function CleanNodeViewImpl({ data }: NodeProps<CleanFlowNode>): ReactElement {
-  const { node, isSelected, hasSecondary, onSelect, onExpand, onHover } = data;
+  const { node, displayLabel, displayLang, tooltipBooks, isSelected, hasSecondary, onSelect, onExpand, onHover } = data;
   const death = formatDeath(node.deathAh);
 
   const handleClick = (): void => {
@@ -65,17 +68,21 @@ function CleanNodeViewImpl({ data }: NodeProps<CleanFlowNode>): ReactElement {
         onMouseLeave={() => onHover(null)}
         title={
           node.expandId
-            ? `Click to expand (${node.label})`
-            : [node.label, death, ...node.collectors.flatMap((c) => c.books)].filter(Boolean).join(" · ")
+            ? `Click to expand (${displayLabel})`
+            : [displayLabel, death, ...tooltipBooks].filter(Boolean).join(" · ")
         }
         className={frameClass(node, isSelected)}
       >
         {node.kind === "collapsed_chain" || node.kind === "collapsed_leaves" ? (
-          <span className="text-[11.5px] font-semibold leading-tight text-lapis">{node.label}</span>
+          <span className="text-[11.5px] font-semibold leading-tight text-lapis">{displayLabel}</span>
         ) : node.kind === "gap" ? (
-          <span className="text-[11.5px] italic leading-tight text-ink-muted">{node.label}</span>
+          <span className="text-[11.5px] italic leading-tight text-ink-muted">{displayLabel}</span>
         ) : node.kind === "prophet" ? (
-          <Ar className="text-[14.5px] font-bold leading-tight">{node.label}</Ar>
+          displayLang === "en" ? (
+            <span className="text-[12.5px] font-bold leading-tight text-ink">{displayLabel}</span>
+          ) : (
+            <Ar className="text-[14.5px] font-bold leading-tight">{displayLabel}</Ar>
+          )
         ) : (
           <>
             {hasSecondary ? (
@@ -85,7 +92,13 @@ function CleanNodeViewImpl({ data }: NodeProps<CleanFlowNode>): ReactElement {
                 className="absolute top-1.5 right-1.5 h-1.5 w-1.5 rounded-full bg-ochre"
               />
             ) : null}
-            <Ar className="line-clamp-2 w-full text-[13.5px] font-medium leading-[1.35] text-ink">{node.label}</Ar>
+            {displayLang === "en" ? (
+              <span className="line-clamp-2 w-full break-words text-[11.5px] font-medium leading-[1.25] text-ink">
+                {displayLabel}
+              </span>
+            ) : (
+              <Ar className="line-clamp-2 w-full text-[13.5px] font-medium leading-[1.35] text-ink">{displayLabel}</Ar>
+            )}
             {death !== null ? (
               <span className="mt-1 text-[11px] leading-none tabular-nums text-ink-faint">{death}</span>
             ) : null}

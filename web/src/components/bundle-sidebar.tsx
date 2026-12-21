@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState, type ReactElement } from "react";
 import { Ar } from "@/components/arabic";
+import { useLanguage } from "@/components/language-provider";
 import type { TraditionSummary } from "@/lib/view";
 
 interface BundleSidebarProps {
@@ -15,6 +16,7 @@ const PAGE_SIZE = 50;
 
 export function BundleSidebar({ initialBundles, totalCount }: BundleSidebarProps): ReactElement {
   const pathname = usePathname();
+  const { lang } = useLanguage();
   const [query, setQuery] = useState("");
   const [extraItems, setExtraItems] = useState<readonly TraditionSummary[]>([]);
   const [searchResult, setSearchResult] = useState<{
@@ -122,9 +124,24 @@ export function BundleSidebar({ initialBundles, totalCount }: BundleSidebarProps
                         active ? "border-s-2 border-lapis bg-lapis/5" : "hover:bg-ink/[0.03]"
                       }`}
                     >
-                      {bundle.titleEn ? (
+                      {lang === "ar" ? (
+                        bundle.titleAr ? (
+                          <Ar
+                            as="span"
+                            className={`line-clamp-2 block text-[16px] leading-relaxed ${active ? "font-bold text-lapis" : "font-medium text-ink"}`}
+                          >
+                            {bundle.titleAr}
+                          </Ar>
+                        ) : (
+                          <span
+                            className={`line-clamp-2 block text-[15px] leading-snug ${active ? "font-bold text-lapis" : "font-medium text-ink"}`}
+                          >
+                            {bundle.titleEn || bundle.id}
+                          </span>
+                        )
+                      ) : bundle.titleEn ? (
                         <span
-                          className={`block text-[15px] leading-snug ${active ? "font-bold text-lapis" : "font-medium text-ink"}`}
+                          className={`line-clamp-2 block text-[15px] leading-snug ${active ? "font-bold text-lapis" : "font-medium text-ink"}`}
                         >
                           {bundle.titleEn}
                         </span>

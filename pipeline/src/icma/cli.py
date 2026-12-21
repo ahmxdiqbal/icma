@@ -1,4 +1,4 @@
-"""Command line entry point: python -m icma.cli {export,extract-matns,score-wording,migrate}."""
+"""Command line entry point: python -m icma.cli {export,extract-matns,score-wording,migrate,...}."""
 
 import argparse
 import json
@@ -107,11 +107,39 @@ def _parser() -> argparse.ArgumentParser:
         "--matns", type=Path, required=True, help="Modal corpus-v6-matns.jsonl.gz"
     )
     corpus_cmd.add_argument("--seed-dir", type=Path, help="optional curated bundle JSON dir")
+    corpus_cmd.add_argument(
+        "--titles-en",
+        type=Path,
+        help="optional group_titles_en.json (defaults to data/work/corpus_en/group_titles_en.json)",
+    )
+    corpus_cmd.add_argument(
+        "--narrators-en",
+        type=Path,
+        help="optional narrators_en.json (defaults to data/work/corpus_en/narrators_en.json)",
+    )
     corpus_cmd.add_argument("--batch-size", type=int, default=150)
     corpus_cmd.add_argument("--workers", type=int, help="worker processes (default: CPU count)")
     corpus_cmd.add_argument("--skip-existing", action="store_true")
     corpus_cmd.add_argument("--limit", type=int)
     corpus_cmd.add_argument("--database-url", help=db_help)
+
+    apply_en_cmd = sub.add_parser(
+        "apply-english",
+        help="update bundles with English titles, convergence point names, and search_norm",
+    )
+    apply_en_cmd.add_argument(
+        "--corpus-en-dir",
+        type=Path,
+        required=True,
+        help="directory containing group_titles_en.json and display_names_en.json",
+    )
+    apply_en_cmd.add_argument(
+        "--batch-size",
+        type=int,
+        default=500,
+        help="rows per batched UPDATE (default: 500)",
+    )
+    apply_en_cmd.add_argument("--database-url", help=db_help)
     return parser
 
 
@@ -267,15 +295,39 @@ def upload(args: argparse.Namespace) -> None:
 def upload_corpus_cmd(args: argparse.Namespace) -> None:
     from icma.bulk_upload import upload_corpus
 
+    repo_corpus_en = Path(__file__).resolve().parents[3] / "data" / "work" / "corpus_en"
+    titles_en_path: Path | None = args.titles_en
+    if titles_en_path is None:
+        default_titles = repo_corpus_en / "group_titles_en.json"
+        if default_titles.is_file():
+            titles_en_path = default_titles
+    narrators_en_path: Path | None = args.narrators_en
+    if narrators_en_path is None:
+        default_narrators = repo_corpus_en / "narrators_en.json"
+        if default_narrators.is_file():
+            narrators_en_path = default_narrators
+
     upload_corpus(
         args.db,
         args.matns,
         _database_url(args.database_url),
         seed_dir=args.seed_dir,
+        titles_en_path=titles_en_path,
+        narrators_en_path=narrators_en_path,
         batch_size=args.batch_size,
         skip_existing=args.skip_existing,
         limit=args.limit,
         workers=args.workers,
+    )
+
+
+def apply_english_cmd(args: argparse.Namespace) -> None:
+    from icma.apply_english import apply_english
+
+    apply_english(
+        args.corpus_en_dir,
+        _database_url(args.database_url),
+        batch_size=args.batch_size,
     )
 
 
@@ -293,6 +345,8 @@ def main() -> None:
         upload(args)
     elif args.command == "upload-corpus":
         upload_corpus_cmd(args)
+    elif args.command == "apply-english":
+        apply_english_cmd(args)
 
 
 if __name__ == "__main__":

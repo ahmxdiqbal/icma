@@ -4,6 +4,7 @@ import type { ReactElement } from "react";
 import { Ar } from "@/components/arabic";
 import { KeyLabel } from "@/components/key-label";
 import { chainNodeKeys } from "@/lib/chain-path";
+import { bookTitleFor } from "@/lib/labels";
 import type { Chain } from "@/lib/schema";
 import { bookOfChain, lookup, type TraditionIndex } from "@/lib/tradition-index";
 import { useExplorer } from "./explorer-context";
@@ -31,14 +32,19 @@ function ChainPath({ chain }: { chain: Chain }): ReactElement {
 }
 
 function ChainItem({ chain, selected }: { chain: Chain; selected: boolean }): ReactElement {
-  const { actions, index } = useExplorer();
+  const { actions, index, lang, enLookup } = useExplorer();
   const book = bookOfChain(index, chain);
   const hadith = lookup(index.hadiths, chain.hadith_id, "hadith");
+  const bookTitle = bookTitleFor(book.title_ar, lang, enLookup);
   return (
     <li className={`rounded-md px-2.5 py-2 ${selected ? "bg-lapis-soft" : "hover:bg-paper-sunk"}`}>
       <button type="button" aria-pressed={selected} onClick={() => actions.selectChain(chain.id)} className="block w-full text-left">
-        <span className="flex flex-row-reverse flex-wrap items-baseline justify-between gap-x-3">
-          <Ar className="text-[16px] font-bold">{book.title_ar}</Ar>
+        <span className={`flex flex-wrap items-baseline justify-between gap-x-3 ${bookTitle.lang === "ar" ? "flex-row-reverse" : ""}`}>
+          {bookTitle.lang === "ar" ? (
+            <Ar className="text-[16px] font-bold">{bookTitle.text}</Ar>
+          ) : (
+            <span className="text-[15.5px] font-bold">{bookTitle.text}</span>
+          )}
           <span className="text-[13px] text-ink-muted tabular-nums">No. {hadith.number_in_book}, chain {chain.id}</span>
         </span>
         {chain.grade_ar === "" ? null : <Ar as="span" className="mt-0.5 block text-[14px] text-ink-muted">{chain.grade_ar}</Ar>}

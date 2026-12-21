@@ -4,7 +4,8 @@ import type { ReactElement } from "react";
 import { Ar } from "@/components/arabic";
 import type { GraphNode } from "@/lib/bundle-graph";
 import type { CleanNode } from "@/lib/bundle-views";
-import { GAP_DESCRIPTIONS, ROLE_TEXT } from "@/lib/labels";
+import { PROPHET_EN } from "@/lib/i18n";
+import { bookTitleFor, GAP_DESCRIPTIONS, ROLE_TEXT } from "@/lib/labels";
 import { bookOfChain, lookup, type TraditionIndex } from "@/lib/tradition-index";
 import { ChainList } from "./chain-list";
 import { useExplorer } from "./explorer-context";
@@ -37,12 +38,36 @@ function RoleNote({ node }: { node: GraphNode }): ReactElement | null {
 }
 
 function Identity({ node }: { node: GraphNode }): ReactElement {
-  const { index } = useExplorer();
+  const { index, lang, enLookup } = useExplorer();
   const bundleNode = lookup(index.nodes, node.key, "node");
+  if (bundleNode.kind === "prophet") {
+    if (lang === "en") {
+      return <h2 className="text-[24px] font-bold leading-snug">{PROPHET_EN}</h2>;
+    }
+    return (
+      <h2 dir="rtl" lang="ar" className="font-arabic text-[26px] font-bold leading-snug">
+        {node.label}
+      </h2>
+    );
+  }
   if (bundleNode.kind !== "narrator") {
     return <h2 className={node.labelLang === "ar" ? "font-arabic text-[26px]" : "text-[22px] font-bold italic"}>{node.label}</h2>;
   }
   const narrator = lookup(index.narrators, bundleNode.narrator_id, "narrator");
+  const enName = lang === "en" ? enLookup.narrators[String(narrator.id)] : undefined;
+  if (enName !== undefined && enName.length > 0) {
+    return (
+      <div className="space-y-1">
+        <h2 className="text-[24px] font-bold leading-snug">{enName}</h2>
+        <div dir="rtl" lang="ar" className="font-arabic text-[17px] leading-relaxed text-ink-muted">
+          <p>{narrator.display_name_ar}</p>
+          {narrator.name_ar && narrator.name_ar !== narrator.display_name_ar ? (
+            <p className="text-[15px] text-ink-faint">{narrator.name_ar}</p>
+          ) : null}
+        </div>
+      </div>
+    );
+  }
   return (
     <div dir="rtl" lang="ar" className="space-y-1 font-arabic">
       <h2 className="text-[26px] font-bold leading-snug">{narrator.display_name_ar}</h2>
@@ -111,7 +136,7 @@ function LeafMatnSection({
   leafChainIds: readonly number[];
   hasNonLeafStudents: boolean;
 }): ReactElement | null {
-  const { actions, index } = useExplorer();
+  const { actions, index, lang, enLookup } = useExplorer();
   if (node.kind !== "narrator") return null;
 
   if (leafChainIds.length === 0) {
@@ -148,18 +173,25 @@ function LeafMatnSection({
                 {g.textAr}
               </div>
               <div className="mt-2 flex flex-wrap gap-1.5 border-t border-rule/60 pt-2">
-                {g.chains.map((c) => (
-                  <button
-                    key={c.chainId}
-                    type="button"
-                    onClick={() => actions.selectChain(c.chainId)}
-                    title={`Highlight chain ${c.chainId} in bundle`}
-                    className="rounded border border-rule px-1.5 py-0.5 text-[12px] hover:border-lapis hover:text-lapis"
-                  >
-                    <Ar className="text-[13px]">{c.bookTitleAr}</Ar>
-                    <span className="ms-1 tabular-nums text-ink-faint">#{c.numberInBook}</span>
-                  </button>
-                ))}
+                {g.chains.map((c) => {
+                  const bookTitle = bookTitleFor(c.bookTitleAr, lang, enLookup);
+                  return (
+                    <button
+                      key={c.chainId}
+                      type="button"
+                      onClick={() => actions.selectChain(c.chainId)}
+                      title={`Highlight chain ${c.chainId} in bundle`}
+                      className="rounded border border-rule px-1.5 py-0.5 text-[12px] hover:border-lapis hover:text-lapis"
+                    >
+                      {bookTitle.lang === "ar" ? (
+                        <Ar className="text-[13px]">{bookTitle.text}</Ar>
+                      ) : (
+                        <span>{bookTitle.text}</span>
+                      )}
+                      <span className="ms-1 tabular-nums text-ink-faint">#{c.numberInBook}</span>
+                    </button>
+                  );
+                })}
               </div>
             </div>
           ))}
@@ -175,16 +207,24 @@ function LeafMatnSection({
 }
 
 function Books({ titles }: { titles: readonly string[] }): ReactElement | null {
+  const { lang, enLookup } = useExplorer();
   if (titles.length === 0) return null;
   return (
     <section>
       <h3 className="mb-1 text-[15px] font-bold">Recorded in collections</h3>
       <ul className="space-y-0.5">
-        {titles.map((t) => (
-          <li key={t}>
-            <Ar className="text-[17px]">{t}</Ar>
-          </li>
-        ))}
+        {titles.map((t) => {
+          const bookTitle = bookTitleFor(t, lang, enLookup);
+          return (
+            <li key={t}>
+              {bookTitle.lang === "ar" ? (
+                <Ar className="text-[17px]">{bookTitle.text}</Ar>
+              ) : (
+                <span className="text-[15.5px] font-medium">{bookTitle.text}</span>
+              )}
+            </li>
+          );
+        })}
       </ul>
     </section>
   );

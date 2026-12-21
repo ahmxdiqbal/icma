@@ -1,4 +1,5 @@
 /** Display text for node keys, gap kinds and death years. */
+import { PROPHET_EN, type BundleEnLookup, type UiLang } from "./i18n";
 import type { GapKind } from "./schema";
 import { lookup, narratorIdOfKey, type TraditionIndex } from "./tradition-index";
 
@@ -59,10 +60,38 @@ function gapKindOfKey(key: string): GapKind {
  * Label for a node key or an upper-path label. Accepts `prophet`, `n:<id>`,
  * `g:<gap>:<chain>:<index>` and the grouped form `g:<gap>`.
  */
-export function labelOfKey(key: string, index: TraditionIndex): KeyLabel {
-  if (key === "prophet") return { text: PROPHET_AR, lang: "ar" };
+export function labelOfKey(
+  key: string,
+  index: TraditionIndex,
+  lang: UiLang = "ar",
+  enLookup?: BundleEnLookup,
+): KeyLabel {
+  if (key === "prophet") {
+    return lang === "en" ? { text: PROPHET_EN, lang: "en" } : { text: PROPHET_AR, lang: "ar" };
+  }
   if (key.startsWith("g:")) return { text: GAP_LABELS[gapKindOfKey(key)], lang: "en" };
   const narratorId = narratorIdOfKey(key);
   if (narratorId === null) throw new Error(`unknown node key: ${key}`);
+  if (lang === "en") {
+    const enName = enLookup?.narrators[String(narratorId)];
+    if (enName !== undefined && enName.length > 0) {
+      return { text: enName, lang: "en" };
+    }
+  }
   return { text: lookup(index.narrators, narratorId, "narrator").display_name_ar, lang: "ar" };
+}
+
+/** Collection title in the active UI language, falling back to Arabic when no English entry exists. */
+export function bookTitleFor(
+  titleAr: string,
+  lang: UiLang,
+  enLookup?: BundleEnLookup,
+): { text: string; lang: "en" | "ar" } {
+  if (lang === "en") {
+    const enTitle = enLookup?.booksByAr[titleAr];
+    if (enTitle !== undefined && enTitle.length > 0) {
+      return { text: enTitle, lang: "en" };
+    }
+  }
+  return { text: titleAr, lang: "ar" };
 }

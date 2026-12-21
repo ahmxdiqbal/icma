@@ -8,6 +8,8 @@ from pathlib import Path
 import psycopg
 from psycopg import sql
 
+from icma.ijmes import build_search_norm
+
 MIGRATIONS_DIR = Path(__file__).resolve().parents[3] / "db" / "migrations"
 
 BundleRow = tuple[
@@ -21,6 +23,8 @@ BundleRow = tuple[
     int,
     int,
     str | None,
+    str | None,
+    str,
     str,
     bytes,
 ]
@@ -28,10 +32,11 @@ BundleRow = tuple[
 _UPSERT_PREFIX = (
     "INSERT INTO bundles ("
     "id, title_en, title_ar, group_id, hadith_count, book_count, chain_count, "
-    "narrator_count, matn_count, suggested_cl_ar, generated_at, updated_at, payload_gz"
+    "narrator_count, matn_count, suggested_cl_ar, suggested_cl_en, search_norm, "
+    "generated_at, updated_at, payload_gz"
     ") VALUES "
 )
-_UPSERT_VALUES = "(%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, now(), %s)"
+_UPSERT_VALUES = "(%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, now(), %s)"
 _UPSERT_SUFFIX = (
     " ON CONFLICT (id) DO UPDATE SET "
     "title_en = EXCLUDED.title_en, "
@@ -43,6 +48,8 @@ _UPSERT_SUFFIX = (
     "narrator_count = EXCLUDED.narrator_count, "
     "matn_count = EXCLUDED.matn_count, "
     "suggested_cl_ar = EXCLUDED.suggested_cl_ar, "
+    "suggested_cl_en = EXCLUDED.suggested_cl_en, "
+    "search_norm = EXCLUDED.search_norm, "
     "generated_at = EXCLUDED.generated_at, "
     "updated_at = now(), "
     "payload_gz = EXCLUDED.payload_gz"
@@ -70,14 +77,23 @@ def migrate(conn: psycopg.Connection, migrations_dir: Path = MIGRATIONS_DIR) -> 
     return ran
 
 
-def _suggested_cl_ar(payload: Mapping[str, object]) -> str | None:
+def _suggested_cl_id(payload: Mapping[str, object]) -> int | None:
     bundle = payload.get("bundle")
     if not isinstance(bundle, dict):
         return None
     cl_key = bundle.get("suggested_cl")
     if not isinstance(cl_key, str) or not cl_key.startswith("n:"):
         return None
-    target_id = int(cl_key.removeprefix("n:"))
+    try:
+        return int(cl_key.removeprefix("n:"))
+    except ValueError:
+        return None
+
+
+def _suggested_cl_ar(payload: Mapping[str, object]) -> str | None:
+    target_id = _suggested_cl_id(payload)
+    if target_id is None:
+        return None
     narrators = payload.get("narrators")
     if not isinstance(narrators, list):
         return None
@@ -88,7 +104,11 @@ def _suggested_cl_ar(payload: Mapping[str, object]) -> str | None:
     return None
 
 
-def bundle_row_params(payload: Mapping[str, object]) -> BundleRow:
+def bundle_row_params(
+    payload: Mapping[str, object],
+    *,
+    narrators_en: Mapping[int, str] | None = None,
+) -> BundleRow:
     bundle_id = str(payload["id"])
     title_en = str(payload["title_en"])
     title_ar = str(payload.get("title_ar") or "")
@@ -108,7 +128,16 @@ def bundle_row_params(payload: Mapping[str, object]) -> BundleRow:
     assert isinstance(chains, list)
     assert isinstance(narrators, list)
     matn_count = len(matns) if isinstance(matns, list) else 0
+    cl_id = _suggested_cl_id(payload)
     cl_ar = _suggested_cl_ar(payload)
+    cl_en: str | None = None
+    if narrators_en is not None and cl_id is not None:
+        cl_en = narrators_en.get(cl_id)
+    if cl_en is None:
+        raw_cl_en = payload.get("suggested_cl_en")
+        if isinstance(raw_cl_en, str) and raw_cl_en:
+            cl_en = raw_cl_en
+    search_norm = build_search_norm(title_en, cl_en, title_ar, cl_ar, bundle_id)
     raw = json.dumps(dict(payload), ensure_ascii=False, separators=(",", ":")).encode("utf-8")
     payload_gz = gzip.compress(raw, compresslevel=6)
     return (
@@ -122,14 +151,21 @@ def bundle_row_params(payload: Mapping[str, object]) -> BundleRow:
         len(narrators),
         matn_count,
         cl_ar,
+        cl_en,
+        search_norm,
         generated_at,
         payload_gz,
     )
 
 
-def upsert_bundle(conn: psycopg.Connection, payload: Mapping[str, object]) -> str:
+def upsert_bundle(
+    conn: psycopg.Connection,
+    payload: Mapping[str, object],
+    *,
+    narrators_en: Mapping[int, str] | None = None,
+) -> str:
     """Insert or update one gzip-compressed bundle package in Postgres. Returns the bundle slug."""
-    params = bundle_row_params(payload)
+    params = bundle_row_params(payload, narrators_en=narrators_en)
     with conn.transaction():
         conn.execute(_UPSERT_SQL, params)
     return params[0]
@@ -156,9 +192,14 @@ def upsert_bundle_rows(conn: psycopg.Connection, rows: Sequence[BundleRow]) -> i
     return len(deduped)
 
 
-def upsert_bundles_batch(conn: psycopg.Connection, payloads: Sequence[Mapping[str, object]]) -> int:
+def upsert_bundles_batch(
+    conn: psycopg.Connection,
+    payloads: Sequence[Mapping[str, object]],
+    *,
+    narrators_en: Mapping[int, str] | None = None,
+) -> int:
     """Insert or update a batch of gzip-compressed bundles in one transaction."""
     if not payloads:
         return 0
-    rows = [bundle_row_params(p) for p in payloads]
+    rows = [bundle_row_params(p, narrators_en=narrators_en) for p in payloads]
     return upsert_bundle_rows(conn, rows)

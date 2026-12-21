@@ -27,7 +27,11 @@ import {
 } from "@/lib/bundle-views";
 import { roundedPolylinePath } from "@/lib/edge-path";
 import type { Highlight } from "@/lib/highlight";
+import { PROPHET_EN } from "@/lib/i18n";
+import { bookTitleFor } from "@/lib/labels";
+import { narratorIdOfKey } from "@/lib/tradition-index";
 import { CleanNodeView, type CleanFlowNode } from "./clean-node";
+import { useExplorer } from "./explorer-context";
 import type { FocusRequest } from "./explorer-state";
 
 type ModernEdgeData = {
@@ -75,21 +79,39 @@ function verticalSecondaryArc(from: PositionedBox, to: PositionedBox): string {
   return `M ${x1} ${y1} C ${x1 + bow} ${y1 + dy} ${x2 + bow} ${y2 - dy} ${x2} ${y2}`;
 }
 
-function FitController({ trigger, focus }: { trigger: string; focus: FocusRequest | null }): null {
+function FitController({
+  trigger,
+  initialNodeIds,
+  focus,
+}: {
+  trigger: string;
+  initialNodeIds: readonly string[];
+  focus: FocusRequest | null;
+}): null {
   const { fitView } = useReactFlow();
 
   useEffect(() => {
     let f2 = 0;
     const f1 = requestAnimationFrame(() => {
       f2 = requestAnimationFrame(() => {
-        void fitView({ duration: 220, padding: 0.14, maxZoom: 1.05, minZoom: 0.15 });
+        if (initialNodeIds.length > 0) {
+          void fitView({
+            nodes: initialNodeIds.map((id) => ({ id })),
+            duration: 220,
+            padding: 0.18,
+            maxZoom: 0.95,
+            minZoom: 0.35,
+          });
+        } else {
+          void fitView({ duration: 220, padding: 0.14, maxZoom: 1.05, minZoom: 0.15 });
+        }
       });
     });
     return () => {
       cancelAnimationFrame(f1);
       cancelAnimationFrame(f2);
     };
-  }, [trigger, fitView]);
+  }, [trigger, initialNodeIds, fitView]);
 
   useEffect(() => {
     if (focus === null) return;
@@ -126,6 +148,7 @@ function litState(lit: boolean, highlight: Highlight | null): string {
 
 export function ModernBundleCanvas(props: ModernBundleCanvasProps): ReactElement {
   const { mode, graph, clean, selectedKey, highlight, focus, onSelectNode, onPaneClick } = props;
+  const { lang, enLookup } = useExplorer();
   const [backboneOnly, setBackboneOnly] = useState(true);
   const [expandedIds, setExpandedIds] = useState<ReadonlySet<string>>(() => new Set());
   const [showAllCrossLinks, setShowAllCrossLinks] = useState(false);
@@ -134,9 +157,9 @@ export function ModernBundleCanvas(props: ModernBundleCanvasProps): ReactElement
 
   const spanning = useMemo(() => buildSpanningTree(clean), [clean]);
   const expandedKey = useMemo(() => [...expandedIds].sort().join("|"), [expandedIds]);
-  const dagCacheKey = `${graph.nodes.length}:${backboneOnly ? "1" : "0"}:${expandedKey}`;
+  const dagCacheKey = `${lang}:${graph.nodes.length}:${backboneOnly ? "1" : "0"}:${expandedKey}`;
 
-  // Design A: contracted vertical DAG, cached across mode toggles so switching back is 0ms.
+  // Design A: contracted vertical DAG, cached across mode and language toggles so switching back is 0ms.
   const dag = useMemo<CleanBundle | null>(
     () => (mode === "dag" ? buildContractedDag(clean, { backboneOnly, expandedIds }) : null),
     [mode, clean, backboneOnly, expandedIds],
@@ -147,7 +170,7 @@ export function ModernBundleCanvas(props: ModernBundleCanvasProps): ReactElement
   useEffect(() => {
     if (mode !== "dag" || dag === null || cachedDagLayout !== null) return;
     let cancelled = false;
-    void layoutVerticalDag(dag).then((laid) => {
+    void layoutVerticalDag(dag, lang).then((laid) => {
       if (!cancelled) {
         setDagLayouts((prev) => (prev[dagCacheKey] !== undefined ? prev : { ...prev, [dagCacheKey]: laid }));
       }
@@ -155,12 +178,12 @@ export function ModernBundleCanvas(props: ModernBundleCanvasProps): ReactElement
     return () => {
       cancelled = true;
     };
-  }, [mode, dag, dagCacheKey, cachedDagLayout]);
+  }, [mode, dag, lang, dagCacheKey, cachedDagLayout]);
 
   // Design B: instant O(V) Reingold-Tilford tidy tree.
   const tidy = useMemo(
-    () => (mode === "tidy" ? layoutTidyTree(spanning, { backboneOnly, expandedIds }) : null),
-    [mode, spanning, backboneOnly, expandedIds],
+    () => (mode === "tidy" ? layoutTidyTree(spanning, { backboneOnly, expandedIds, lang }) : null),
+    [mode, spanning, backboneOnly, expandedIds, lang],
   );
 
   const toggleExpand = useCallback((id: string): void => {
@@ -181,7 +204,7 @@ export function ModernBundleCanvas(props: ModernBundleCanvasProps): ReactElement
   }, [tidy]);
 
   // Base geometry + primary edges + flowNodes NEVER depend on hoveredKey (zero mouseover churn).
-  const { flowNodes, primaryEdges, boxMap, statsText, fitKey } = useMemo(() => {
+  const { flowNodes, primaryEdges, boxMap, statsText, fitKey, initialNodeIds } = useMemo(() => {
     const activeNodes: CleanNode[] = [];
     const boxes: Record<string, PositionedBox> = {};
     const pEdges: ModernFlowEdge[] = [];
@@ -257,6 +280,22 @@ export function ModernBundleCanvas(props: ModernBundleCanvasProps): ReactElement
       const lit =
         highlight !== null &&
         ((n.targetKey !== null && highlight.nodes.has(n.targetKey)) || highlight.nodes.has(n.key));
+      let displayLabel = n.label;
+      let displayLang: "ar" | "en" = n.labelLang;
+      if (lang === "en") {
+        if (n.kind === "prophet") {
+          displayLabel = PROPHET_EN;
+          displayLang = "en";
+        } else if (n.kind === "narrator" && n.targetKey !== null) {
+          const nid = narratorIdOfKey(n.targetKey);
+          const enName = nid === null ? undefined : enLookup.narrators[String(nid)];
+          if (enName !== undefined && enName.length > 0) {
+            displayLabel = enName;
+            displayLang = "en";
+          }
+        }
+      }
+      const tooltipBooks = n.collectors.flatMap((c) => c.books.map((b) => bookTitleFor(b, lang, enLookup).text));
       return [
         {
           id: n.key,
@@ -266,6 +305,9 @@ export function ModernBundleCanvas(props: ModernBundleCanvasProps): ReactElement
           height: box.height,
           data: {
             node: n,
+            displayLabel,
+            displayLang,
+            tooltipBooks,
             isSelected: n.targetKey !== null && n.targetKey === selectedKey,
             hasSecondary: mode === "tidy" && secondaryTouchSet.has(n.key),
             onSelect: onSelectNode,
@@ -286,14 +328,28 @@ export function ModernBundleCanvas(props: ModernBundleCanvasProps): ReactElement
         ? `${activeNodes.length} boxes · ${pEdges.length} edges (down from ${graph.nodes.length} boxes / ${graph.edges.length} edges)`
         : `${activeNodes.length} boxes · 0 tree crossings · ${tidy?.secondaryEdges.length ?? 0} secondary teacher links`;
 
+    // For mega-bundles (>220 visible boxes), frame the top trunk around the Prophet & convergence point
+    // on initial open instead of zooming out to tiny 0.15x specks across 50,000+ px width.
+    const trunkIds =
+      activeNodes.length > 220
+        ? [...activeNodes]
+            .filter((n) => n.kind === "prophet" || n.emphasis === "convergence" || n.depth <= 2)
+            .sort((a, b) => a.depth - b.depth || b.chainCount - a.chainCount)
+            .slice(0, 18)
+            .map((n) => n.key)
+        : [];
+
     return {
       flowNodes: builtNodes,
       primaryEdges: pEdges,
       boxMap: boxes,
       statsText: stats,
-      fitKey: `${mode}:${backboneOnly}:${expandedKey}:${activeNodes.length}`,
+      fitKey: `${lang}:${mode}:${backboneOnly}:${expandedKey}:${activeNodes.length}`,
+      initialNodeIds: trunkIds,
     };
   }, [
+    lang,
+    enLookup,
     mode,
     backboneOnly,
     expandedKey,
@@ -412,7 +468,7 @@ export function ModernBundleCanvas(props: ModernBundleCanvasProps): ReactElement
             >
               <Background variant={BackgroundVariant.Dots} gap={24} size={1.2} />
               <Controls showInteractive={false} position="top-left" />
-              <FitController trigger={fitKey} focus={focus} />
+              <FitController trigger={fitKey} initialNodeIds={initialNodeIds} focus={focus} />
             </ReactFlow>
           </ReactFlowProvider>
         )}

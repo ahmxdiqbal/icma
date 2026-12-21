@@ -5,6 +5,7 @@ import { Suspense, type ReactElement } from "react";
 import { AttributionFooter } from "@/components/attribution-footer";
 import { BundleClientLoader } from "@/components/tradition/bundle-client-loader";
 import { TraditionExplorer } from "@/components/tradition/tradition-explorer";
+import { TraditionHeading } from "@/components/tradition/tradition-heading";
 import { countsSentence } from "@/lib/format";
 import { listTraditionIds } from "@/lib/load";
 import type { Source } from "@/lib/schema";
@@ -62,21 +63,15 @@ async function TraditionContent({ params }: { params: Params }): Promise<ReactEl
   const view = isLarge ? null : await getTraditionView(id);
   if (!isLarge && view === null) notFound();
 
-  const titleEn = view?.pkg.title_en ?? header.title_en;
-  const titleAr = view?.pkg.title_ar ?? header.title_ar;
+  const titleEn = header.title_en || view?.pkg.title_en || "";
+  const titleAr = header.title_ar || view?.pkg.title_ar || "";
   const source = view?.pkg.source ?? DEFAULT_SOURCE;
 
   return (
     <>
       <main className="mx-auto w-full max-w-[1440px] px-4 py-6 sm:px-6">
         <Breadcrumb />
-        {titleEn ? (
-          <h1 className="mt-1 text-[30px] font-bold leading-tight sm:text-[36px]">{titleEn}</h1>
-        ) : (
-          <h1 dir="rtl" lang="ar" className="mt-1 font-arabic text-[28px] font-bold leading-relaxed sm:text-[32px]">
-            {titleAr || id}
-          </h1>
-        )}
+        <TraditionHeading titleEn={titleEn} titleAr={titleAr} fallbackId={id} />
         <p className="mt-1 mb-5 text-[16px] text-ink-muted">
           {countsSentence({
             texts: header.hadith_count,

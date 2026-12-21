@@ -131,6 +131,15 @@ def _load_static_tables(
     return books, narrators, titles_ar
 
 
+def _load_int_str_map(path: Path | None) -> dict[int, str]:
+    if path is None or not path.is_file():
+        return {}
+    raw = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(raw, dict):
+        return {}
+    return {int(k): v.strip() for k, v in raw.items() if isinstance(v, str) and v.strip()}
+
+
 def _build_group_package(
     group_id: int,
     title_ar: str,
@@ -140,6 +149,8 @@ def _build_group_package(
     all_narrators: Mapping[int, Narrator],
     matn_spans: Mapping[int, tuple[Span, ...]],
     generated_at: datetime,
+    *,
+    title_en: str = "",
 ) -> dict[str, object]:
     nids = {
         link.narrator_id for c in chains for link in c.links if isinstance(link, NarratorLink)
@@ -164,7 +175,7 @@ def _build_group_package(
 
     meta = PackageMeta(
         id=f"g-{group_id}",
-        title_en="",
+        title_en=title_en,
         title_ar=title_ar or f"Group {group_id}",
         group_id=group_id,
         anchor_narrator_ids=(),
@@ -180,22 +191,44 @@ class _WorkerState:
     titles_ar: dict[int, str]
     matn_spans: dict[int, tuple[Span, ...]]
     generated_at: datetime
+    titles_en: dict[int, str]
+    narrators_en: dict[int, str]
 
 
 _WORKER_STATE: _WorkerState | None = None
 
 
-def _open_worker_state(db_path: Path, matns_path: Path, generated_at: datetime) -> _WorkerState:
+def _open_worker_state(
+    db_path: Path,
+    matns_path: Path,
+    generated_at: datetime,
+    titles_en_path: Path | None = None,
+    narrators_en_path: Path | None = None,
+) -> _WorkerState:
     conn = sqlite3.connect(f"file:{db_path}?immutable=1", uri=True)
     books, narrators, titles_ar = _load_static_tables(conn)
     matn_spans = load_corpus_matn_spans(matns_path)
-    return _WorkerState(conn, books, narrators, titles_ar, matn_spans, generated_at)
+    titles_en = _load_int_str_map(titles_en_path)
+    narrators_en = _load_int_str_map(narrators_en_path)
+    return _WorkerState(
+        conn, books, narrators, titles_ar, matn_spans, generated_at, titles_en, narrators_en
+    )
 
 
-def _worker_init(db_path_str: str, matns_path_str: str, generated_at_iso: str) -> None:
+def _worker_init(
+    db_path_str: str,
+    matns_path_str: str,
+    generated_at_iso: str,
+    titles_en_str: str,
+    narrators_en_str: str,
+) -> None:
     global _WORKER_STATE
     _WORKER_STATE = _open_worker_state(
-        Path(db_path_str), Path(matns_path_str), datetime.fromisoformat(generated_at_iso)
+        Path(db_path_str),
+        Path(matns_path_str),
+        datetime.fromisoformat(generated_at_iso),
+        Path(titles_en_str) if titles_en_str else None,
+        Path(narrators_en_str) if narrators_en_str else None,
     )
 
 
@@ -279,8 +312,9 @@ def _build_group_row(state: _WorkerState, gid: int) -> BuildResult:
             state.narrators,
             state.matn_spans,
             state.generated_at,
+            title_en=state.titles_en.get(gid, ""),
         )
-        return ("ok", bundle_row_params(pkg))
+        return ("ok", bundle_row_params(pkg, narrators_en=state.narrators_en or None))
     except Exception as exc:
         return ("err", gid, str(exc))
 
@@ -296,9 +330,14 @@ def _iter_built_groups(
     matns_path: Path,
     generated_at: datetime,
     workers: int,
+    *,
+    titles_en_path: Path | None = None,
+    narrators_en_path: Path | None = None,
 ) -> Iterator[BuildResult]:
     if workers <= 1 or len(group_ids) <= 4:
-        state = _open_worker_state(db_path, matns_path, generated_at)
+        state = _open_worker_state(
+            db_path, matns_path, generated_at, titles_en_path, narrators_en_path
+        )
         try:
             for gid in group_ids:
                 yield _build_group_row(state, gid)
@@ -310,7 +349,13 @@ def _iter_built_groups(
     with ctx.Pool(
         processes=workers,
         initializer=_worker_init,
-        initargs=(str(db_path), str(matns_path), generated_at.isoformat(timespec="seconds")),
+        initargs=(
+            str(db_path),
+            str(matns_path),
+            generated_at.isoformat(timespec="seconds"),
+            str(titles_en_path) if titles_en_path is not None else "",
+            str(narrators_en_path) if narrators_en_path is not None else "",
+        ),
     ) as pool:
         yield from pool.imap_unordered(_worker_build_group, group_ids, chunksize=1)
 
@@ -326,6 +371,8 @@ def upload_corpus(
     database_url: str,
     *,
     seed_dir: Path | None = None,
+    titles_en_path: Path | None = None,
+    narrators_en_path: Path | None = None,
     batch_size: int = 150,
     skip_existing: bool = False,
     limit: int | None = None,
@@ -335,6 +382,8 @@ def upload_corpus(
     t0 = time.time()
     n_workers = workers if workers is not None and workers > 0 else (os.cpu_count() or 4)
     generated_at = datetime.now(UTC)
+    titles_en = _load_int_str_map(titles_en_path)
+    narrators_en = _load_int_str_map(narrators_en_path)
 
     sq = sqlite3.connect(f"file:{db_path}?immutable=1", uri=True)
     try:
@@ -379,11 +428,15 @@ def upload_corpus(
                 seeded_group_ids.add(gid)
                 if not payload.get("title_ar") and gid in titles_ar:
                     payload["title_ar"] = titles_ar[gid]
+                if not payload.get("title_en") and gid in titles_en:
+                    payload["title_en"] = titles_en[gid]
                 if skip_existing and str(payload["id"]) in existing_ids:
                     continue
                 seed_payloads.append(payload)
             if seed_payloads:
-                seed_uploaded = upsert_bundles_batch(pg, seed_payloads)
+                seed_uploaded = upsert_bundles_batch(
+                    pg, seed_payloads, narrators_en=narrators_en or None
+                )
             print(
                 f"Curated seed bundles: {seed_uploaded} uploaded "
                 f"({len(seeded_group_ids)} curated group IDs reserved)",
@@ -449,7 +502,15 @@ def upload_corpus(
             return True
 
         for done, result in enumerate(
-            _iter_built_groups(todo_groups, db_path, matns_path, generated_at, n_workers),
+            _iter_built_groups(
+                todo_groups,
+                db_path,
+                matns_path,
+                generated_at,
+                n_workers,
+                titles_en_path=titles_en_path,
+                narrators_en_path=narrators_en_path,
+            ),
             start=1,
         ):
             if result[0] == "skip":
@@ -460,7 +521,7 @@ def upload_corpus(
                 print(f"[warn] group {result[1]} failed: {result[2]}", flush=True)
                 continue
             row = result[1]
-            row_gz = len(row[11])
+            row_gz = len(row[-1])
             batch.append(row)
             batch_bytes += row_gz
             total_gz_bytes += row_gz

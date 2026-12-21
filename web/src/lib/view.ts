@@ -11,14 +11,17 @@ import {
   type DbBundleRow,
   type DbCorpusStats,
 } from "./bundle-store";
+import { getEnDict, sliceBundleEnLookup } from "./en-dict.server";
+import { foldSearchText, type BundleEnLookup } from "./i18n";
 import { labelOfKey } from "./labels";
 import { listTraditionIds, loadTradition } from "./load";
 import type { TraditionPackage } from "./schema";
-import { buildIndex } from "./tradition-index";
+import { buildIndex, narratorIdOfKey } from "./tradition-index";
 
 export interface TraditionView {
   pkg: TraditionPackage;
   graph: BundleGraph;
+  enLookup?: BundleEnLookup;
 }
 
 export interface TraditionSummary {
@@ -32,6 +35,7 @@ export interface TraditionSummary {
   narrators: number;
   matns: number;
   suggestedClAr: string | null;
+  suggestedClEn: string | null;
 }
 
 export interface BundlePageResult {
@@ -57,12 +61,15 @@ export async function getTraditionView(id: string): Promise<TraditionView | null
   const pkg = await loadBundle(id);
   if (pkg === null) return null;
   const graph = buildBundleGraph(pkg, buildIndex(pkg));
-  return { pkg, graph };
+  const enLookup = sliceBundleEnLookup(pkg);
+  return { pkg, graph, enLookup };
 }
 
 function summarize(pkg: TraditionPackage): TraditionSummary {
   const index = buildIndex(pkg);
   const cl = pkg.bundle.suggested_cl;
+  const clNarratorId = cl === null ? null : narratorIdOfKey(cl);
+  const clEn = clNarratorId === null ? undefined : getEnDict().narrators[String(clNarratorId)];
   return {
     id: pkg.id,
     titleEn: pkg.title_en,
@@ -74,6 +81,7 @@ function summarize(pkg: TraditionPackage): TraditionSummary {
     narrators: pkg.narrators.length,
     matns: pkg.matns?.length ?? 0,
     suggestedClAr: cl === null ? null : labelOfKey(cl, index).text,
+    suggestedClEn: clEn !== undefined && clEn.length > 0 ? clEn : null,
   };
 }
 
@@ -89,6 +97,7 @@ function mapDbRow(row: DbBundleRow): TraditionSummary {
     narrators: row.narrator_count,
     matns: row.matn_count,
     suggestedClAr: row.suggested_cl_ar,
+    suggestedClEn: row.suggested_cl_en !== undefined && row.suggested_cl_en !== null && row.suggested_cl_en.length > 0 ? row.suggested_cl_en : null,
   };
 }
 
@@ -126,15 +135,14 @@ export async function searchTraditionSummaries(options: {
     return { items: dbRes.rows.map(mapDbRow), total: dbRes.total };
   }
 
-  const lower = q.toLowerCase();
-  const local = localSummaries().filter(
-    (b) =>
-      !lower ||
-      b.titleEn.toLowerCase().includes(lower) ||
-      b.titleAr.includes(q) ||
-      b.id.toLowerCase().includes(lower) ||
-      (b.suggestedClAr ?? "").includes(q),
-  );
+  const tokens = foldSearchText(q).split(" ").filter(Boolean);
+  const local = localSummaries().filter((b) => {
+    if (tokens.length === 0) return true;
+    const hay = foldSearchText(
+      [b.titleEn, b.suggestedClEn, b.titleAr, b.suggestedClAr, b.id].filter(Boolean).join(" "),
+    );
+    return tokens.every((token) => hay.includes(token));
+  });
   return { items: local.slice(offset, offset + limit), total: local.length };
 }
 

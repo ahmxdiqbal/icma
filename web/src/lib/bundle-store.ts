@@ -9,6 +9,7 @@ import path from "node:path";
 import { gunzipSync, gzipSync } from "node:zlib";
 import type { QueryResultRow } from "pg";
 import { db } from "./db";
+import { foldSearchText } from "./i18n";
 import { loadTradition, parseTradition } from "./load";
 import type { TraditionPackage } from "./schema";
 
@@ -27,6 +28,7 @@ export interface DbBundleRow {
   narrator_count: number;
   matn_count: number;
   suggested_cl_ar: string | null;
+  suggested_cl_en?: string | null;
 }
 
 export interface DbCorpusStats {
@@ -35,30 +37,52 @@ export interface DbCorpusStats {
   chains: number;
 }
 
+type DbQueryOutcome<T> =
+  | { status: "ok"; rows: T[] }
+  | { status: "missing_column" }
+  | { status: "unavailable" };
+
 /**
  * Run a Postgres query using pg's callback API so connection failures never reject a Promise
  * inside Next.js `"use cache"` (where Node 22 AggregateErrors trigger a Flight dev-deserializer crash).
+ * Distinguishes Postgres 42703 (undefined column, e.g. before migration 0006) without tripping DB backoff.
  */
-function queryOrNull<T extends QueryResultRow>(text: string, values: unknown[] = []): Promise<T[] | null> {
+function runDbQuery<T extends QueryResultRow>(text: string, values: unknown[] = []): Promise<DbQueryOutcome<T>> {
   if (!process.env.DATABASE_URL || performance.now() < dbUnavailableUntil) {
-    return Promise.resolve(null);
+    return Promise.resolve({ status: "unavailable" });
   }
   return new Promise((resolve) => {
     try {
       db().query<T>(text, values, (err, res) => {
-        if (err || !res) {
+        if (err) {
+          const code = (err as { code?: unknown }).code;
+          if (code === "42703") {
+            dbUnavailableUntil = 0;
+            resolve({ status: "missing_column" });
+            return;
+          }
           dbUnavailableUntil = performance.now() + DB_RETRY_BACKOFF_MS;
-          resolve(null);
+          resolve({ status: "unavailable" });
+          return;
+        }
+        if (!res) {
+          dbUnavailableUntil = performance.now() + DB_RETRY_BACKOFF_MS;
+          resolve({ status: "unavailable" });
           return;
         }
         dbUnavailableUntil = 0;
-        resolve(res.rows);
+        resolve({ status: "ok", rows: res.rows });
       });
     } catch {
       dbUnavailableUntil = performance.now() + DB_RETRY_BACKOFF_MS;
-      resolve(null);
+      resolve({ status: "unavailable" });
     }
   });
+}
+
+async function queryOrNull<T extends QueryResultRow>(text: string, values: unknown[] = []): Promise<T[] | null> {
+  const outcome = await runDbQuery<T>(text, values);
+  return outcome.status === "ok" ? outcome.rows : null;
 }
 
 /** Query paginated/searched summary rows from Postgres `bundles` table; returns null when DB is offline or empty. */
@@ -72,9 +96,25 @@ export async function queryDbBundles(options?: {
   const offset = Math.max(options?.offset ?? 0, 0);
 
   if (q === "") {
-    const [countRows, rows] = await Promise.all([
-      queryOrNull<{ cnt: number }>("SELECT COUNT(*)::int AS cnt FROM bundles"),
-      queryOrNull<DbBundleRow>(
+    const [countRes, rowsRes] = await Promise.all([
+      runDbQuery<{ cnt: number }>("SELECT COUNT(*)::int AS cnt FROM bundles"),
+      runDbQuery<DbBundleRow>(
+        `SELECT id, title_en, title_ar, generated_at::text AS generated_at,
+                hadith_count::int, book_count::int, chain_count::int,
+                narrator_count::int, matn_count::int, suggested_cl_ar, suggested_cl_en
+         FROM bundles
+         ORDER BY chain_count DESC, id
+         LIMIT $1 OFFSET $2`,
+        [limit, offset],
+      ),
+    ]);
+    if (countRes.status !== "ok") return null;
+    if (rowsRes.status === "ok") {
+      const total = countRes.rows[0]?.cnt ?? 0;
+      return total > 0 ? { rows: rowsRes.rows, total } : null;
+    }
+    if (rowsRes.status === "missing_column") {
+      const fallbackRows = await queryOrNull<DbBundleRow>(
         `SELECT id, title_en, title_ar, generated_at::text AS generated_at,
                 hadith_count::int, book_count::int, chain_count::int,
                 narrator_count::int, matn_count::int, suggested_cl_ar
@@ -82,23 +122,50 @@ export async function queryDbBundles(options?: {
          ORDER BY chain_count DESC, id
          LIMIT $1 OFFSET $2`,
         [limit, offset],
-      ),
-    ]);
-    if (countRows === null || rows === null) return null;
-    const total = countRows[0]?.cnt ?? 0;
-    return total > 0 ? { rows, total } : null;
+      );
+      if (fallbackRows === null) return null;
+      const total = countRes.rows[0]?.cnt ?? 0;
+      return total > 0 ? { rows: fallbackRows, total } : null;
+    }
+    return null;
   }
 
+  const tokens = foldSearchText(q).split(" ").filter(Boolean).slice(0, 5);
+  if (tokens.length > 0) {
+    const where = tokens.map((_, i) => `search_norm LIKE $${i + 1}`).join(" AND ");
+    const patterns = tokens.map((t) => `%${t}%`);
+    const [countRes, rowsRes] = await Promise.all([
+      runDbQuery<{ cnt: number }>(`SELECT COUNT(*)::int AS cnt FROM bundles WHERE ${where}`, patterns),
+      runDbQuery<DbBundleRow>(
+        `SELECT id, title_en, title_ar, generated_at::text AS generated_at,
+                hadith_count::int, book_count::int, chain_count::int,
+                narrator_count::int, matn_count::int, suggested_cl_ar, suggested_cl_en
+         FROM bundles
+         WHERE ${where}
+         ORDER BY chain_count DESC, id
+         LIMIT $${tokens.length + 1} OFFSET $${tokens.length + 2}`,
+        [...patterns, limit, offset],
+      ),
+    ]);
+    if (countRes.status === "ok" && rowsRes.status === "ok") {
+      return { rows: rowsRes.rows, total: countRes.rows[0]?.cnt ?? rowsRes.rows.length };
+    }
+    if (countRes.status !== "missing_column" && rowsRes.status !== "missing_column") {
+      return null;
+    }
+  }
+
+  // Fallback for schemas before migration 0006 (or queries with no folded tokens).
   const pattern = `%${q}%`;
-  const where = "(title_en || ' ' || title_ar || ' ' || coalesce(suggested_cl_ar, '') || ' ' || id) ILIKE $1";
+  const legacyWhere = "(title_en || ' ' || title_ar || ' ' || coalesce(suggested_cl_ar, '') || ' ' || id) ILIKE $1";
   const [countRows, rows] = await Promise.all([
-    queryOrNull<{ cnt: number }>(`SELECT COUNT(*)::int AS cnt FROM bundles WHERE ${where}`, [pattern]),
+    queryOrNull<{ cnt: number }>(`SELECT COUNT(*)::int AS cnt FROM bundles WHERE ${legacyWhere}`, [pattern]),
     queryOrNull<DbBundleRow>(
       `SELECT id, title_en, title_ar, generated_at::text AS generated_at,
               hadith_count::int, book_count::int, chain_count::int,
               narrator_count::int, matn_count::int, suggested_cl_ar
        FROM bundles
-       WHERE ${where}
+       WHERE ${legacyWhere}
        ORDER BY chain_count DESC, id
        LIMIT $2 OFFSET $3`,
       [pattern, limit, offset],

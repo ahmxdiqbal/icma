@@ -1,9 +1,11 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useReducer, useState, type ReactElement } from "react";
+import { useLanguage } from "@/components/language-provider";
 import { simplifyBundle } from "@/lib/bundle-views";
 import { chainNodeKeys, collectorKeyOf } from "@/lib/chain-path";
 import { highlightFor } from "@/lib/highlight";
+import { EMPTY_EN_LOOKUP } from "@/lib/i18n";
 import { buildIndex, lookup, type TraditionIndex } from "@/lib/tradition-index";
 import { orderedVariants } from "@/lib/variants";
 import type { TraditionView } from "@/lib/view";
@@ -80,6 +82,8 @@ function TabButton({
 
 export function TraditionExplorer({ view }: { view: TraditionView }): ReactElement {
   const { pkg, graph } = view;
+  const enLookup = view.enLookup ?? EMPTY_EN_LOOKUP;
+  const { lang } = useLanguage();
   const index = useMemo(() => buildIndex(pkg), [pkg]);
   const graphNodes = useMemo(() => new Map(graph.nodes.map((n) => [n.key, n])), [graph]);
   const cleanBundle = useMemo(() => simplifyBundle(graph), [graph]);
@@ -112,9 +116,13 @@ export function TraditionExplorer({ view }: { view: TraditionView }): ReactEleme
   const selected = state.nodeKey === null ? null : (graphNodes.get(state.nodeKey) ?? null);
   const selectedClean = state.nodeKey === null ? null : (cleanByTarget.get(state.nodeKey) ?? null);
   const setTab = useCallback((tab: Tab): void => dispatch({ type: "tab", tab }), []);
+  const contextValue = useMemo(
+    () => ({ actions, index, enLookup, lang }),
+    [actions, index, enLookup, lang],
+  );
 
   return (
-    <ExplorerContext value={{ actions, index }}>
+    <ExplorerContext value={contextValue}>
       <SummaryStrip pkg={pkg} />
       <div role="tablist" aria-label="Views" className="mt-6 flex gap-6 border-b border-rule">
         <TabButton tab="bundle" current={state.tab} label="Bundle" onSelect={setTab} />

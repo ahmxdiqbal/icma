@@ -2,21 +2,28 @@
 
 import { useState, type ReactElement } from "react";
 import { Ar } from "@/components/arabic";
+import type { BundleEnLookup, UiLang } from "@/lib/i18n";
+import { bookTitleFor } from "@/lib/labels";
 import type { MatnGroup } from "@/lib/schema";
 import { useExplorer } from "./explorer-context";
 
 const PAGE_STEP = 50;
 
-function collectorLabel(chainId: number, index: ReturnType<typeof useExplorer>["index"]): string {
+function collectorLabel(
+  chainId: number,
+  index: ReturnType<typeof useExplorer>["index"],
+  lang: UiLang,
+  enLookup: BundleEnLookup,
+): { text: string; lang: "ar" | "en" } {
   const chain = index.chains.get(chainId);
-  if (chain === undefined) return `Chain ${chainId}`;
+  if (chain === undefined) return { text: `Chain ${chainId}`, lang: "en" };
   const hadith = index.hadiths.get(chain.hadith_id);
   const book = hadith === undefined ? undefined : index.books.get(hadith.book_id);
-  return book ? book.title_ar : `Chain ${chainId}`;
+  return book ? bookTitleFor(book.title_ar, lang, enLookup) : { text: `Chain ${chainId}`, lang: "en" };
 }
 
 export function MatnList({ matns }: { matns: readonly MatnGroup[] }): ReactElement {
-  const { actions, index } = useExplorer();
+  const { actions, index, lang, enLookup } = useExplorer();
   const [visibleCount, setVisibleCount] = useState(PAGE_STEP);
   const totalChains = matns.reduce((sum, m) => sum + m.chain_ids.length, 0);
   const shown = matns.slice(0, visibleCount);
@@ -50,7 +57,7 @@ export function MatnList({ matns }: { matns: readonly MatnGroup[] }): ReactEleme
                 {matn.chain_ids.slice(0, 24).map((chainId) => {
                   const chain = index.chains.get(chainId);
                   const inBundle = chain?.in_bundle ?? false;
-                  const label = collectorLabel(chainId, index);
+                  const label = collectorLabel(chainId, index, lang, enLookup);
                   return inBundle ? (
                     <li key={chainId}>
                       <button
@@ -59,7 +66,7 @@ export function MatnList({ matns }: { matns: readonly MatnGroup[] }): ReactEleme
                         title={`Highlight chain ${chainId} in bundle`}
                         className="rounded border border-rule px-2 py-0.5 text-[13px] hover:border-lapis hover:text-lapis"
                       >
-                        <Ar className="text-[14px]">{label}</Ar>
+                        {label.lang === "ar" ? <Ar className="text-[14px]">{label.text}</Ar> : <span>{label.text}</span>}
                         <span className="ms-1.5 text-[12px] tabular-nums text-ink-faint">#{chainId}</span>
                       </button>
                     </li>

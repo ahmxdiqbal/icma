@@ -5,7 +5,7 @@ import { Ar, MixedText } from "@/components/arabic";
 import { KeyLabel, KeySequence } from "@/components/key-label";
 import { chainNodeKeys } from "@/lib/chain-path";
 import { plural } from "@/lib/format";
-import { formatDeath } from "@/lib/labels";
+import { bookTitleFor, formatDeath } from "@/lib/labels";
 import type { Correction, Dive, TraditionPackage, UpperPath } from "@/lib/schema";
 import { bookOfChain, lookup, narratorIdOfKey, type TraditionIndex } from "@/lib/tradition-index";
 import { useExplorer } from "./explorer-context";
@@ -37,12 +37,15 @@ export function CandidateList({ pkg }: { pkg: TraditionPackage }): ReactElement 
 }
 
 function DiveItem({ dive }: { dive: Dive }): ReactElement {
-  const { actions, index } = useExplorer();
+  const { actions, index, lang, enLookup } = useExplorer();
   const book = bookOfChain(index, lookup(index.chains, dive.chain_id, "chain"));
+  const bookTitle = bookTitleFor(book.title_ar, lang, enLookup);
   return (
     <li>
       <button type="button" onClick={() => actions.selectChain(dive.chain_id, true)} className="text-left hover:text-lapis">
-        <span className="tabular-nums">Chain {dive.chain_id}</span> in <Ar className="text-[16px]">{book.title_ar}</Ar> leaves at{" "}
+        <span className="tabular-nums">Chain {dive.chain_id}</span> in{" "}
+        {bookTitle.lang === "ar" ? <Ar className="text-[16px]">{bookTitle.text}</Ar> : <span className="font-medium">{bookTitle.text}</span>}{" "}
+        leaves at{" "}
         <KeyLabel nodeKey={dive.departs_from} index={index} />
         {dive.rejoins_at === null ? (
           " and does not rejoin below the convergence point"

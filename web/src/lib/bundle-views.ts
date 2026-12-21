@@ -6,6 +6,7 @@
  *      Design C: Collapsible Indented Outline)
  */
 import { edgeWidth, type BundleGraph, type Emphasis } from "./bundle-graph";
+import type { UiLang } from "./i18n";
 import type { GapKind } from "./schema";
 import { layoutDagWasm } from "./wasm-dag";
 
@@ -463,7 +464,14 @@ export interface HorizontalLayout {
   edges: Record<string, Array<{ x: number; y: number }>>;
 }
 
-export function verticalNodeSize(node: CleanNode): { width: number; height: number } {
+export function verticalNodeSize(node: CleanNode, lang: UiLang = "ar"): { width: number; height: number } {
+  if (lang === "en") {
+    if (node.kind === "prophet") return { width: 108, height: 56 };
+    if (node.kind === "gap" || node.kind === "collapsed_chain" || node.kind === "collapsed_leaves") {
+      return { width: 108, height: 48 };
+    }
+    return { width: 108, height: 84 };
+  }
   if (node.kind === "prophet") return { width: 96, height: 56 };
   if (node.kind === "gap" || node.kind === "collapsed_chain" || node.kind === "collapsed_leaves") {
     return { width: 92, height: 48 };
@@ -475,8 +483,8 @@ export function verticalNodeSize(node: CleanNode): { width: number; height: numb
  * Design A layout: vertical Top→Bottom Rust/WebAssembly Sugiyama layered DAG (running off the
  * main thread inside a Web Worker in browsers) with crossing minimization and orthogonal elbows.
  */
-export async function layoutVerticalDag(bundle: CleanBundle): Promise<HorizontalLayout> {
-  return layoutDagWasm(bundle, verticalNodeSize);
+export async function layoutVerticalDag(bundle: CleanBundle, lang: UiLang = "ar"): Promise<HorizontalLayout> {
+  return layoutDagWasm(bundle, (n) => verticalNodeSize(n, lang));
 }
 
 // ---------------------------------------------------------------- Design B & C: Spanning Tree
@@ -638,9 +646,9 @@ const TIDY_PAD = 28;
  */
 export function layoutTidyTree(
   spanning: SpanningBundle,
-  options: { backboneOnly: boolean; expandedIds: ReadonlySet<string> },
+  options: { backboneOnly: boolean; expandedIds: ReadonlySet<string>; lang?: UiLang },
 ): TidyTreeLayout {
-  const { backboneOnly, expandedIds } = options;
+  const { backboneOnly, expandedIds, lang = "ar" } = options;
   const visibleNodes: CleanNode[] = [];
   const treeEdges: CleanEdge[] = [];
   const visibleSet = new Set<string>();
@@ -716,7 +724,7 @@ export function layoutTidyTree(
   const rowRight = new Map<number, number>();
 
   const place = (item: RenderItem): number => {
-    const size = verticalNodeSize(item.node);
+    const size = verticalNodeSize(item.node, lang);
     const y = TIDY_PAD + item.depth * TIDY_ROW_STEP;
     let centerX: number;
 

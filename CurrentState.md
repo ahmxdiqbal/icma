@@ -4,7 +4,7 @@ The project's memory between sessions: the goal, the decisions made, what exists
 decisions and next steps. `CLAUDE.md` imports this file, so every session starts with it. The rules
 for keeping it current are in `CLAUDE.md`. `AGENTS.md` points Antigravity and other agents to both.
 
-Last updated: 2026-12-20 (Tagged all 403,367 grouped hadith entries on 16 Modal L4 GPUs with `camelbert-ca-v6-student`, uploaded all 20,282 gzipped bundles / 401,198 entries / 573,734 chains / 322,544 distinct matns to Neon Postgres in 318 MB, replaced `elkjs` with a zero-dependency 19.2 KB gzipped Rust/WebAssembly Sugiyama DAG layout engine + Web Worker, added leaf-matn vs intermediate-narrator click panel, and deployed to Vercel).
+Last updated: 2026-12-20 (Translated all 20,282 bundle titles, 49,844 narrator names, and 425 collection titles on 4 Modal A100-80GB GPUs with `QCRI/Fanar-2-27B-Instruct` + IJMES diacritics & consonant-skeleton validation; populated Neon Postgres with English titles, convergence point names, and diacritic-insensitive trigram search in 344 MB; built instant `English | العربية` mode across sidebar, search, overview, collection titles, and diagram cards; built zero-dependency 19.2 KB gzipped Rust/WebAssembly Sugiyama DAG layout engine).
 
 ## Goal
 
@@ -36,6 +36,7 @@ Milestone 1 is one hadith end to end: ʿUbāda b. al-Ṣāmit, "خذوا عني"
 | 2026-12-14 | Rolled back Nov-9 scene-setting rules (opening stories / student questions stay `matn`) and settled 4 more rulings (`1B`: bare `أن/أنه/...` -> `link`; `2A`: closing `يعني` gloss -> `comment`; `3A`: separate closing reports -> `comment`; `4A`: session note -> `comment`, chain note stays `chain`). | Audited 300-entry test set (`eval/test_scorecard_audit_2026-12-14.md`). |
 | 2026-12-20 | Stage 1 (`camelbert-ca-v6-student` + `analysis/wording.py`) wired into `pipeline/` for matn extraction. | Runs locally in ~7s for $0, fixes 53/98 ʿUbāda entries, keeps `pipeline/.venv` free of PyTorch via `analysis/tagger.py`. |
 | 2026-12-20 | Pared codebase back to the core bundle explorer + Stage 1 matn pipeline: cut review UI, sign-in/auth, OpenRouter LLM harness, and 27 dead experiment/setup scripts. Kept Neon Postgres plumbing (`web/src/lib/db.ts`, `pipeline/src/icma/db.py`). | Eliminate premature code and focus on browsing groups of hadiths → bundle diagram + separated matn list, backed by Postgres later. |
+| 2026-12-20 | Chose `QCRI/Fanar-2-27B-Instruct` (vLLM on Modal A100-80GB, `no_thinking: True`) + deterministic IJMES diacritic upgrader + consonant-skeleton retry for full-corpus English bundle titles, narrator names, and collection titles (`English | العربية` toggle, keeping leaf matns & full entries in Arabic). | Won 90% vs 70% over `Qwen3-30B-A3B` on a 100-item Classical Arabic benchmark; compact 480 KB `en-dict.json.gz` avoids duplicating 310 MB of `payload_gz` in Neon. |
 | standing | Commit and push only when Ahmed asks. | |
 
 ## What exists
@@ -69,23 +70,27 @@ Milestone 1 is one hadith end to end: ʿUbāda b. al-Ṣāmit, "خذوا عني"
   - `analysis/variants.py`: `wording_chain_texts` + `group_variants` (groups chains with identical
     normalized matn).
   - `segments.py` (word tokenization/validation) and `wording_eval.py` (`score-wording` benchmark).
-- **Database & bulk uploader (`db.py`, `bulk_upload.py`):** `migrate` runner over `db/migrations/`
-  (`0005_bundles.sql` drops legacy review/auth tables and creates `bundles` with `payload_gz bytea`,
-  `title_ar`, and `pg_trgm` GIN search index), `upsert_bundle`, multi-row `upsert_bundle_rows`, and
-  10-core parallel `upload_corpus` (with 20× faster lazy narrator normalization in `wording.py`,
-  uploading all 20,282 bundles in 3m 59s with 0 failures).
+- **Database, English metadata & bulk uploader (`db.py`, `bulk_upload.py`, `apply_english.py`, `ijmes.py`):**
+  `migrate` runner over `db/migrations/` (`0005_bundles.sql` creates `bundles` with `payload_gz bytea`;
+  `0006_bundles_english.sql` adds `suggested_cl_en` and diacritic-folded `search_norm` with `pg_trgm`
+  GIN index `bundles_search_norm_trgm`), `upsert_bundle`, multi-row `upsert_bundle_rows`, 10-core
+  parallel `upload_corpus` (uploading all 20,282 bundles in 3m 59s), and `apply_english` (populates
+  all 20,282 English titles, 8,013 English convergence points, and `search_norm` in ~20s without
+  rewriting `payload_gz`).
 - **CLI** (`python -m icma.cli`): `export`, `extract-matns`, `score-wording`, `migrate`, `upload`,
-  `upload-corpus`.
-- **Checks:** 81 tests pass (2 Postgres tests skip without `ICMA_TEST_DATABASE_URL`), `ruff` and
+  `upload-corpus`, `apply-english`.
+- **Checks:** 102 tests pass (2 Postgres tests skip without `ICMA_TEST_DATABASE_URL`), `ruff` and
   `mypy --strict` clean.
 
 ### Training (`train/`, its own `.venv`: torch 2.15.0, transformers 5.22.2)
 
-- **Runtime (`v6` inference, 5 files):** `predict_ensemble.py` (defaulting to
+- **Runtime (`v6` inference & corpus translation, 6 files):** `predict_ensemble.py` (defaulting to
   `data/tagger/v6_r2/runs/camelbert-ca-v6-student`), `modal_tag_corpus_v6.py` (16-shard Modal L4
   tagger across all 403,367 grouped entries -> `data/tagger/v6_r2/corpus-v6-matns.jsonl.gz`,
-  3.85 MB), `tagger_v2.py` (42 DB features + BiGRU + exact CRF), `prepare_v2_data.py`,
-  `prepare_v3_data.py`.
+  3.85 MB), `modal_translate_corpus.py` (4-shard Modal A100-80GB `QCRI/Fanar-2-27B-Instruct`
+  translation/IJMES transliteration across all 20,282 groups, 49,844 `rawis`, and 425 collections ->
+  `data/work/corpus_en/` + `web/data/en-dict.json.gz`, 480 KB), `tagger_v2.py` (42 DB features +
+  BiGRU + exact CRF), `prepare_v2_data.py`, `prepare_v3_data.py`.
 - **`v6` Training & Distillation (4 files):** `modal_train_v6.py`, `prepare_distill_pool.py`,
   `distill_v6_worker.py`, `modal_distill_v6.py`.
 - **Local checkpoints under `data/tagger/` (git-ignored, 11 GB across 5 kept runs):**
@@ -97,12 +102,18 @@ Milestone 1 is one hadith end to end: ʿUbāda b. al-Ṣāmit, "خذوا عني"
 
 ### Web (`web/`, Next.js 16.4, React 19.3, pnpm, Node 22)
 
-- Open bundle explorer (`/` and `/t/[id]`): persistent left-hand bundle sidebar with live
-  `/api/bundles` search + pagination across all 20,282 bundles (`components/bundle-sidebar.tsx`),
-  2-mode vertical bundle viewer with compact square narrator cards (`92×84 px`: 2-line Arabic name
-  + death year) in `DAG` and `Tidy Tree` (`lib/bundle-views.ts`). Clicking any **leaf** card shows
-  its **Recorded leaf matn(s)** (`components/tradition/node-panel.tsx`), while clicking an
-  **intermediate** narrator card notes that intermediate matns await Step 2 attribution.
+- Open bilingual bundle explorer (`/` and `/t/[id]`): instant **`English | العربية`** header toggle
+  (`components/language-provider.tsx`, defaulting to English), persistent left-hand bundle sidebar
+  with live diacritic-insensitive `/api/bundles` search + pagination across all 20,282 bundles
+  (`components/bundle-sidebar.tsx`, matching plain ASCII like `"ubada"` or `"hasan basri"` as well as
+  IJMES diacritics and Arabic), and 2-mode vertical bundle viewer with compact square narrator cards
+  (`108×84 px` in English, `92×84 px` in Arabic: 2-line name + death year, zero Arabic on canvas in
+  English mode) in `DAG` and `Tidy Tree` (`lib/bundle-views.ts`). Per-bundle English IJMES narrator
+  and collection slices are served inline on SSR from `web/data/en-dict.json.gz` (`lib/en-dict.server.ts`,
+  `480 KB` covering all 49,844 narrators and 425 collections) and streamed zero-copy over `/api/en-dict`
+  for >250-entry mega-bundles. Clicking any **leaf** card shows its **Recorded leaf matn(s)**
+  (`components/tradition/node-panel.tsx`), while clicking an **intermediate** narrator card notes
+  that intermediate matns await Step 2 attribution.
 - **Rust → WebAssembly DAG layout engine (`web/wasm-dag/`, `lib/wasm-dag.ts`):** zero-dependency
   Rust Sugiyama layered DAG solver compiled to `wasm32-unknown-unknown` (`19.2 KB` gzipped, 28×
   smaller than `elkjs`) running off-thread inside a persistent inline-Blob Web Worker (`2.2 ms`
@@ -114,17 +125,20 @@ Milestone 1 is one hadith end to end: ʿUbāda b. al-Ṣāmit, "خذوا عني"
   2,159 chains), lazy-mounted windowed `Matns` & `Full entries` tabs, and hover-isolated React Flow
   nodes. Falls back cleanly to `web/data/traditions/*.json` offline.
 - **Checks:** `cargo test` (5/5 in `web/wasm-dag`), `pnpm typecheck`, `pnpm lint`, `pnpm test`
-  (72 tests across 9 files), and `pnpm build` pass (Node 22).
+  (81 tests across 10 files), and `pnpm build` pass (Node 22).
 
 ### Infrastructure
 
 - **GitHub:** `ahmxdiqbal/icma` (public).
 - **Vercel:** project `icma` in team `ahmxdiqbals-projects`, root `web`, git deploys from `main`
   (`icma-lovat.vercel.app`).
-- **Neon Postgres:** `icma-db` (free plan, `iad1`, Postgres 18, **318 MB / 512 MB** used). Holds
-  `0005_bundles.sql` with all **20,282** gzipped bundles (`401,198` entries, `573,734` chains,
-  `322,544` distinct `v6`-extracted matns; sub-ms lookup and trigram search).
-- **Modal:** `icma-runs` and `icma-hf-cache` volumes (~$18–19 remaining of $30 free credit).
+- **Neon Postgres:** `icma-db` (free plan, `iad1`, Postgres 18, **344.4 MB / 512 MB** used). Holds
+  `0005_bundles.sql` + `0006_bundles_english.sql` with all **20,282** gzipped bundles (`20,282`
+  English & Arabic titles, `8,013` English & Arabic convergence points, `401,198` entries, `573,734`
+  chains, `322,544` distinct `v6`-extracted matns; sub-ms lookup and diacritic-insensitive trigram
+  search).
+- **Modal:** `icma-runs` and `icma-hf-cache` volumes (~$14–16 remaining of $30 free credit; caches
+  `QCRI/Fanar-2-27B-Instruct` and `v6` tagger weights).
 
 ## Results so far
 
